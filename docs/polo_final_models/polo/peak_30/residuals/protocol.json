@@ -1,0 +1,65 @@
+{
+  "source": "/home/paul/Documents/Github/Training-TDV/docs/mediciones/gl2_official100k_pp50k_pl250k/protocol.json",
+  "image": "/home/paul/Documents/Github/Training-TDV/polo.jpg",
+  "peak": 30.0,
+  "seed": 1234,
+  "crop": [
+    10,
+    230,
+    150,
+    150
+  ],
+  "labels": [
+    "G-L2 oficial 100k + Anscombe",
+    "P-P uniforme 50k",
+    "P-L2 uniforme 50k"
+  ],
+  "display": "mean RGB signed; gray(0)=0.5",
+  "limit": 0.1,
+  "stats": [
+    {
+      "residual": "z_minus_x",
+      "model": "G-L2 oficial 100k + Anscombe",
+      "mean": 0.00039263785583898425,
+      "rmse": 0.07205235958099365,
+      "saturated_fraction": 0.15431111111111112
+    },
+    {
+      "residual": "z_minus_x",
+      "model": "P-P uniforme 50k",
+      "mean": 0.0006487916107289493,
+      "rmse": 0.07225792855024338,
+      "saturated_fraction": 0.15462222222222222
+    },
+    {
+      "residual": "z_minus_x",
+      "model": "P-L2 uniforme 50k",
+      "mean": 0.00019244372379034758,
+      "rmse": 0.07211482524871826,
+      "saturated_fraction": 0.15426666666666666
+    },
+    {
+      "residual": "y_minus_x",
+      "model": "G-L2 oficial 100k + Anscombe",
+      "mean": 0.0004598644736688584,
+      "rmse": 0.024822629988193512,
+      "saturated_fraction": 0.0071111111111111115
+    },
+    {
+      "residual": "y_minus_x",
+      "model": "P-P uniforme 50k",
+      "mean": 0.0007160181412473321,
+      "rmse": 0.024597179144620895,
+      "saturated_fraction": 0.0068
+    },
+    {
+      "residual": "y_minus_x",
+      "model": "P-L2 uniforme 50k",
+      "mean": 0.0002596703125163913,
+      "rmse": 0.0247291699051857,
+      "saturated_fraction": 0.0072
+    }
+  ],
+  "reconstruction": "same inference protocol; Anscombe retains its existing final clip",
+  "npz": "Full-image float arrays CHW: y,z,x_N,z_minus_x_N,y_minus_x_N"
+}

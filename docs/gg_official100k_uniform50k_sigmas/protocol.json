@@ -1,0 +1,25 @@
+{
+  "fixed": "/home/paul/Documents/Github/Training-TDV/tdv3-3-25-f32-color.pth",
+  "matched": "/home/paul/Documents/Github/Training-TDV/runs/gg_uniform_s0_50k_resumable/best.pth",
+  "data": "/home/paul/Documents/Github/Training-TDV/datasets/bsds500",
+  "seed": 1234,
+  "sigma_ref": 25.0,
+  "fixed_scale": "sigma_ref/sigma",
+  "matched_scale": 1,
+  "variable_protocol": "uniform",
+  "first_label": "G-L2 oficial 100k",
+  "second_label": "G-L2 uniforme 50k",
+  "sigmas": [
+    5.0,
+    10.0,
+    15.0,
+    25.0,
+    35.0,
+    50.0,
+    75.0,
+    100.0
+  ],
+  "device": "cuda",
+  "clip_input": false,
+  "clip_output": false
+}

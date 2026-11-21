@@ -1,0 +1,79 @@
+{
+  "models": [
+    {
+      "label": "G-L2 oficial 100k + Anscombe",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/tdv3-3-25-f32-color.pth",
+      "iteration": null,
+      "method": "anscombe",
+      "clip_output": true,
+      "lambda_scaling": "unchanged",
+      "T": 0.024726811796426773,
+      "lambda_checkpoint": 0.1045219898223877,
+      "S": 10,
+      "castle": {
+        "psnr": 31.226530075548496,
+        "ssim": 0.8974154591560364,
+        "crop_psnr": 30.84633902658675,
+        "crop_ssim": 0.9365660548210144
+      }
+    },
+    {
+      "label": "P-P uniforme 50k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_uniform_p5_100_s0_50k_resumable/best.pth",
+      "iteration": 50000,
+      "method": "pp",
+      "clip_output": false,
+      "lambda_scaling": "internal",
+      "T": 0.11340684443712234,
+      "lambda_checkpoint": 0.08584168553352356,
+      "S": 10,
+      "castle": {
+        "psnr": 31.141018464262302,
+        "ssim": 0.8958912491798401,
+        "crop_psnr": 30.753296066224898,
+        "crop_ssim": 0.9365661144256592
+      }
+    },
+    {
+      "label": "P-L2 uniforme 50k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pl2_uniform_p5_100_s0_50k/best.pth",
+      "iteration": 49000,
+      "method": "pl2",
+      "clip_output": false,
+      "lambda_scaling": "unchanged",
+      "T": 0.12647631764411926,
+      "lambda_checkpoint": 0.03308751434087753,
+      "S": 10,
+      "castle": {
+        "psnr": 31.171069383225777,
+        "ssim": 0.8958084583282471,
+        "crop_psnr": 30.792014088537076,
+        "crop_ssim": 0.9370471835136414
+      }
+    }
+  ],
+  "train_peak": 50,
+  "peaks": [
+    5.0,
+    10.0,
+    20.0,
+    30.0,
+    50.0,
+    100.0,
+    500.0,
+    1000.0
+  ],
+  "seed": 1234,
+  "castle_image": "/home/paul/Documents/Github/Training-TDV/water-castle.png",
+  "castle_peak": 30.0,
+  "crop": [
+    0,
+    100,
+    150,
+    150
+  ],
+  "lambda_scaling": "per_model",
+  "sigma_ref": 25.0,
+  "clip_metrics": "per_model",
+  "png": "clip [0,1], RGB8 for display; crop PSNR from unquantized reconstruction"
+}

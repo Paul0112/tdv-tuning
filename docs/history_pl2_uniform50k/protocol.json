@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pl2_uniform_p5_100_s0_50k/last.pth",
+  "history": "/home/paul/Documents/Github/Training-TDV/runs/pl2_uniform_p5_100_s0_50k/history.json",
+  "label": "P-L2 uniforme 50k",
+  "points": 50,
+  "first_iteration": 1000,
+  "last_iteration": 50000,
+  "metric": "PSNR de validacion registrado, sin suavizado ni interpolacion",
+  "note": "Se grafica todo history.json de la corrida, aunque el checkpoint seleccionado sea anterior"
+}

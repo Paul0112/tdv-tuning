@@ -1,0 +1,69 @@
+{
+  "models": [
+    {
+      "label": "P-P uniforme 10k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_uniform_p5_100_s0_10k/best.pth",
+      "iteration": 9000,
+      "T": 0.10890553891658783,
+      "lambda_checkpoint": 0.07253555208444595,
+      "S": 10,
+      "castle": {
+        "psnr": 30.839265738260934,
+        "ssim": 0.8907018303871155,
+        "crop_psnr": 30.403572931046718,
+        "crop_ssim": 0.9327883124351501
+      }
+    },
+    {
+      "label": "P-P uniforme 30k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_uniform_p5_100_s0_30k/best.pth",
+      "iteration": 29000,
+      "T": 0.10976861417293549,
+      "lambda_checkpoint": 0.08354561030864716,
+      "S": 10,
+      "castle": {
+        "psnr": 31.0963859998064,
+        "ssim": 0.8944215178489685,
+        "crop_psnr": 30.700420625817024,
+        "crop_ssim": 0.9355783462524414
+      }
+    },
+    {
+      "label": "P-P uniforme 50k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_uniform_p5_100_s0_50k_resumable/best.pth",
+      "iteration": 50000,
+      "T": 0.11340684443712234,
+      "lambda_checkpoint": 0.08584168553352356,
+      "S": 10,
+      "castle": {
+        "psnr": 31.141016491760283,
+        "ssim": 0.8958911895751953,
+        "crop_psnr": 30.75327922858371,
+        "crop_ssim": 0.9365658164024353
+      }
+    }
+  ],
+  "train_peak": 50,
+  "peaks": [
+    5.0,
+    10.0,
+    20.0,
+    30.0,
+    50.0,
+    100.0,
+    500.0,
+    1000.0
+  ],
+  "seed": 1234,
+  "castle_image": "/home/paul/Documents/Github/Training-TDV/water-castle.png",
+  "castle_peak": 30,
+  "crop": [
+    0,
+    100,
+    150,
+    150
+  ],
+  "lambda_scaling": "internal: lambda_checkpoint * peak/peak_reference",
+  "clip_metrics": false,
+  "png": "clip [0,1], RGB8 for display; crop PSNR from unquantized reconstruction"
+}

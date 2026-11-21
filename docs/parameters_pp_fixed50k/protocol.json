@@ -1,0 +1,10 @@
+{
+  "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_peak50_s0_50k_resumable/last.pth",
+  "history": "/home/paul/Documents/Github/Training-TDV/runs/pp_peak50_s0_50k_resumable/history.json",
+  "label": "P-P fijo 50k",
+  "points": 50,
+  "first_iteration": 1000,
+  "last_iteration": 50000,
+  "parameters": "T y lambda aprendidos, sin escalado de inferencia por peak",
+  "note": "Todo el historial registrado, sin suavizado; la frecuencia es la de evaluacion, no cada paso de Adam"
+}

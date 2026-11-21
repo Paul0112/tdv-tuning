@@ -1,0 +1,43 @@
+{
+  "image": "/home/paul/Documents/Github/Training-TDV/water-castle.png",
+  "seed": 1234,
+  "crop": [
+    0,
+    100,
+    150,
+    150
+  ],
+  "noise": "sigma",
+  "level": 15,
+  "png": "RGB 8bit, clipped for display only",
+  "noisy": {
+    "psnr": 24.608859940206507,
+    "ssim": 0.4841555655002594,
+    "crop_psnr": 24.624659190924984,
+    "crop_ssim": 0.47948965430259705
+  },
+  "results": {
+    "fixed__Training-TDV": {
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/tdv3-3-25-f32-color.pth",
+      "anscombe": "none",
+      "blind": false,
+      "metrics": {
+        "psnr": 34.91909210652335,
+        "ssim": 0.9338130950927734,
+        "crop_psnr": 35.101381142988004,
+        "crop_ssim": 0.9577359557151794
+      }
+    },
+    "matched__gg_uniform_s0_50k_resumable": {
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/gg_uniform_s0_50k_resumable/best.pth",
+      "anscombe": "none",
+      "blind": true,
+      "metrics": {
+        "psnr": 34.858241139995144,
+        "ssim": 0.933459460735321,
+        "crop_psnr": 35.173965671050325,
+        "crop_ssim": 0.9605276584625244
+      }
+    }
+  }
+}

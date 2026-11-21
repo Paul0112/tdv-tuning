@@ -1,0 +1,83 @@
+{
+  "models": [
+    {
+      "label": "P-P fijo 10k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_peak50_s0_10k/best.pth",
+      "iteration": 10000,
+      "T": 0.10086220502853394,
+      "lambda_checkpoint": 0.09635499864816666,
+      "S": 10,
+      "castle": {
+        "psnr": 30.500639233070483,
+        "ssim": 0.8752071857452393,
+        "crop_psnr": 30.12065962670085,
+        "crop_ssim": 0.9048808217048645
+      }
+    },
+    {
+      "label": "P-P fijo 20k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_peak50_s0_20k/best.pth",
+      "iteration": 20000,
+      "T": 0.0970262661576271,
+      "lambda_checkpoint": 0.11288419365882874,
+      "S": 10,
+      "castle": {
+        "psnr": 30.761619141365372,
+        "ssim": 0.889182984828949,
+        "crop_psnr": 30.483438093702585,
+        "crop_ssim": 0.9302219748497009
+      }
+    },
+    {
+      "label": "P-P fijo 30k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_peak50_s0_30k/best.pth",
+      "iteration": 27000,
+      "T": 0.09632434695959091,
+      "lambda_checkpoint": 0.11601711064577103,
+      "S": 10,
+      "castle": {
+        "psnr": 30.971478721992813,
+        "ssim": 0.8933503031730652,
+        "crop_psnr": 30.643278120253704,
+        "crop_ssim": 0.9360072612762451
+      }
+    },
+    {
+      "label": "P-P fijo 50k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_peak50_s0_50k_resumable/best.pth",
+      "iteration": 50000,
+      "T": 0.09639076888561249,
+      "lambda_checkpoint": 0.11924901604652405,
+      "S": 10,
+      "castle": {
+        "psnr": 30.908842703259726,
+        "ssim": 0.887326717376709,
+        "crop_psnr": 30.666237064322242,
+        "crop_ssim": 0.9284842610359192
+      }
+    }
+  ],
+  "train_peak": 50,
+  "peaks": [
+    5.0,
+    10.0,
+    20.0,
+    30.0,
+    50.0,
+    100.0,
+    500.0,
+    1000.0
+  ],
+  "seed": 1234,
+  "castle_image": "/home/paul/Documents/Github/Training-TDV/water-castle.png",
+  "castle_peak": 30,
+  "crop": [
+    0,
+    100,
+    150,
+    150
+  ],
+  "lambda_scaling": "lambda_checkpoint * peak/train_peak",
+  "clip_metrics": false,
+  "png": "clip [0,1], RGB8 for display; crop PSNR from unquantized reconstruction"
+}

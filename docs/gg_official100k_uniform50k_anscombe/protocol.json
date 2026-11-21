@@ -1,0 +1,37 @@
+{
+  "fixed": "/home/paul/Documents/Github/Training-TDV/tdv3-3-25-f32-color.pth",
+  "matched": "/home/paul/Documents/Github/Training-TDV/runs/gg_uniform_s0_50k_resumable/best.pth",
+  "checkpoint_iterations": {
+    "fixed": null,
+    "matched": 48000
+  },
+  "data": "/home/paul/Documents/Github/Training-TDV/datasets/bsds500",
+  "seed": 1234,
+  "train_peak": 50,
+  "anscombe": "unbiased",
+  "sigma_ref": 25.0,
+  "pp_vs_gg": false,
+  "variable_uniform": true,
+  "pp_relative_arms": null,
+  "first_label": "G-L2 oficial 100k + Anscombe",
+  "second_label": "G-L2 uniforme 50k + Anscombe",
+  "first_pl2": false,
+  "second_pl2": false,
+  "fixed_lambda_scale": "unchanged",
+  "matched_lambda_scale": "unchanged",
+  "anscombe_fixed_input_scale": "sigma_ref/sigma_anscombe",
+  "anscombe_matched_input_scale": 1,
+  "peaks": [
+    5.0,
+    10.0,
+    20.0,
+    30.0,
+    50.0,
+    100.0,
+    500.0,
+    1000.0
+  ],
+  "device": "cuda",
+  "clip_input": false,
+  "clip_output": true
+}
