@@ -1,10 +1,7 @@
 # TDV, Ruido Poisson y Datos Astronómicos
 
-Este repositorio reúne los experimentos de una sobre la aplicación de Total Deep Variation (TDV) a imágenes con ruido Poisson, con énfasis y objetivo final al apartado astronómico. Para ello, como punto de partida se empleó el modelo de Kobler et al. de [VLOGroup/tdv](https://github.com/VLOGroup/tdv), entrenado para reducir ruido gaussiano en imágenes naturales. El objetivo principal fue estudiar cómo responde TDV al cambio de distribución del ruido y qué adaptaciones permiten aplicarlo a imágenes dominadas por ruido de conteo de modo de dilucidar posibles líneas a seguir como la formulación de un nuevo entranamineto adaptado al ruido poisson (degradaciones poisson, variacion de degradacion, trasnformadas, etc). Por lo que el estudio se dividió en 2 etapads:
+Este repositorio reúne los experimentos de una sobre la aplicación de Total Deep Variation (TDV) a imágenes con ruido Poisson, con énfasis y objetivo final al apartado astronómico. Para ello, como punto de partida se empleó el modelo de Kobler et al. de [VLOGroup/tdv](https://github.com/VLOGroup/tdv), entrenado para reducir ruido gaussiano en imágenes naturales. El objetivo principal fue estudiar cómo responde TDV al cambio de distribución del ruido y qué adaptaciones permiten aplicarlo a imágenes dominadas por ruido de conteo de modo de dilucidar posibles líneas a seguir como la formulación de un nuevo entranamineto adaptado al ruido poisson (degradaciones poisson, variacion de degradacion, trasnformadas, etc). Por lo que el estudio se dividió en 2 etapas:
 
-La primera exploró el comportamiento del modelo con los pesos publicados por los autores. Se estudió su sensibilidad a los parámetros de inferencia, a la profundidad de bits, al recorte de intensidades y al tipo de ruido. También se aplicó TDV a imágenes astronómicas y se hicieron las primeras pruebas con la transformada de Anscombe y la evaluación añadida con fotometría por apertura.
-
-La segunda etapa se centró en adaptar y reentrenar TDV para ruido Poisson. Se compararon las fidelidades cuadrática (P-L2) y Poisson (P-P), se estudió cómo incorporar esta última al esquema proximal y se investigaron problemas de estabilidad durante el entrenamiento. Luego se evaluó el efecto de entrenar con niveles de ruido fijos o variables y se compararon los modelos obtenidos con el modelo gaussiano más Anscombe, tanto en imágenes naturales como astronómicas.
 
 <p align="center">
   <img src="docs/results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/z.png" width="46%" alt="Núcleo de M42 con ruido Poisson añadido a peak 20">
@@ -12,6 +9,11 @@ La segunda etapa se centró en adaptar y reentrenar TDV para ruido Poisson. Se c
 </p>
 
 *Núcleo de M42 a peak 20. A la izquierda, observación con ruido Poisson añadido (19,69 dB). A la derecha, reconstrucción con modelo P-P de 100.000 iteraciones (36,08 dB).* 
+
+
+La primera exploró el comportamiento del modelo con los pesos publicados por los autores. Se estudió su sensibilidad a los parámetros de inferencia, a la profundidad de bits, al recorte de intensidades y al tipo de ruido. También se aplicó TDV a imágenes astronómicas y se hicieron las primeras pruebas con la transformada de Anscombe y la evaluación añadida con fotometría por apertura.
+
+La segunda etapa se centró en adaptar y reentrenar TDV para ruido Poisson. Se compararon las fidelidades cuadrática (P-L2) y Poisson (P-P), se estudió cómo incorporar esta última al esquema proximal y se investigaron problemas de estabilidad durante el entrenamiento. Luego se evaluó el efecto de entrenar con niveles de ruido fijos o variables y se compararon los modelos obtenidos con el modelo gaussiano más Anscombe, tanto en imágenes naturales como astronómicas.
 ## Estructura principal
 
 ```text
