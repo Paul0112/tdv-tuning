@@ -15,7 +15,7 @@ Para efecto de datos, se usan [Astronomical Image Denoising Dataset](https://www
 Se usan las imágenes de `clean/` del [Astronomical Image Denoising Dataset](https://www.kaggle.com/datasets/rudraa07/astronomical-image-denoising-dataset) como referencias y les añadimos ruido Poisson sintético para cada *peak* del barrido.
 
 <p align="center">
-  <img src="mediciones/astroset_poisson_100k/comparison_peaks.png" width="1000" alt="PSNR y SSIM medios frente al peak para los tres modelos y la entrada ruidosa."><br>
+  <img src="../results/astroset_poisson_100k/comparison_peaks.png" width="1000" alt="PSNR y SSIM medios frente al peak para los tres modelos y la entrada ruidosa."><br>
   <em>PSNR y SSIM medios sobre 600 referencias PNG de Astroset con ruido Poisson sintético.</em>
 </p>
 
@@ -125,89 +125,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
     <label for="lmc-estrellas-peak-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-recon">
-    <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/z.png" alt="Observación de LMC · campo denso" loading="lazy"></figure>
+    <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/z.png" alt="Observación de LMC · campo denso" loading="lazy"></figure>
     <div class="astro-models astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_stars_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_stars_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -233,89 +233,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="lmc-estrellas-peak-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/z.png" alt="Campo denso de estrellas: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/z.png" alt="Campo denso de estrellas: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_stars_crop/campo_denso/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -343,89 +343,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
     <label for="m20-verde-peak-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-recon">
-    <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/z.png" alt="Observación de M20 · canal verde" loading="lazy"></figure>
+    <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/z.png" alt="Observación de M20 · canal verde" loading="lazy"></figure>
     <div class="astro-models astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/m20_greennoise_G/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/m20_greennoise_G/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -451,89 +451,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="m20-verde-peak-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/z.png" alt="Estrella brillante: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/z.png" alt="Estrella brillante: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/estrella_beam/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/estrella_beam/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -558,89 +558,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="m20-verde-peak-zoom-2-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/z.png" alt="Brazo inferior: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/z.png" alt="Brazo inferior: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/m20_greennoise_G/brazo_inferior/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/m20_greennoise_G/brazo_inferior/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -673,89 +673,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
     <label for="b33-brazo-peak-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-recon">
-    <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/z.png" alt="Observación de B33 · brazo de la nebulosidad" loading="lazy"></figure>
+    <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/z.png" alt="Observación de B33 · brazo de la nebulosidad" loading="lazy"></figure>
     <div class="astro-models astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_arm_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_arm_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -781,89 +781,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="b33-brazo-peak-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/z.png" alt="Borde de la nebulosidad: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/z.png" alt="Borde de la nebulosidad: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_arm_crop/borde_nebular/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -892,89 +892,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
     <label for="b33-haz-peak-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-recon">
-    <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/z.png" alt="Observación de B33 · región del haz" loading="lazy"></figure>
+    <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/z.png" alt="Observación de B33 · región del haz" loading="lazy"></figure>
     <div class="astro-models astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_beam_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_beam_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -1000,89 +1000,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="b33-haz-peak-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/z.png" alt="Estrella brillante: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/z.png" alt="Estrella brillante: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/estrella_beam/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -1107,89 +1107,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="b33-haz-peak-zoom-2-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/z.png" alt="Nebulosidad superior derecha: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/z.png" alt="Nebulosidad superior derecha: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_beam_crop/nebulosidad_superior_derecha/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -1218,89 +1218,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
     <label for="b33-estrellas-peak-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-recon">
-    <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/z.png" alt="Observación de B33 · campo estelar" loading="lazy"></figure>
+    <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/z.png" alt="Observación de B33 · campo estelar" loading="lazy"></figure>
     <div class="astro-models astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_3255_750s_stars_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_3255_750s_stars_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -1326,89 +1326,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="b33-estrellas-peak-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/z.png" alt="Centro del campo estelar: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/z.png" alt="Centro del campo estelar: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_3255_750s_stars_crop/campo_estelar/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -1437,89 +1437,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
     <label for="lmc-nebulosa-peak-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-recon">
-    <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/z.png" alt="Observación de LMC · región de nebulosidad" loading="lazy"></figure>
+    <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/z.png" alt="Observación de LMC · región de nebulosidad" loading="lazy"></figure>
     <div class="astro-models astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/l_2730_750s_neb/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/l_2730_750s_neb/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -1545,89 +1545,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="lmc-nebulosa-peak-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/z.png" alt="Centro de la nebulosidad: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/z.png" alt="Centro de la nebulosidad: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/centro/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/centro/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -1652,89 +1652,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="lmc-nebulosa-peak-zoom-2-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/z.png" alt="Esquina superior izquierda: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/z.png" alt="Esquina superior izquierda: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/l_2730_750s_neb/esquina_superior_izquierda/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -1766,89 +1766,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
     <label for="malin-1-peak-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-recon">
-    <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/z.png" alt="Observación de Malin 1 · núcleo y estructura exterior" loading="lazy"></figure>
+    <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/Malin1_crop/z.png" alt="Observación de Malin 1 · núcleo y estructura exterior" loading="lazy"></figure>
     <div class="astro-models astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-    <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-    <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/Malin1_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/Malin1_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -1874,89 +1874,89 @@ Cada recorte compara la observación *z* con P-P uniforme 100k, P-L2 uniforme 10
         <label for="malin-1-peak-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-recon">
-        <figure><figcaption>Observación z</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/z.png" alt="Núcleo de Malin 1: observación ampliada" loading="lazy"></figure>
+        <figure><figcaption>Observación z</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/z.png" alt="Núcleo de Malin 1: observación ampliada" loading="lazy"></figure>
       <div class="astro-models astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_10/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_10/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_10/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_20/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_20/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_20/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_30/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_30/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_30/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_50/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_50/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_50/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_100/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_100/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_100/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_500/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_500/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_500/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-models astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_1000/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_1000/x_pp.png" alt="Reconstrucción del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/x_pl2.png" alt="Reconstrucción del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_1000/x_anscombe.png" alt="Reconstrucción del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
       <div class="astro-residuals astro-peak-5">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 5" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 5" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-10">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_10/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_10/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 10" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_10/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 10" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-20">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_20/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_20/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 20" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_20/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 20" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-30">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_30/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_30/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 30" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_30/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 30" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-50">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_50/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_50/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 50" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_50/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 50" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-100">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_100/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_100/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 100" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_100/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 100" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-500">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_500/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_500/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 500" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_500/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 500" loading="lazy"></figure>
       </div>
       <div class="astro-residuals astro-peak-1000">
-        <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_1000/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
-        <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test_lineal/zooms/Malin1_crop/nucleo/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_1000/z_minus_x_pp.png" alt="Residuo del zoom de P-P 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_5/z_minus_x_pl2.png" alt="Residuo del zoom de P-L2 100k, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_v2/zooms/Malin1_crop/nucleo/peak_1000/z_minus_x_anscombe.png" alt="Residuo del zoom de TDV + Anscombe, peak 1000" loading="lazy"></figure>
       </div>
       </details>
     </div>
@@ -2001,142 +2001,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
     <label for="synthetic-m42-nucleo-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-reference">
-    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/y.png" alt="Referencia y de M42 · núcleo brillante" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 13,67 dB · SSIM 0,0859</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 16,66 dB · SSIM 0,1461</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 19,69 dB · SSIM 0,2360</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 21,43 dB · SSIM 0,3023</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 23,66 dB · SSIM 0,3975</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 26,69 dB · SSIM 0,5374</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 33,67 dB · SSIM 0,8134</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 36,68 dB · SSIM 0,8880</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/y.png" alt="Referencia y de M42 · núcleo brillante" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 13,67 dB · SSIM 0,0859</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 16,66 dB · SSIM 0,1461</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 19,69 dB · SSIM 0,2360</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 21,43 dB · SSIM 0,3023</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 23,66 dB · SSIM 0,3975</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 26,69 dB · SSIM 0,5374</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 33,67 dB · SSIM 0,8134</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 36,68 dB · SSIM 0,8880</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
   </div>
   <div class="astro-synthetic-models">
     <div class="astro-models astro-peak-5">
-      <figure><figcaption>P-P 100k<br><small>PSNR 33,47 dB · SSIM 0,8710</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 33,48 dB · SSIM 0,8681</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 33,25 dB · SSIM 0,8669</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 33,47 dB · SSIM 0,8710</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 33,48 dB · SSIM 0,8681</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 33,25 dB · SSIM 0,8669</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-      <figure><figcaption>P-P 100k<br><small>PSNR 34,87 dB · SSIM 0,8862</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 34,96 dB · SSIM 0,8875</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 34,96 dB · SSIM 0,8856</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 34,87 dB · SSIM 0,8862</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 34,96 dB · SSIM 0,8875</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 34,96 dB · SSIM 0,8856</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-      <figure><figcaption>P-P 100k<br><small>PSNR 36,08 dB · SSIM 0,8974</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 36,08 dB · SSIM 0,8974</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,24 dB · SSIM 0,8975</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 36,08 dB · SSIM 0,8974</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 36,08 dB · SSIM 0,8974</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,24 dB · SSIM 0,8975</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-      <figure><figcaption>P-P 100k<br><small>PSNR 36,72 dB · SSIM 0,9032</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 36,69 dB · SSIM 0,9023</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,93 dB · SSIM 0,9028</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 36,72 dB · SSIM 0,9032</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 36,69 dB · SSIM 0,9023</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,93 dB · SSIM 0,9028</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-      <figure><figcaption>P-P 100k<br><small>PSNR 37,36 dB · SSIM 0,9092</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 37,25 dB · SSIM 0,9074</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 37,66 dB · SSIM 0,9089</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 37,36 dB · SSIM 0,9092</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 37,25 dB · SSIM 0,9074</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 37,66 dB · SSIM 0,9089</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-      <figure><figcaption>P-P 100k<br><small>PSNR 38,21 dB · SSIM 0,9180</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 37,90 dB · SSIM 0,9127</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,66 dB · SSIM 0,9182</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 38,21 dB · SSIM 0,9180</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 37,90 dB · SSIM 0,9127</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,66 dB · SSIM 0,9182</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-      <figure><figcaption>P-P 100k<br><small>PSNR 40,61 dB · SSIM 0,9475</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 38,48 dB · SSIM 0,9173</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 40,64 dB · SSIM 0,9404</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 40,61 dB · SSIM 0,9475</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 38,48 dB · SSIM 0,9173</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 40,64 dB · SSIM 0,9404</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-      <figure><figcaption>P-P 100k<br><small>PSNR 41,83 dB · SSIM 0,9602</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 38,46 dB · SSIM 0,9164</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 41,63 dB · SSIM 0,9512</small></figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 41,83 dB · SSIM 0,9602</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 38,46 dB · SSIM 0,9164</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 41,63 dB · SSIM 0,9512</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details>
     <summary>Ver residuos y − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -2162,142 +2162,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
         <label for="synthetic-m42-nucleo-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-reference">
-        <figure><figcaption>Referencia y</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/y.png" alt="Brazos inferiores a la izquierda: referencia ampliada" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 5" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 10" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 20" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 30" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 50" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 100" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 500" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>Referencia y</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/y.png" alt="Brazos inferiores a la izquierda: referencia ampliada" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 5" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 10" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 20" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 30" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 50" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 100" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 500" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/z.png" alt="Brazos inferiores a la izquierda: observación ampliada, peak 1000" loading="lazy"></figure>
       </div>
       <div class="astro-synthetic-models">
         <div class="astro-models astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/x_pp.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/x_pl2.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/x_anscombe.png" alt="Brazos inferiores a la izquierda: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/z_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/z_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/z_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
       <details>
         <summary>Ver residuos del zoom y − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_5/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_10/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_20/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_30/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_50/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_100/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_500/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/y_minus_x_pp.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/y_minus_x_pl2.png" alt="Brazos inferiores a la izquierda: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_inferiores_izquierda/peak_1000/y_minus_x_anscombe.png" alt="Brazos inferiores a la izquierda: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
     </div>
@@ -2322,142 +2322,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
         <label for="synthetic-m42-nucleo-zoom-2-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-reference">
-        <figure><figcaption>Referencia y</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/y.png" alt="Brazos oscuros a la derecha: referencia ampliada" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 5" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 10" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 20" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 30" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 50" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 100" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 500" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>Referencia y</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/y.png" alt="Brazos oscuros a la derecha: referencia ampliada" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 5" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 10" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 20" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 30" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 50" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 100" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 500" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/z.png" alt="Brazos oscuros a la derecha: observación ampliada, peak 1000" loading="lazy"></figure>
       </div>
       <div class="astro-synthetic-models">
         <div class="astro-models astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/x_pp.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/x_pl2.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/x_anscombe.png" alt="Brazos oscuros a la derecha: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/z_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/z_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/z_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
       <details>
         <summary>Ver residuos del zoom y − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_5/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_10/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_20/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_30/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_50/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_100/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_500/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/y_minus_x_pp.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/y_minus_x_pl2.png" alt="Brazos oscuros a la derecha: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop/brazos_oscuros_derecha/peak_1000/y_minus_x_anscombe.png" alt="Brazos oscuros a la derecha: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
     </div>
@@ -2486,142 +2486,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
     <label for="synthetic-m42-difusa-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-reference">
-    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/y.png" alt="Referencia y de M42 · estrellas y nebulosidad tenue" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 17,24 dB · SSIM 0,1126</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 20,24 dB · SSIM 0,1916</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 23,21 dB · SSIM 0,3054</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 24,99 dB · SSIM 0,3872</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 27,23 dB · SSIM 0,4996</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 30,21 dB · SSIM 0,6502</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 37,22 dB · SSIM 0,8928</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 40,23 dB · SSIM 0,9421</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/y.png" alt="Referencia y de M42 · estrellas y nebulosidad tenue" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 17,24 dB · SSIM 0,1126</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 20,24 dB · SSIM 0,1916</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 23,21 dB · SSIM 0,3054</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 24,99 dB · SSIM 0,3872</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 27,23 dB · SSIM 0,4996</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 30,21 dB · SSIM 0,6502</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 37,22 dB · SSIM 0,8928</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 40,23 dB · SSIM 0,9421</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
   </div>
   <div class="astro-synthetic-models">
     <div class="astro-models astro-peak-5">
-      <figure><figcaption>P-P 100k<br><small>PSNR 33,66 dB · SSIM 0,8647</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 33,78 dB · SSIM 0,8667</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 33,47 dB · SSIM 0,8609</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 33,66 dB · SSIM 0,8647</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 33,78 dB · SSIM 0,8667</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 33,47 dB · SSIM 0,8609</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-      <figure><figcaption>P-P 100k<br><small>PSNR 34,80 dB · SSIM 0,8760</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 34,87 dB · SSIM 0,8758</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 34,96 dB · SSIM 0,8753</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 34,80 dB · SSIM 0,8760</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 34,87 dB · SSIM 0,8758</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 34,96 dB · SSIM 0,8753</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-      <figure><figcaption>P-P 100k<br><small>PSNR 35,71 dB · SSIM 0,8840</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 35,70 dB · SSIM 0,8827</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,10 dB · SSIM 0,8834</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 35,71 dB · SSIM 0,8840</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 35,70 dB · SSIM 0,8827</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,10 dB · SSIM 0,8834</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-      <figure><figcaption>P-P 100k<br><small>PSNR 36,21 dB · SSIM 0,8888</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 36,10 dB · SSIM 0,8857</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,73 dB · SSIM 0,8871</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 36,21 dB · SSIM 0,8888</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 36,10 dB · SSIM 0,8857</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,73 dB · SSIM 0,8871</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-      <figure><figcaption>P-P 100k<br><small>PSNR 36,73 dB · SSIM 0,8948</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 36,45 dB · SSIM 0,8882</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 37,39 dB · SSIM 0,8912</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 36,73 dB · SSIM 0,8948</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 36,45 dB · SSIM 0,8882</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 37,39 dB · SSIM 0,8912</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-      <figure><figcaption>P-P 100k<br><small>PSNR 37,39 dB · SSIM 0,9046</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 36,83 dB · SSIM 0,8908</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,18 dB · SSIM 0,9000</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 37,39 dB · SSIM 0,9046</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 36,83 dB · SSIM 0,8908</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,18 dB · SSIM 0,9000</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-      <figure><figcaption>P-P 100k<br><small>PSNR 39,77 dB · SSIM 0,9452</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 37,11 dB · SSIM 0,8919</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 39,84 dB · SSIM 0,9249</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 39,77 dB · SSIM 0,9452</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 37,11 dB · SSIM 0,8919</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 39,84 dB · SSIM 0,9249</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-      <figure><figcaption>P-P 100k<br><small>PSNR 41,10 dB · SSIM 0,9625</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 37,18 dB · SSIM 0,8916</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 40,88 dB · SSIM 0,9393</small></figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 41,10 dB · SSIM 0,9625</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 37,18 dB · SSIM 0,8916</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 40,88 dB · SSIM 0,9393</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details>
     <summary>Ver residuos y − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M42_clean_crop_02/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M42_clean_crop_02/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -2647,142 +2647,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
         <label for="synthetic-m42-difusa-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-reference">
-        <figure><figcaption>Referencia y</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/y.png" alt="Centro del campo estelar: referencia ampliada" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/z.png" alt="Centro del campo estelar: observación ampliada, peak 5" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/z.png" alt="Centro del campo estelar: observación ampliada, peak 10" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/z.png" alt="Centro del campo estelar: observación ampliada, peak 20" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/z.png" alt="Centro del campo estelar: observación ampliada, peak 30" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/z.png" alt="Centro del campo estelar: observación ampliada, peak 50" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/z.png" alt="Centro del campo estelar: observación ampliada, peak 100" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/z.png" alt="Centro del campo estelar: observación ampliada, peak 500" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/z.png" alt="Centro del campo estelar: observación ampliada, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>Referencia y</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/y.png" alt="Centro del campo estelar: referencia ampliada" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/z.png" alt="Centro del campo estelar: observación ampliada, peak 5" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/z.png" alt="Centro del campo estelar: observación ampliada, peak 10" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/z.png" alt="Centro del campo estelar: observación ampliada, peak 20" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/z.png" alt="Centro del campo estelar: observación ampliada, peak 30" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/z.png" alt="Centro del campo estelar: observación ampliada, peak 50" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/z.png" alt="Centro del campo estelar: observación ampliada, peak 100" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/z.png" alt="Centro del campo estelar: observación ampliada, peak 500" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/z.png" alt="Centro del campo estelar: observación ampliada, peak 1000" loading="lazy"></figure>
       </div>
       <div class="astro-synthetic-models">
         <div class="astro-models astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/x_pp.png" alt="Centro del campo estelar: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/x_pl2.png" alt="Centro del campo estelar: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/x_anscombe.png" alt="Centro del campo estelar: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/z_minus_x_pp.png" alt="Centro del campo estelar: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/z_minus_x_pl2.png" alt="Centro del campo estelar: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/z_minus_x_anscombe.png" alt="Centro del campo estelar: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
       <details>
         <summary>Ver residuos del zoom y − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_5/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_5/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_10/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_10/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_20/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_20/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_30/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_30/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_50/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_50/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_100/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_100/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_500/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_500/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M42_clean_crop_02/centro_estelar/peak_1000/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/y_minus_x_pp.png" alt="Centro del campo estelar: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/y_minus_x_pl2.png" alt="Centro del campo estelar: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M42_clean_crop_02/centro_estelar/peak_1000/y_minus_x_anscombe.png" alt="Centro del campo estelar: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
     </div>
@@ -2813,142 +2813,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
     <label for="synthetic-m51-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-reference">
-    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="temp/clean_poisson/M51_clean/y.png" alt="Referencia y de M51 · brazos espirales" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 14,84 dB · SSIM 0,1602</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 17,84 dB · SSIM 0,2363</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 20,86 dB · SSIM 0,3371</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 22,62 dB · SSIM 0,4031</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 24,84 dB · SSIM 0,4892</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 27,86 dB · SSIM 0,6055</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 34,84 dB · SSIM 0,8324</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 37,85 dB · SSIM 0,8980</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/y.png" alt="Referencia y de M51 · brazos espirales" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 14,84 dB · SSIM 0,1602</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 17,84 dB · SSIM 0,2363</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 20,86 dB · SSIM 0,3371</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 22,62 dB · SSIM 0,4031</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 24,84 dB · SSIM 0,4892</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 27,86 dB · SSIM 0,6055</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 34,84 dB · SSIM 0,8324</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 37,85 dB · SSIM 0,8980</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
   </div>
   <div class="astro-synthetic-models">
     <div class="astro-models astro-peak-5">
-      <figure><figcaption>P-P 100k<br><small>PSNR 38,28 dB · SSIM 0,9298</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 38,95 dB · SSIM 0,9635</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,24 dB · SSIM 0,9549</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 38,28 dB · SSIM 0,9298</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 38,95 dB · SSIM 0,9635</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,24 dB · SSIM 0,9549</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-      <figure><figcaption>P-P 100k<br><small>PSNR 39,48 dB · SSIM 0,9278</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 40,91 dB · SSIM 0,9735</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 40,59 dB · SSIM 0,9704</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 39,48 dB · SSIM 0,9278</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 40,91 dB · SSIM 0,9735</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 40,59 dB · SSIM 0,9704</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-      <figure><figcaption>P-P 100k<br><small>PSNR 41,17 dB · SSIM 0,9514</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 42,66 dB · SSIM 0,9787</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 42,67 dB · SSIM 0,9781</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 41,17 dB · SSIM 0,9514</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 42,66 dB · SSIM 0,9787</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 42,67 dB · SSIM 0,9781</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-      <figure><figcaption>P-P 100k<br><small>PSNR 42,40 dB · SSIM 0,9587</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 43,63 dB · SSIM 0,9810</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 43,75 dB · SSIM 0,9810</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 42,40 dB · SSIM 0,9587</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 43,63 dB · SSIM 0,9810</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 43,75 dB · SSIM 0,9810</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-      <figure><figcaption>P-P 100k<br><small>PSNR 43,27 dB · SSIM 0,9527</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 44,81 dB · SSIM 0,9832</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 45,06 dB · SSIM 0,9841</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 43,27 dB · SSIM 0,9527</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 44,81 dB · SSIM 0,9832</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 45,06 dB · SSIM 0,9841</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-      <figure><figcaption>P-P 100k<br><small>PSNR 44,15 dB · SSIM 0,9647</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 46,15 dB · SSIM 0,9852</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 46,66 dB · SSIM 0,9877</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 44,15 dB · SSIM 0,9647</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 46,15 dB · SSIM 0,9852</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 46,66 dB · SSIM 0,9877</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-      <figure><figcaption>P-P 100k<br><small>PSNR 46,27 dB · SSIM 0,9802</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 48,30 dB · SSIM 0,9878</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 50,14 dB · SSIM 0,9937</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 46,27 dB · SSIM 0,9802</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 48,30 dB · SSIM 0,9878</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 50,14 dB · SSIM 0,9937</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-      <figure><figcaption>P-P 100k<br><small>PSNR 47,08 dB · SSIM 0,9830</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 48,56 dB · SSIM 0,9881</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 51,48 dB · SSIM 0,9951</small></figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 47,08 dB · SSIM 0,9830</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 48,56 dB · SSIM 0,9881</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 51,48 dB · SSIM 0,9951</small></figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details>
     <summary>Ver residuos y − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/M51_clean/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/M51_clean/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -2974,142 +2974,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
         <label for="synthetic-m51-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-reference">
-        <figure><figcaption>Referencia y</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/y.png" alt="Zona de encuentro entre las galaxias: referencia ampliada" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 5" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 10" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 20" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 30" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 50" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 100" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 500" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>Referencia y</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/y.png" alt="Zona de encuentro entre las galaxias: referencia ampliada" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 5" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 10" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 20" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 30" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 50" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 100" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 500" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/z.png" alt="Zona de encuentro entre las galaxias: observación ampliada, peak 1000" loading="lazy"></figure>
       </div>
       <div class="astro-synthetic-models">
         <div class="astro-models astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/x_pp.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/x_pl2.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/x_anscombe.png" alt="Zona de encuentro entre las galaxias: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/z_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/z_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/z_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
       <details>
         <summary>Ver residuos del zoom y − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_5/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_5/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_10/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_10/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_20/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_20/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_30/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_30/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_50/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_50/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_100/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_100/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_500/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_500/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/M51_clean/encuentro_de_galaxias/peak_1000/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/y_minus_x_pp.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/y_minus_x_pl2.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/M51_clean/encuentro_de_galaxias/peak_1000/y_minus_x_anscombe.png" alt="Zona de encuentro entre las galaxias: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
     </div>
@@ -3138,142 +3138,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
     <label for="synthetic-m81-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-reference">
-    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/y.png" alt="Referencia y de M81 · disco y núcleo" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 15,80 dB · SSIM 0,1918</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 18,83 dB · SSIM 0,2595</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 21,83 dB · SSIM 0,3532</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 23,58 dB · SSIM 0,4151</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 25,78 dB · SSIM 0,5007</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 28,82 dB · SSIM 0,6211</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 35,80 dB · SSIM 0,8528</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 38,84 dB · SSIM 0,9141</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/y.png" alt="Referencia y de M81 · disco y núcleo" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 15,80 dB · SSIM 0,1918</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 18,83 dB · SSIM 0,2595</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 21,83 dB · SSIM 0,3532</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 23,58 dB · SSIM 0,4151</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 25,78 dB · SSIM 0,5007</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 28,82 dB · SSIM 0,6211</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 35,80 dB · SSIM 0,8528</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 38,84 dB · SSIM 0,9141</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
   </div>
   <div class="astro-synthetic-models">
     <div class="astro-models astro-peak-5">
-      <figure><figcaption>P-P 100k<br><small>PSNR 31,33 dB · SSIM 0,7427</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 35,21 dB · SSIM 0,9327</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 35,05 dB · SSIM 0,9152</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 31,33 dB · SSIM 0,7427</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 35,21 dB · SSIM 0,9327</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 35,05 dB · SSIM 0,9152</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-      <figure><figcaption>P-P 100k<br><small>PSNR 33,90 dB · SSIM 0,8175</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 37,18 dB · SSIM 0,9515</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,89 dB · SSIM 0,9478</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 33,90 dB · SSIM 0,8175</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 37,18 dB · SSIM 0,9515</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,89 dB · SSIM 0,9478</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-      <figure><figcaption>P-P 100k<br><small>PSNR 36,89 dB · SSIM 0,9063</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 39,06 dB · SSIM 0,9600</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,65 dB · SSIM 0,9593</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 36,89 dB · SSIM 0,9063</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 39,06 dB · SSIM 0,9600</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,65 dB · SSIM 0,9593</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-      <figure><figcaption>P-P 100k<br><small>PSNR 37,66 dB · SSIM 0,9212</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 40,00 dB · SSIM 0,9643</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 39,91 dB · SSIM 0,9658</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 37,66 dB · SSIM 0,9212</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 40,00 dB · SSIM 0,9643</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 39,91 dB · SSIM 0,9658</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-      <figure><figcaption>P-P 100k<br><small>PSNR 38,35 dB · SSIM 0,9265</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 41,04 dB · SSIM 0,9685</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 41,43 dB · SSIM 0,9712</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 38,35 dB · SSIM 0,9265</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 41,04 dB · SSIM 0,9685</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 41,43 dB · SSIM 0,9712</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-      <figure><figcaption>P-P 100k<br><small>PSNR 40,50 dB · SSIM 0,9455</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 42,08 dB · SSIM 0,9721</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 42,99 dB · SSIM 0,9775</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 40,50 dB · SSIM 0,9455</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 42,08 dB · SSIM 0,9721</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 42,99 dB · SSIM 0,9775</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-      <figure><figcaption>P-P 100k<br><small>PSNR 42,60 dB · SSIM 0,9593</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 42,99 dB · SSIM 0,9716</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 46,70 dB · SSIM 0,9877</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 42,60 dB · SSIM 0,9593</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 42,99 dB · SSIM 0,9716</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 46,70 dB · SSIM 0,9877</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-      <figure><figcaption>P-P 100k<br><small>PSNR 43,99 dB · SSIM 0,9683</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 42,83 dB · SSIM 0,9702</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 48,35 dB · SSIM 0,9908</small></figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 43,99 dB · SSIM 0,9683</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 42,83 dB · SSIM 0,9702</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 48,35 dB · SSIM 0,9908</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details>
     <summary>Ver residuos y − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m81_clean/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m81_clean/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details class="astro-zoom-details">
@@ -3299,142 +3299,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
         <label for="synthetic-m81-zoom-1-1000" data-peak="1000">Peak 1000</label>
       </div>
       <div class="astro-reference">
-        <figure><figcaption>Referencia y</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/y.png" alt="Brazos del disco, fuera del centro: referencia ampliada" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 5" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 10" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 20" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 30" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 50" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 100" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 500" loading="lazy"></figure>
-        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 1000" loading="lazy"></figure>
+        <figure><figcaption>Referencia y</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/y.png" alt="Brazos del disco, fuera del centro: referencia ampliada" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 5" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 10" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 20" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 30" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 50" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 100" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 500" loading="lazy"></figure>
+        <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/z.png" alt="Brazos del disco, fuera del centro: observación ampliada, peak 1000" loading="lazy"></figure>
       </div>
       <div class="astro-synthetic-models">
         <div class="astro-models astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-models astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/x_pp.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/x_pl2.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/x_anscombe.png" alt="Brazos del disco, fuera del centro: reconstrucción ampliada de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </div>
       <details>
         <summary>Ver residuos del zoom z − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/z_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/z_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/z_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
       <details>
         <summary>Ver residuos del zoom y − x</summary>
         <div class="astro-residuals astro-peak-5">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_5/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_5/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-10">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_10/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_10/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-20">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_20/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_20/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-30">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_30/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_30/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-50">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_50/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_50/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-100">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_100/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_100/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-500">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_500/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_500/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
         </div>
         <div class="astro-residuals astro-peak-1000">
-          <figure><figcaption>P-P 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>P-L2 100k</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-          <figure><figcaption>TDV + Anscombe</figcaption><img src="../datasets/fits/test/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/y_minus_x_pp.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/y_minus_x_pl2.png" alt="Brazos del disco, fuera del centro: residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+          <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/zooms/Harry_m81_clean/brazos_del_disco/peak_1000/y_minus_x_anscombe.png" alt="Brazos del disco, fuera del centro: residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
         </div>
       </details>
     </div>
@@ -3463,142 +3463,142 @@ Dentro de los .fits analizados, habían imágenes con una limpieza previa aparen
     <label for="synthetic-m82-1000" data-peak="1000">Peak 1000</label>
   </div>
   <div class="astro-reference">
-    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/y.png" alt="Referencia y de M82 · galaxia de canto" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 21,15 dB · SSIM 0,5894</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 24,19 dB · SSIM 0,6591</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 27,20 dB · SSIM 0,7436</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 28,96 dB · SSIM 0,7905</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 31,24 dB · SSIM 0,8422</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 34,12 dB · SSIM 0,8974</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 41,21 dB · SSIM 0,9699</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
-    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 44,23 dB · SSIM 0,9834</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
+    <figure><figcaption>Referencia y<br><small>Base de PSNR y SSIM</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/y.png" alt="Referencia y de M82 · galaxia de canto" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-5"><figcaption>Observación ruidosa z<br><small>PSNR 21,15 dB · SSIM 0,5894</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/z.png" alt="Observación z, peak 5" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-10"><figcaption>Observación ruidosa z<br><small>PSNR 24,19 dB · SSIM 0,6591</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/z.png" alt="Observación z, peak 10" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-20"><figcaption>Observación ruidosa z<br><small>PSNR 27,20 dB · SSIM 0,7436</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/z.png" alt="Observación z, peak 20" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-30"><figcaption>Observación ruidosa z<br><small>PSNR 28,96 dB · SSIM 0,7905</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/z.png" alt="Observación z, peak 30" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-50"><figcaption>Observación ruidosa z<br><small>PSNR 31,24 dB · SSIM 0,8422</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/z.png" alt="Observación z, peak 50" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-100"><figcaption>Observación ruidosa z<br><small>PSNR 34,12 dB · SSIM 0,8974</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/z.png" alt="Observación z, peak 100" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-500"><figcaption>Observación ruidosa z<br><small>PSNR 41,21 dB · SSIM 0,9699</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/z.png" alt="Observación z, peak 500" loading="lazy"></figure>
+    <figure class="astro-z astro-peak-1000"><figcaption>Observación ruidosa z<br><small>PSNR 44,23 dB · SSIM 0,9834</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/z.png" alt="Observación z, peak 1000" loading="lazy"></figure>
   </div>
   <div class="astro-synthetic-models">
     <div class="astro-models astro-peak-5">
-      <figure><figcaption>P-P 100k<br><small>PSNR 28,47 dB · SSIM 0,4372</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 36,51 dB · SSIM 0,9548</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,62 dB · SSIM 0,9548</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 28,47 dB · SSIM 0,4372</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/x_pp.png" alt="Reconstrucción de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 36,51 dB · SSIM 0,9548</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 36,62 dB · SSIM 0,9548</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-10">
-      <figure><figcaption>P-P 100k<br><small>PSNR 32,04 dB · SSIM 0,6814</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 40,14 dB · SSIM 0,9759</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,79 dB · SSIM 0,9722</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 32,04 dB · SSIM 0,6814</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/x_pp.png" alt="Reconstrucción de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 40,14 dB · SSIM 0,9759</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 38,79 dB · SSIM 0,9722</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-20">
-      <figure><figcaption>P-P 100k<br><small>PSNR 36,26 dB · SSIM 0,8831</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 42,19 dB · SSIM 0,9805</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 41,57 dB · SSIM 0,9814</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 36,26 dB · SSIM 0,8831</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/x_pp.png" alt="Reconstrucción de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 42,19 dB · SSIM 0,9805</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 41,57 dB · SSIM 0,9814</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-30">
-      <figure><figcaption>P-P 100k<br><small>PSNR 38,97 dB · SSIM 0,9268</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 43,15 dB · SSIM 0,9811</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 43,03 dB · SSIM 0,9849</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 38,97 dB · SSIM 0,9268</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/x_pp.png" alt="Reconstrucción de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 43,15 dB · SSIM 0,9811</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 43,03 dB · SSIM 0,9849</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-50">
-      <figure><figcaption>P-P 100k<br><small>PSNR 40,83 dB · SSIM 0,9436</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 43,70 dB · SSIM 0,9822</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 44,17 dB · SSIM 0,9878</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 40,83 dB · SSIM 0,9436</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/x_pp.png" alt="Reconstrucción de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 43,70 dB · SSIM 0,9822</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 44,17 dB · SSIM 0,9878</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-100">
-      <figure><figcaption>P-P 100k<br><small>PSNR 43,36 dB · SSIM 0,9663</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 44,73 dB · SSIM 0,9830</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 46,13 dB · SSIM 0,9909</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 43,36 dB · SSIM 0,9663</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/x_pp.png" alt="Reconstrucción de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 44,73 dB · SSIM 0,9830</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 46,13 dB · SSIM 0,9909</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-500">
-      <figure><figcaption>P-P 100k<br><small>PSNR 47,25 dB · SSIM 0,9875</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 46,24 dB · SSIM 0,9838</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 50,07 dB · SSIM 0,9955</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 47,25 dB · SSIM 0,9875</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/x_pp.png" alt="Reconstrucción de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 46,24 dB · SSIM 0,9838</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 50,07 dB · SSIM 0,9955</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-models astro-peak-1000">
-      <figure><figcaption>P-P 100k<br><small>PSNR 48,76 dB · SSIM 0,9916</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k<br><small>PSNR 46,17 dB · SSIM 0,9836</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe<br><small>PSNR 51,96 dB · SSIM 0,9970</small></figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k<br><small>PSNR 48,76 dB · SSIM 0,9916</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/x_pp.png" alt="Reconstrucción de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k<br><small>PSNR 46,17 dB · SSIM 0,9836</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/x_pl2.png" alt="Reconstrucción de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe<br><small>PSNR 51,96 dB · SSIM 0,9970</small></figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/x_anscombe.png" alt="Reconstrucción de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </div>
   <details>
     <summary>Ver residuos z − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/z_minus_x_pp.png" alt="Residuo z menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/z_minus_x_pl2.png" alt="Residuo z menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/z_minus_x_anscombe.png" alt="Residuo z menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
   <details>
     <summary>Ver residuos y − x</summary>
     <div class="astro-residuals astro-peak-5">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 5" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_5/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 5" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-10">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 10" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_10/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 10" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-20">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 20" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_20/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 20" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-30">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 30" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_30/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 30" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-50">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 50" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_50/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 50" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-100">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 100" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_100/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 100" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-500">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 500" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_500/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 500" loading="lazy"></figure>
     </div>
     <div class="astro-residuals astro-peak-1000">
-      <figure><figcaption>P-P 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>P-L2 100k</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
-      <figure><figcaption>TDV + Anscombe</figcaption><img src="temp/clean_poisson/Harry_m82_clean/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-P 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/y_minus_x_pp.png" alt="Residuo y menos x de P-P 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>P-L2 100k</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/y_minus_x_pl2.png" alt="Residuo y menos x de P-L2 100k, peak 1000" loading="lazy"></figure>
+      <figure><figcaption>TDV + Anscombe</figcaption><img src="../results/astro_set_historico/clean_poisson/Harry_m82_clean/peak_1000/y_minus_x_anscombe.png" alt="Residuo y menos x de TDV + Anscombe, peak 1000" loading="lazy"></figure>
     </div>
   </details>
 </section>
@@ -3617,41 +3617,41 @@ Las estrellas se seleccionan sobre la referencia *y*. Para cada fuente se usan e
 <details>
   <summary><strong>M81</strong> · peak 50 · FITS lineal</summary>
   <p align="center">
-    <img src="temp/fotometria_lineal/m81/peak_50/aperturas.png" width="500" alt="M81: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m81/peak_50/aperturas.png" width="500" alt="M81: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
   </p>
   <p align="center">
-    <img src="temp/fotometria_lineal/m81/peak_50/flujo_x_vs_y.png" width="1000" alt="M81: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
-    <img src="temp/fotometria_lineal/m81/peak_50/flujo_x_vs_z.png" width="1000" alt="M81: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m81/peak_50/flujo_x_vs_y.png" width="1000" alt="M81: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m81/peak_50/flujo_x_vs_z.png" width="1000" alt="M81: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
   </p>
   <p align="center">
-    <img src="temp/fotometria_lineal/m81/peak_50/magnitud_x_vs_y.png" width="1000" alt="M81: magnitud instrumental m(x) frente a m(y) para los tres modelos." loading="lazy">
-    <img src="temp/fotometria_lineal/m81/peak_50/magnitud_x_vs_z.png" width="1000" alt="M81: magnitud instrumental m(x) frente a m(z) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m81/peak_50/magnitud_x_vs_y.png" width="1000" alt="M81: magnitud instrumental m(x) frente a m(y) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m81/peak_50/magnitud_x_vs_z.png" width="1000" alt="M81: magnitud instrumental m(x) frente a m(z) para los tres modelos." loading="lazy">
   </p>
 </details>
 
 <details>
   <summary><strong>M82</strong> · peak 50 · FITS lineal</summary>
   <p align="center">
-    <img src="temp/fotometria_lineal/m82/peak_50/aperturas.png" width="500" alt="M82: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m82/peak_50/aperturas.png" width="500" alt="M82: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
   </p>
   <p align="center">
-    <img src="temp/fotometria_lineal/m82/peak_50/flujo_x_vs_y.png" width="1000" alt="M82: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
-    <img src="temp/fotometria_lineal/m82/peak_50/flujo_x_vs_z.png" width="1000" alt="M82: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m82/peak_50/flujo_x_vs_y.png" width="1000" alt="M82: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m82/peak_50/flujo_x_vs_z.png" width="1000" alt="M82: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
   </p>
   <p align="center">
-    <img src="temp/fotometria_lineal/m82/peak_50/magnitud_x_vs_y.png" width="1000" alt="M82: magnitud instrumental m(x) frente a m(y) para los tres modelos." loading="lazy">
-    <img src="temp/fotometria_lineal/m82/peak_50/magnitud_x_vs_z.png" width="1000" alt="M82: magnitud instrumental m(x) frente a m(z) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m82/peak_50/magnitud_x_vs_y.png" width="1000" alt="M82: magnitud instrumental m(x) frente a m(y) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_v2/fotometria_lineal/m82/peak_50/magnitud_x_vs_z.png" width="1000" alt="M82: magnitud instrumental m(x) frente a m(z) para los tres modelos." loading="lazy">
   </p>
 </details>
 
 <details>
   <summary><strong>M42 · campo estelar</strong> · peak 50</summary>
   <p align="center">
-    <img src="temp/fotometria_filtrada/m42/peak_50/aperturas.png" width="500" alt="M42 · campo estelar: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
+    <img src="../results/astro_set_historico/fotometria_filtrada/m42/peak_50/aperturas.png" width="500" alt="M42 · campo estelar: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
   </p>
   <p align="center">
-    <img src="temp/fotometria_filtrada/m42/peak_50/flujo_x_vs_y.png" width="1000" alt="M42 · campo estelar: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
-    <img src="temp/fotometria_filtrada/m42/peak_50/flujo_x_vs_z.png" width="1000" alt="M42 · campo estelar: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_historico/fotometria_filtrada/m42/peak_50/flujo_x_vs_y.png" width="1000" alt="M42 · campo estelar: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_historico/fotometria_filtrada/m42/peak_50/flujo_x_vs_z.png" width="1000" alt="M42 · campo estelar: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
   </p>
 </details>
 
@@ -3660,22 +3660,22 @@ Las estrellas se seleccionan sobre la referencia *y*. Para cada fuente se usan e
 <details>
   <summary><strong>Gaussiano medio</strong> · peak 20 · 190 estrellas</summary>
   <p align="center">
-    <img src="temp/fotometria_filtrada/gauss/peak_20/aperturas.png" width="500" alt="Gaussiano medio: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
+    <img src="../results/astro_set_historico/fotometria_filtrada/gauss/peak_20/aperturas.png" width="500" alt="Gaussiano medio: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
   </p>
   <p align="center">
-    <img src="temp/fotometria_filtrada/gauss/peak_20/flujo_x_vs_y.png" width="1000" alt="Gaussiano medio: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
-    <img src="temp/fotometria_filtrada/gauss/peak_20/flujo_x_vs_z.png" width="1000" alt="Gaussiano medio: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_historico/fotometria_filtrada/gauss/peak_20/flujo_x_vs_y.png" width="1000" alt="Gaussiano medio: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_historico/fotometria_filtrada/gauss/peak_20/flujo_x_vs_z.png" width="1000" alt="Gaussiano medio: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
   </p>
 </details>
 
 <details>
   <summary><strong>Moffat medio</strong> · peak 20 · 185 estrellas</summary>
   <p align="center">
-    <img src="temp/fotometria_filtrada/moffat/peak_20/aperturas.png" width="500" alt="Moffat medio: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
+    <img src="../results/astro_set_historico/fotometria_filtrada/moffat/peak_20/aperturas.png" width="500" alt="Moffat medio: aperturas y anillos de fondo de las estrellas medidas." loading="lazy">
   </p>
   <p align="center">
-    <img src="temp/fotometria_filtrada/moffat/peak_20/flujo_x_vs_y.png" width="1000" alt="Moffat medio: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
-    <img src="temp/fotometria_filtrada/moffat/peak_20/flujo_x_vs_z.png" width="1000" alt="Moffat medio: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_historico/fotometria_filtrada/moffat/peak_20/flujo_x_vs_y.png" width="1000" alt="Moffat medio: flujo F(x) frente a F(y) para los tres modelos." loading="lazy">
+    <img src="../results/astro_set_historico/fotometria_filtrada/moffat/peak_20/flujo_x_vs_z.png" width="1000" alt="Moffat medio: flujo F(x) frente a F(z) para los tres modelos." loading="lazy">
   </p>
 </details>
 
