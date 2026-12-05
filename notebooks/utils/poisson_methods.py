@@ -48,7 +48,13 @@ def denoise_anscombe(z, peak, vn, unbiased= True):
     delta = 2.0 * np.sqrt(peak + 3.0 / 8.0) - a_min
     z_input = ((z_ansc - a_min) / delta).astype(np.float32)
     
-    x = denoise_z(vn=vn, z=z_input, sigma=255.0 / delta, scaled=True)
+    if getattr(vn, 'noise_training', {}).get('noise_type') == 'gaussian':
+        parameter = next(vn.parameters())
+        tensor = torch.from_numpy(np.ascontiguousarray(z_input.transpose(2, 0, 1)[None])).to(parameter)
+        with torch.no_grad():
+            x = vn(tensor, tensor)[-1][0].cpu().numpy().transpose(1, 2, 0)
+    else:
+        x = denoise_z(vn=vn, z=z_input, sigma=255.0 / delta, scaled=True)
     d = x * delta + a_min
 
     if unbiased: x_counts = anscombe_inv_unbiased(d)

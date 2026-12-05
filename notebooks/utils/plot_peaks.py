@@ -62,7 +62,7 @@ def plot_peak_modality(csv_path, modality, *, metric="psnr", figsize=(10, 6), sa
     """Una modalidad frente a la entrada ruidosa. Devuelve (fig, ax).
 
     metric='psnr' por defecto; metric='ssim' usa las columnas SSIM.
-    Ejemplo: plot_peak_modality('data/results/peaks_performance.csv', 'P-P', metric='ssim').
+    Ejemplo: plot_peak_modality('docs/results/diagnosticos_1/peaks_performance.csv', 'P-P', metric='ssim').
     Las rutas relativas se resuelven desde el directorio actual del notebook.
     Con show=False, cerrar la figura con plt.close(fig) despues de usarla.
     """
