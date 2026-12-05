@@ -6,14 +6,21 @@ gaussiano y Poisson, fidelidades L2 y Poisson, y entrenamiento con peak fijo o v
 Las evaluaciones y ejemplos estan en
 [`checkpoints_inference.ipynb`](../notebooks/checkpoints_inference.ipynb).
 
+## Organización
+
+- [`inferencia/`](inferencia/) reúne los pesos usados en comparaciones, reconstrucciones y evaluaciones de modelos. Incluye las corridas Poisson de 100.000 iteraciones en color y gris.
+- [`diagnostico/`](diagnostico/) reúne pruebas de pasos, estabilidad y sensibilidad, variantes exploratorias y estados intermedios sin una evaluación de reconstrucción identificada.
+
+Las corridas importadas conservan `best.pth`, `last.pth` y los registros disponibles. Si un log del CIB difiere de la copia local, queda en `procedencia_cib/diagnostico.jsonl` dentro de la corrida correspondiente.
+
 ## Resumen
 
 | Nombre en los experimentos | Carpeta | Ruido de entrenamiento | Fidelidad interna | `lambda_init` | Recorte de gradiente |
 |:--|:--|:--|:--|--:|:--|
-| G-5k / G-L2 | `test_5k_gaussian/` | Gaussiano, sigma=25 | L2 (`denoise`) | 0.1 | Desactivado (`clip=Infinity`) |
-| P-L2 | `test_5k_poisson/` | Poisson, peak=50 | L2 (`denoise`) | 0.1 | Desactivado (`clip=Infinity`) |
-| P-P | `test_5k_poisson_fidelity/` | Poisson, peak=50 | Poisson, sin factor peak explicito | 0.1 | Desactivado (`clip=Infinity`) |
-| P-P mixed / P-P v2 | `test_5k_poisson_fidelity_v2/` | Poisson, peaks entre 5 y 100 | Poisson, con factor peak explicito | 0.002 | Norma maxima 2.0 |
+| G-5k / G-L2 | `inferencia/gg_sigma25_5k/` | Gaussiano, sigma=25 | L2 (`denoise`) | 0.1 | Desactivado (`clip=Infinity`) |
+| P-L2 | `diagnostico/test_5k_poisson/` | Poisson, peak=50 | L2 (`denoise`) | 0.1 | Desactivado (`clip=Infinity`) |
+| P-P | `diagnostico/test_5k_poisson_fidelity/` | Poisson, peak=50 | Poisson, sin factor peak explicito | 0.1 | Desactivado (`clip=Infinity`) |
+| P-P mixed / P-P v2 | `diagnostico/test_5k_poisson_fidelity_v2/` | Poisson, peaks entre 5 y 100 | Poisson, con factor peak explicito | 0.002 | Norma maxima 2.0 |
 
 
 
@@ -36,14 +43,14 @@ test_5k_poisson y test_5k_poisson_fidelity y pl2_50_unclipped_20 y pp50_unclippe
 
 ## G-5k: ruido gaussiano y fidelidad L2
 
-[`test_5k_gaussian/`](test_5k_gaussian/) es la referencia gaussiana: aprende a restaurar
+[`inferencia/gg_sigma25_5k/`](inferencia/gg_sigma25_5k/) es la referencia gaussiana: aprende a restaurar
 imagenes degradadas con sigma=25, equivalente a una desviacion 25/255 sobre imagenes
 normalizadas. 
 
 
 ## P-L2: ruido Poisson y fidelidad L2
 
-[`test_5k_poisson/`](test_5k_poisson/) cambia la degradacion de entrenamiento a Poisson
+[`diagnostico/test_5k_poisson/`](diagnostico/test_5k_poisson/) cambia la degradacion de entrenamiento a Poisson
 con peak=50, pero mantiene la fidelidad L2 y `lambda_init=0.1`.
 
 Permite estudiar cuanto puede aprender el regularizador del ruido Poisson sin
@@ -52,7 +59,7 @@ el escalado de fidelidad por peak aplicado a las variantes P-P.
 
 ## P-P: ruido y fidelidad Poisson, peak fijo
 
-[`test_5k_poisson_fidelity/`](test_5k_poisson_fidelity/) usa ruido Poisson con peak=50,
+[`diagnostico/test_5k_poisson_fidelity/`](diagnostico/test_5k_poisson_fidelity/) usa ruido Poisson con peak=50,
 fidelidad Poisson y `lambda_init=0.1`. En esta version el factor peak no se introdujo
 explicitamente en cada paso del proximal:
 
@@ -74,7 +81,7 @@ Esto es una adaptacion de inferencia del checkpoint fijo, no un nuevo entrenamie
 
 ## P-P mixed: peaks variables y fidelidad escalada
 
-[`test_5k_poisson_fidelity_v2/`](test_5k_poisson_fidelity_v2/) incorpora estos cambios
+[`diagnostico/test_5k_poisson_fidelity_v2/`](diagnostico/test_5k_poisson_fidelity_v2/) incorpora estos cambios
 respecto a P-P:
 
 1. Peaks variables entre 5 y 100 durante el entrenamiento.

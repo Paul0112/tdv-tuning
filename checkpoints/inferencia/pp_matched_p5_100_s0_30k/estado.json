@@ -1,0 +1,12 @@
+{
+  "terminada": true,
+  "iteraciones_pedidas": 30000,
+  "iteraciones_hechas": 30000,
+  "mejor_psnr": 31.894195325247217,
+  "psnr_final": 31.892209432605576,
+  "rechazos": 299,
+  "max_seguidos": 25,
+  "rebobinados": 7,
+  "horas": 11.752,
+  "vram_pico_gb": 10.02
+}
