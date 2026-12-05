@@ -21,8 +21,8 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from tdv.model import VNet
 
-MODEL_DIRS = {"G-5k": "test_5k_gaussian", "P-L2": "pl2_50_unclipped_s0",
-              "P-P": "pp50_unclipped_s0"}
+MODEL_DIRS = {"G-5k": "gg_sigma25_5k", "P-L2": "pl2_peak50_5k",
+              "P-P": "pp_peak50_5k"}
 
 
 @torch.no_grad()
@@ -70,7 +70,7 @@ def main():
         p.error("--iters debe ser >= 1 y --lr positivo y finito.")
     if args.crop is not None and args.crop < 1:
         p.error("--crop debe ser positivo.")
-    checkpoint = args.checkpoint or ROOT / "checkpoints" / MODEL_DIRS[args.model] / "best.pth"
+    checkpoint = args.checkpoint or ROOT / "checkpoints/inferencia" / MODEL_DIRS[args.model] / "best.pth"
     ck = torch.load(checkpoint, map_location="cpu", weights_only=False)
     config = ck["config"]
     channels = config["R"]["config"]["in_channels"]

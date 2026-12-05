@@ -1,7 +1,7 @@
 """PSNR y SSIM en CBSD68 frente al peak Poisson para un checkpoint.
 
 Desde tdv-tuning:
-python notebooks/utils/peaks_performance.py --checkpoint checkpoints/pp_peak10_s0_5k/best.pth
+python notebooks/utils/peaks_performance.py --checkpoint checkpoints/inferencia/pp_peak10_5k/best.pth
 Añadir --poisson-train-peak 10 para adaptar lambda por peak_eval/peak_train.
 Sin esa opcion se conserva lambda. CSV compatible con plot_peaks.py y JSON por imagen.
 Protocolo: seed=1234+i, observacion y salida sin recorte, pesos fijos.

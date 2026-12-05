@@ -21,7 +21,7 @@ if str(ROOT) not in sys.path:
 
 from tdv.model import PoissonDenoiseDataterm, VNet
 
-MODEL_DIRS = {"P-L2": "pl2_50_unclipped_s0", "P-P": "pp50_unclipped_s0"}
+MODEL_DIRS = {"P-L2": "pl2_peak50_5k", "P-P": "pp_peak50_5k"}
 SIGMAS = (5, 15, 25, 50, 75, 100)
 
 
@@ -108,7 +108,7 @@ def main():
     parser.add_argument("--output", type=Path, help="Guardar tabla y resultados por imagen en JSON")
     args = parser.parse_args()
     files = cbsd68_files(args.data)
-    checkpoint = args.checkpoint or ROOT / "checkpoints" / MODEL_DIRS[args.model] / "best.pth"
+    checkpoint = args.checkpoint or ROOT / "checkpoints/inferencia" / MODEL_DIRS[args.model] / "best.pth"
     ck = torch.load(checkpoint, map_location="cpu", weights_only=False)
     config = ck["config"]
     expected = "poisson" if args.model == "P-P" else "denoise"
