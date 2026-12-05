@@ -19,3 +19,24 @@ tests/
 guide.md
 
 diagnostico.jsonl
+
+# Datos astronómicos descargables. Se versiona la estructura de carpetas.
+/data/fits/*/*
+!/data/fits/*/.gitkeep
+
+# Astroset. Las imágenes se descargan por separado.
+/data/astroset_denoising/*
+!/data/astroset_denoising/README.md
+!/data/astroset_denoising/clean/
+!/data/astroset_denoising/noisy/
+/data/astroset_denoising/*/*
+!/data/astroset_denoising/*/.gitkeep
+
+# Scripts locales de comparaciones y diagnósticos puntuales.
+/notebooks/utils/calibrate_noise.py
+/notebooks/utils/compare_final.py
+/notebooks/utils/compare_guard.py
+/notebooks/utils/compare_steps.py
+#/notebooks/utils/eigenfunctions.py
+/notebooks/utils/plot_final_reports.py
+/notebooks/utils/replace_pp_curve.py
