@@ -81,6 +81,14 @@ class VNet(torch.nn.Module):
         self.efficient = efficient
         
         self.S = config['S']
+        self.noise_training = config.get('noise_training', {})
+        dc = config['D']['config']
+        self.peak_scaling = dc.get('peak_scaling', 'none')
+        self.peak_reference = float(dc.get('peak_reference', 50.0))
+        if self.peak_scaling not in ('none', 'relative') or not np.isfinite(self.peak_reference) or self.peak_reference <= 0:
+            raise ValueError('Configuracion de escalado por peak invalida')
+        if self.peak_scaling == 'relative' and config['D']['type'] != 'poisson':
+            raise ValueError('El escalado relativo requiere fidelidad Poisson')
 
         # setup the stopping time
         if config['T_mode'] == 'fixed':
@@ -120,7 +128,7 @@ class VNet(torch.nn.Module):
         # add a positivity constraint
         scalar.proj = lambda: scalar.data.clamp_(min, max)
 
-    def forward(self, x, z, get_grad_R=False):
+    def forward(self, x, z, get_grad_R=False, peak=None):
 
         x_all = x.new_empty((self.S+1,*x.shape))
         x_all[0] = x
@@ -129,6 +137,16 @@ class VNet(torch.nn.Module):
 
         # define the step size
         tau = self.T / self.S
+        tau_D = self.lmbda / self.S
+        if self.peak_scaling == 'relative':
+            if peak is None:
+                raise ValueError('Este checkpoint requiere peak en cada forward')
+            peaks = torch.as_tensor(peak, device=x.device, dtype=x.dtype)
+            if peaks.ndim == 1:
+                peaks = peaks.reshape(-1, *([1] * (x.ndim - 1)))
+            if not torch.isfinite(peaks).all() or (peaks <= 0).any():
+                raise ValueError('peak debe ser positivo y finito')
+            tau_D = tau_D * (peaks / self.peak_reference)
         for s in range(1,self.S+1):
             # compute a single step
             if self.efficient and x.requires_grad:
@@ -136,9 +154,9 @@ class VNet(torch.nn.Module):
             else:
                 grad_R = self.R.grad(x)
             if self.use_prox:
-                x = self.D.prox(x - tau * grad_R, z, self.lmbda / self.S)
+                x = self.D.prox(x - tau * grad_R, z, tau_D)
             else:
-                x = x - tau * grad_R - self.lmbda/self.S * self.D.grad(x, z)
+                x = x - tau * grad_R - tau_D * self.D.grad(x, z)
             if get_grad_R:
                 grad_R_all[s-1] = grad_R
             x_all[s] = x
