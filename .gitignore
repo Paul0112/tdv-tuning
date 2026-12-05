@@ -37,6 +37,7 @@ diagnostico.jsonl
 /notebooks/utils/compare_final.py
 /notebooks/utils/compare_guard.py
 /notebooks/utils/compare_steps.py
+/notebooks/utils/diagnosticos_3_punto_7.py
 #/notebooks/utils/eigenfunctions.py
 /notebooks/utils/plot_final_reports.py
 /notebooks/utils/replace_pp_curve.py
