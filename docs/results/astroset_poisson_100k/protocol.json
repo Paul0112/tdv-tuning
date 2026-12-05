@@ -1,0 +1,56 @@
+{
+  "models": [
+    {
+      "label": "P-P uniforme 100k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_uniform_p5_100_s0_100k_resumable/best.pth",
+      "iteration": 99000,
+      "method": "pp",
+      "clip_output": false,
+      "lambda_scaling": "internal",
+      "T": 0.1204729825258255,
+      "lambda_checkpoint": 0.09259617328643799,
+      "S": 10
+    },
+    {
+      "label": "P-L2 uniforme 100k",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pl2_uniform_p5_100_s0_100k/best.pth",
+      "iteration": 96000,
+      "method": "pl2",
+      "clip_output": false,
+      "lambda_scaling": "unchanged",
+      "T": 0.13593868911266327,
+      "lambda_checkpoint": 0.04062526300549507,
+      "S": 10
+    },
+    {
+      "label": "TDV oficial 100k + Anscombe",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/tdv3-3-25-f32-color.pth",
+      "iteration": null,
+      "method": "anscombe",
+      "clip_output": true,
+      "lambda_scaling": "unchanged",
+      "T": 0.024726811796426773,
+      "lambda_checkpoint": 0.1045219898223877,
+      "S": 10
+    }
+  ],
+  "train_peak": 50,
+  "peaks": [
+    5.0,
+    10.0,
+    20.0,
+    30.0,
+    50.0,
+    100.0,
+    500.0,
+    1000.0
+  ],
+  "seed": 1234,
+  "dataset": "astroset_denoising",
+  "image_dir": "/home/paul/Documents/Github/Training-TDV/datasets/astroset_denoising/clean",
+  "num_images": 600,
+  "noise_source": "synthetic",
+  "lambda_scaling": "per_model",
+  "sigma_ref": 25,
+  "clip_metrics": "per_model"
+}

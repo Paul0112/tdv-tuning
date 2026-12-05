@@ -1,0 +1,65 @@
+{
+  "source": "/home/paul/Documents/Github/Training-TDV/docs/mediciones/diagnosticos_3_100k/gris/protocol.json",
+  "image": "/home/paul/Documents/Github/Training-TDV/water-castle.png",
+  "peak": 30,
+  "seed": 1234,
+  "crop": [
+    0,
+    100,
+    150,
+    150
+  ],
+  "labels": [
+    "P-P uniforme 100k",
+    "P-L2 uniforme 100k",
+    "G-L2 oficial 100k + Anscombe"
+  ],
+  "display": "signed channel mean; gray(0)=0.5",
+  "limit": 0.1,
+  "stats": [
+    {
+      "residual": "z_minus_x",
+      "model": "P-P uniforme 100k",
+      "mean": 0.0012957066064700484,
+      "rmse": 0.13207504153251648,
+      "saturated_fraction": 0.43217777777777777
+    },
+    {
+      "residual": "z_minus_x",
+      "model": "P-L2 uniforme 100k",
+      "mean": 0.0001358416338916868,
+      "rmse": 0.13182500004768372,
+      "saturated_fraction": 0.4307111111111111
+    },
+    {
+      "residual": "z_minus_x",
+      "model": "G-L2 oficial 100k + Anscombe",
+      "mean": 0.0005767699331045151,
+      "rmse": 0.13121525943279266,
+      "saturated_fraction": 0.42902222222222225
+    },
+    {
+      "residual": "y_minus_x",
+      "model": "P-P uniforme 100k",
+      "mean": 0.001424433197826147,
+      "rmse": 0.03905966132879257,
+      "saturated_fraction": 0.0364
+    },
+    {
+      "residual": "y_minus_x",
+      "model": "P-L2 uniforme 100k",
+      "mean": 0.0002645682543516159,
+      "rmse": 0.03899094834923744,
+      "saturated_fraction": 0.036755555555555555
+    },
+    {
+      "residual": "y_minus_x",
+      "model": "G-L2 oficial 100k + Anscombe",
+      "mean": 0.0007054965826682746,
+      "rmse": 0.0383569709956646,
+      "saturated_fraction": 0.03626666666666667
+    }
+  ],
+  "reconstruction": "same inference protocol; Anscombe retains its existing final clip",
+  "npz": "Full-image float arrays CHW: y,z,x_N,z_minus_x_N,y_minus_x_N"
+}

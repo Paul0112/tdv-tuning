@@ -1,0 +1,60 @@
+{
+  "data": "../Training-TDV/datasets/bsds500",
+  "splits": [
+    "train",
+    "test"
+  ],
+  "peaks": [
+    5,
+    10,
+    20,
+    30,
+    50,
+    100
+  ],
+  "sigmas": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    40,
+    50,
+    60,
+    75,
+    100
+  ],
+  "patch": 93,
+  "patches_per_image": 4,
+  "repeats": 3,
+  "max_images": 20,
+  "seed": 1234,
+  "output": "data/results/noise_calibration_quick",
+  "files": [
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/train/159091.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/train/181018.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/train/196015.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/train/216066.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/train/239096.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/train/368078.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/train/41004.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/train/41025.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/train/87065.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/100099.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/103006.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/141048.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/157032.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/16068.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/189029.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/217090.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/223004.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/226033.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/43033.jpg",
+    "/home/paul/Documents/Github/Training-TDV/datasets/bsds500/images/test/71076.jpg"
+  ],
+  "valid_patches": 80,
+  "mean_intensity": 0.43095443237610304,
+  "clip_noisy": false,
+  "note": "Media PSNR y PSNR del MSE medio son medidas distintas. gaussian_paired usa sigma por parche."
+}

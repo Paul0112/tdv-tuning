@@ -1,0 +1,55 @@
+{
+  "models": [
+    {
+      "label": "P-P uniforme 100k",
+      "method": "pp",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_gray_uniform_p5_100_s0_100k/last.pth",
+      "iteration": 100000,
+      "T": 0.11025328189134598,
+      "lambda_checkpoint": 0.1743994653224945,
+      "S": 10,
+      "lambda_scaling": "internal"
+    },
+    {
+      "label": "P-L2 uniforme 100k",
+      "method": "pl2",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pl2_gray_uniform_p5_100_s0_100k/last.pth",
+      "iteration": 100000,
+      "T": 0.14154693484306335,
+      "lambda_checkpoint": 0.19296203553676605,
+      "S": 10,
+      "lambda_scaling": "unchanged"
+    },
+    {
+      "label": "G-L2 oficial 100k + Anscombe",
+      "method": "anscombe",
+      "checkpoint": "/home/paul/Documents/Github/Training-TDV/tdv3-3-25-f32-gray.pth",
+      "iteration": null,
+      "T": 0.017222747206687927,
+      "lambda_checkpoint": 0.2169065624475479,
+      "S": 10,
+      "lambda_scaling": "unchanged"
+    }
+  ],
+  "channels": 1,
+  "peaks": [
+    5,
+    10,
+    20,
+    30,
+    50,
+    100,
+    500,
+    1000
+  ],
+  "seed": 1234,
+  "sigma_ref": 25.0,
+  "train_peak": 50.0,
+  "castle_peak": 30,
+  "crop": [
+    0,
+    100,
+    150,
+    150
+  ]
+}

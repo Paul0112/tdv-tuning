@@ -1,0 +1,75 @@
+{
+  "model": "PP",
+  "checkpoint": "/home/paul/Documents/Github/Training-TDV/runs/pp_uniform_p5_100_s0_50k_resumable/best.pth",
+  "checkpoint_config": {
+    "S": 10,
+    "R": {
+      "type": "tdv",
+      "config": {
+        "in_channels": 3,
+        "out_channels": 1,
+        "num_features": 32,
+        "num_scales": 3,
+        "num_mb": 3,
+        "multiplier": 1
+      }
+    },
+    "D": {
+      "type": "poisson",
+      "config": {
+        "use_prox": true,
+        "prox_variant": "stable_exact_v1",
+        "peak_scaling": "relative",
+        "peak_reference": 50.0
+      }
+    },
+    "T_mode": "learned",
+    "T": {
+      "init": 0.1011928851253881,
+      "min": 0.0,
+      "max": 1000.0
+    },
+    "lambda_mode": "learned",
+    "lambda": {
+      "init": 0.1,
+      "min": 0.0,
+      "max": 1000.0
+    },
+    "noise_training": {
+      "protocol": "matched_mse_v1",
+      "noise_type": "poisson",
+      "peak_min": 5.0,
+      "peak_max": 100.0,
+      "unit": "patch",
+      "distribution": "uniform",
+      "gaussian_sigma": "255*sqrt(mean(clean)/peak)"
+    },
+    "observation": {
+      "noise_type": "poisson",
+      "peak": 50.0,
+      "clip_noisy": false
+    }
+  },
+  "iteration": 50000,
+  "image": "/home/paul/Documents/Github/Training-TDV/docs/mediciones/gl2_official100k_pp50k_pl250k/water_castle/peak_30/clean_crop.png",
+  "crop": null,
+  "shape_hwc": [
+    150,
+    150,
+    3
+  ],
+  "iters": 1000,
+  "iterations_completed": 1000,
+  "stop_reason": "iteration_limit",
+  "lr": 0.1,
+  "device": "cuda",
+  "elapsed_seconds": 18.164432854013285,
+  "dtype": "float32",
+  "backtracking": true,
+  "eigenvalue": -0.04079560190439224,
+  "residual_norm": 45.7288932800293,
+  "residual_over_x_norm": 0.26885830201919453,
+  "residual_over_grad_norm": 0.9887054562568665,
+  "initial_norm": 170.08547973632812,
+  "final_norm": 170.08547973632812
+}
