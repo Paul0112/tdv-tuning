@@ -11,9 +11,9 @@ Este repositorio reúne los experimentos de una sobre la aplicación de Total De
 *Núcleo de M42 a peak 20. A la izquierda, observación con ruido Poisson añadido (19,69 dB). A la derecha, reconstrucción con modelo P-P de 100.000 iteraciones (36,08 dB).* 
 
 
-La primera exploró el comportamiento del modelo con los pesos publicados por los autores. Se estudió su sensibilidad a los parámetros de inferencia, a la profundidad de bits, al recorte de intensidades y al tipo de ruido. También se aplicó TDV a imágenes astronómicas y se hicieron las primeras pruebas con la transformada de Anscombe y la evaluación añadida con fotometría por apertura.
+La primera exploró el comportamiento del modelo con los pesos publicados por los autores. Se estudió su sensibilidad a los parámetros de inferencia, a la profundidad de bits, al recorte de intensidades y al tipo de ruido. También se aplicó TDV a imágenes astronómicas y se hicieron las primeras pruebas con la transformada de Anscombe y la evaluación añadida con fotometría por apertura. Esta parte abarca principalmente lo hecho en notebooks/
 
-La segunda etapa se centró en adaptar y reentrenar TDV para ruido Poisson. Se compararon las fidelidades cuadrática (P-L2) y Poisson (P-P), se estudió cómo incorporar esta última al esquema proximal y se investigaron problemas de estabilidad durante el entrenamiento. Luego se evaluó el efecto de entrenar con niveles de ruido fijos o variables y se compararon los modelos obtenidos con el modelo gaussiano más Anscombe, tanto en imágenes naturales como astronómicas.
+La segunda etapa se centró en adaptar y reentrenar TDV para ruido Poisson. Se compararon las fidelidades cuadrática (P-L2) y Poisson (P-P), se estudió cómo incorporar esta última al esquema proximal y se investigaron problemas de estabilidad durante el entrenamiento. Luego se evaluó el efecto de entrenar con niveles de ruido fijos o variables y se compararon los modelos obtenidos con el modelo gaussiano más Anscombe, tanto en imágenes naturales como astronómicas. Esta parte abarca lo expuesto en la mayoría de presentaciones de ppts/. Para el entrenamineto, se empleó una versión [Training-TDV](https://github.com/Paul0112/Training-TDV), un fork del repositorio original del CIB-UC.
 ## Estructura principal
 
 ```text
@@ -23,7 +23,7 @@ La segunda etapa se centró en adaptar y reentrenar TDV para ruido Poisson. Se c
 │   └── inferencia/     # Checkpoints que se usan para reconstruir imágenes
 |
 ├── docs/
-│   ├── ppts/       # Avances, diagnósticos, derivaciones
+│   ├── ppts/       # Avances, diagnósticos, derivaciones e informe final
 │   └── results/    # Figuras, métricas y protocolos de evaluación
 |
 ├── data/
@@ -40,8 +40,8 @@ La segunda etapa se centró en adaptar y reentrenar TDV para ruido Poisson. Se c
 │   ├── noise_types.ipynb                     # Ruido gaussiano, Poisson, mixto y sal y pimienta
 │   ├── parameter_testing.ipynb               # Pruebas de parámetros y otros métodos de denoising
 │   ├── photometry_anscombe.ipynb             # Fotometría por apertura y comparación con Anscombe
-│   ├── tests_simulations.ipynb               # Campos estelares simulados con perfiles Gauss, Moffat y Airy
-│   └── utils/                                # Funciones compartidas de inferencia, evaluación y gráficos
+│   ├── tests_simulations.ipynb               # Campos estelares simulados perfiles Gauss, Moffat, Airy
+│   └── utils/                                # Funciones compartidas inferencia, evaluación y gráficos
 |
 ├── tdv/                # Modelo TDV original (Kobler et al.)
 ├── requirements.txt    # Dependencias base de Python
@@ -64,11 +64,8 @@ Los notebooks que requieren datos locales esperan encontrar las imágenes natura
 
 ## Referencias
 - E. Kobler, A. Effland, K. Kunisch, and T. Pock, [*Total deep variation for linear inverse problems*](https://arxiv.org/abs/2001.05005), in IEEE Conference on Computer Vision and Pattern Recognition, 2020.
-```bibtex
-@InProceedings{KoEf20,
-  Title     = {Total Deep Variation for Linear Inverse Problems},
-  Author    = {Kobler, Erich and Effland, Alexander and Kunisch, Karl and Pock, Thomas},
-  Booktitle = {IEEE Conference on Computer Vision and Pattern Recognition},
-  Year      = {2020}
-}
-```
+- T. Pinetz, E. Kobler, T. Pock, and A. Effland, [*Shared prior learning of energy-based models for image reconstruction*](https://doi.org/10.1137/20M1380016), SIAM Journal on Imaging Sciences, vol. 14, no. 4, pp. 1706–1748, 2021.
+- A. Vojteková, M. Lieu, I. Valtchanov, B. Altieri, L. Old, Q. Chen, and F. Hroch, [*Learning to denoise astronomical images with U-nets*](https://doi.org/10.1093/mnras/staa3567), Monthly Notices of the Royal Astronomical Society, vol. 503, no. 3, pp. 3204–3215, 2021.
+- Y. Zhang, B. Nord, A. Pagul, and M. Lepori, [*Noise2Astro: Astronomical image denoising with self-supervised neural networks*](https://doi.org/10.3847/2515-5172/ac9140), Research Notes of the AAS, vol. 6, no. 9, article 187, 2022.
+- M. Mäkitalo and A. Foi, [*Optimal inversion of the Anscombe transformation in low-count Poisson image denoising*](https://doi.org/10.1109/TIP.2010.2056693), IEEE Transactions on Image Processing, vol. 20, no. 1, pp. 99–109, 2011.
+- M. Mäkitalo and A. Foi, [*A closed-form approximation of the exact unbiased inverse of the Anscombe variance-stabilizing transformation*](https://doi.org/10.1109/TIP.2011.2121085), IEEE Transactions on Image Processing, vol. 20, no. 9, pp. 2697–2698, 2011.

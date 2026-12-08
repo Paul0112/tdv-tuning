@@ -20,6 +20,9 @@ guide.md
 
 diagnostico.jsonl
 
+# FITS sueltos para ejemplos y simulaciones.
+!/data/fits/*.fits
+
 # Datos astronómicos descargables. Se versiona la estructura de carpetas.
 /data/fits/*/*
 !/data/fits/*/.gitkeep
