@@ -1,117 +1,44 @@
-# Checkpoints TDV
+# Checkpoints de TDV
 
-Este directorio contiene cuatro variantes de TDV entrenadas en el fork
-[Training-TDV](https://github.com/Paul0112/Training-TDV). Se usan para comparar ruido
-gaussiano y Poisson, fidelidades L2 y Poisson, y entrenamiento con peak fijo o variable.
-Las evaluaciones y ejemplos estan en
-[`checkpoints_inference.ipynb`](../notebooks/checkpoints_inference.ipynb).
+Esta carpeta reúne los pesos y registros de las corridas usadas para estudiar Total Deep Variation (TDV) con ruido gaussiano y Poisson. Los entrenamientos propios se realizaron con [Training-TDV](https://github.com/Paul0112/Training-TDV). También se conservan los pesos gaussianos publicados por los autores de [TDV](https://github.com/VLOGroup/tdv).
 
-## Organización
+## Diagnóstico
 
-- [`inferencia/`](inferencia/) reúne los pesos usados en comparaciones, reconstrucciones y evaluaciones de modelos. Incluye las corridas Poisson de 100.000 iteraciones en color y gris.
-- [`diagnostico/`](diagnostico/) reúne pruebas de pasos, estabilidad y sensibilidad, variantes exploratorias y estados intermedios sin una evaluación de reconstrucción identificada.
+En [`diagnostico/`](diagnostico/) están las corridas exploratorias y los estados intermedios usados para estudiar la estabilidad del entrenamiento y la sensibilidad del algoritmo.
 
-Las corridas importadas conservan `best.pth`, `last.pth` y los registros disponibles. Si un log del CIB difiere de la copia local, queda en `procedencia_cib/diagnostico.jsonl` dentro de la corrida correspondiente.
+- `diag_*` contiene corridas cortas de P-P y P-L2 para inspeccionar los gradientes y comparar configuraciones, como el número de pasos de reconstrucción.
+- `paso_*` contiene corridas que capturaron un evento de entrenamiento en `evento_paso.pth`. El análisis de amplificación del gradiente por etapas queda en `sensibilidad_paso.json`.
+- `test_5k_*` y otras variantes registran las primeras pruebas con ruido Poisson, las comparaciones de implementación del proximal y varios estados intermedios de entrenamiento.
+- [`sensibilidad_s.json`](diagnostico/sensibilidad_s.json) y [`sensibilidad_s_mb1.json`](diagnostico/sensibilidad_s_mb1.json) recogen comparaciones de sensibilidad al número de pasos $S$.
 
-## Resumen
+Los experimentos se describen en [Diagnósticos](../docs/ppts/entrenamiento_tdv_estabilidad_gradientes.md) y en sus [comparaciones posteriores](../docs/ppts/entrenamiento_tdv_convergencia_comparacion.md).
 
-| Nombre en los experimentos | Carpeta | Ruido de entrenamiento | Fidelidad interna | `lambda_init` | Recorte de gradiente |
-|:--|:--|:--|:--|--:|:--|
-| G-5k / G-L2 | `inferencia/gg_sigma25_5k/` | Gaussiano, sigma=25 | L2 (`denoise`) | 0.1 | Desactivado (`clip=Infinity`) |
-| P-L2 | `diagnostico/test_5k_poisson/` | Poisson, peak=50 | L2 (`denoise`) | 0.1 | Desactivado (`clip=Infinity`) |
-| P-P | `diagnostico/test_5k_poisson_fidelity/` | Poisson, peak=50 | Poisson, sin factor peak explicito | 0.1 | Desactivado (`clip=Infinity`) |
-| P-P mixed / P-P v2 | `diagnostico/test_5k_poisson_fidelity_v2/` | Poisson, peaks entre 5 y 100 | Poisson, con factor peak explicito | 0.002 | Norma maxima 2.0 |
+## Inferencia
 
+En [`inferencia/`](inferencia/) están los pesos usados en reconstrucciones, barridos de ruido y comparaciones. Hay corridas gaussianas y Poisson, con niveles de entrenamiento fijos y variables. Para ubicar los modelos de la comparación principal:
 
+| Modelo | Escala de grises | Color |
+| --- | --- | --- |
+| TDV gaussiano oficial (G-L2) | [Pesos oficiales en gris](inferencia/gg_sigma25_100k/tdv3-3-25-f32-gray.pth) | [Pesos oficiales en color](inferencia/gg_sigma25_100k/tdv3-3-25-f32-color.pth) |
+| P-L2 uniforme, 100 mil iteraciones | [Corrida en gris](inferencia/pl2_gray_uniform_p5_100_s0_100k/) | [Corrida en color](inferencia/pl2_uniform_p5_100_s0_100k/) |
+| P-P uniforme, 100 mil iteraciones | [Corrida en gris](inferencia/pp_gray_uniform_p5_100_s0_100k/) | [Corrida en color](inferencia/pp_uniform_p5_100_s0_100k_resumable/) |
 
-## Configuracion compartida
+G-L2 usa fidelidad cuadrática y se entrenó con ruido gaussiano. P-L2 y P-P se entrenaron con ruido Poisson y usan fidelidad cuadrática y Poisson, respectivamente. Las cuatro corridas Poisson del informe se entrenaron con un *peak* uniforme entre 5 y 100. **TDV + Anscombe** reutiliza los pesos gaussianos oficiales y aplica la transformación durante la inferencia.
 
-- 5000 iteraciones solicitadas, semilla 0 y modo `referencia`.
-- Imagenes de tres canales y regularizador `tdv` de 32 features, tres escalas y tres
-  macrobloques; `multiplier=1`.
-- Red desenrollada con `S=10` pasos y fidelidad proximal: `use_prox=True`.
-- `T` y `lambda` aprendidos, restringidos al intervalo [0, 1000].
-- `T_init=0.1011928851253881`.
-- Dataset BSDS500: entrenamiento en `train,test` y validacion en `val`, restringida
-  mediante `datasets/bsds500/cbsd68.txt`.
+El notebook [`checkpoints_inference.ipynb`](../notebooks/checkpoints_inference.ipynb) muestra cómo usar los pesos. Las figuras y métricas de las comparaciones se encuentran en [`docs/results/`](../docs/results/).
 
-- `sigma_min=0` y `sigma_max=0`: el modo gaussiano de sigma variable esta desactivado.
-  En las corridas Poisson, el ruido lo determina el peak, aunque `config.json`
-  conserve el argumento `sigma=25`.
+## Archivos de una corrida
 
-test_5k_poisson y test_5k_poisson_fidelity y pl2_50_unclipped_20 y pp50_unclipped_s0 corresponden al mismo entrenamiento respectivamente, la unica variación es el ruido poisson recortado en los primeros.
+| Archivo | Contenido |
+| --- | --- |
+| `best.pth` | Pesos y configuración del checkpoint que obtuvo el mejor PSNR de validación durante la corrida. |
+| `last.pth` | Pesos y configuración de la última evaluación guardada. Para reproducir una comparación, usa el archivo que indica su protocolo. |
+| `resume.pth` | Estado completo para continuar el entrenamiento con Training-TDV. Incluye los pesos y el estado del optimizador, entre otros datos. |
+| `config.json` | Argumentos de la corrida, como la semilla, los canales, la degradación de entrenamiento y el número de iteraciones solicitado. El campo `config` del checkpoint describe el modelo guardado. |
+| `history.json` | Historial de evaluaciones durante el entrenamiento. |
+| `estado.json` | Resumen de avance y estado de la corrida, con iteraciones realizadas, rechazos y rebobinados cuando están registrados. |
+| `traza.npy` | Registro numérico por iteración para analizar el entrenamiento. |
+| `diagnostico.jsonl` | Registro de eventos de diagnóstico. Algunas corridas conservan un registro del CIB en `procedencia_cib/`. |
+| `eval_*.json` | Métricas de evaluaciones concretas, como un barrido de *peak* o una comparación con escalado de la fidelidad. |
 
-## G-5k: ruido gaussiano y fidelidad L2
-
-[`inferencia/gg_sigma25_5k/`](inferencia/gg_sigma25_5k/) es la referencia gaussiana: aprende a restaurar
-imagenes degradadas con sigma=25, equivalente a una desviacion 25/255 sobre imagenes
-normalizadas. 
-
-
-## P-L2: ruido Poisson y fidelidad L2
-
-[`diagnostico/test_5k_poisson/`](diagnostico/test_5k_poisson/) cambia la degradacion de entrenamiento a Poisson
-con peak=50, pero mantiene la fidelidad L2 y `lambda_init=0.1`.
-
-Permite estudiar cuanto puede aprender el regularizador del ruido Poisson sin
-introducir una fidelidad Poisson. Su inferencia directa usa los pesos cargados, sin
-el escalado de fidelidad por peak aplicado a las variantes P-P.
-
-## P-P: ruido y fidelidad Poisson, peak fijo
-
-[`diagnostico/test_5k_poisson_fidelity/`](diagnostico/test_5k_poisson_fidelity/) usa ruido Poisson con peak=50,
-fidelidad Poisson y `lambda_init=0.1`. En esta version el factor peak no se introdujo
-explicitamente en cada paso del proximal:
-
-```python
-tau_R = self.T / self.S
-tau_D = self.lmbda / self.S
-```
-
-Como el peak de entrenamiento es fijo y `lambda` se aprende, este parametro puede
-absorber la escala de la fidelidad.
-
-En el barrido experimental **P-P scaled**, se adapta la fidelidad a otro peak mediante:
-
-```python
-lambda_inferencia = lambda_checkpoint * (peak / 50.0)
-```
-
-Esto es una adaptacion de inferencia del checkpoint fijo, no un nuevo entrenamiento.
-
-## P-P mixed: peaks variables y fidelidad escalada
-
-[`diagnostico/test_5k_poisson_fidelity_v2/`](diagnostico/test_5k_poisson_fidelity_v2/) incorpora estos cambios
-respecto a P-P:
-
-1. Peaks variables entre 5 y 100 durante el entrenamiento.
-2. Factor peak explicito dentro de la fidelidad proximal.
-3. `LAMBDA_INIT=0.002` y recorte de norma de gradiente `--clip 2.0`.
-
-
-
-
-
-## Archivos y registro de entrenamiento
-
-Cada carpeta incluye:
-
-- `best.pth`: checkpoint con mejor PSNR en las evaluaciones realizadas durante la corrida.
-- `last.pth`: checkpoint al finalizar.
-- `config.json`: argumentos de entrenamiento. La arquitectura y la inicializacion
-  de `lambda` tambien deben consultarse en `checkpoint['config']`.
-- `estado.json`: resumen de la corrida, rechazos y rebobinados.
-- `history.json`: historial de validacion.
-- `traza.npy`: diagnosticos de entrenamiento por iteracion.
-
-En las cuatro corridas guardadas, tanto `best.pth` como `last.pth` reportan la
-iteracion 5000. Los registros muestran:
-
-| Modelo | Lotes rechazados / 5000 | Rebobinados |
-|:--|--:|--:|
-| G-5k | 0 | 0 |
-| P-L2 | 37 | 1 |
-| P-P | 116 | 3 |
-| P-P mixed | 528 | 6 |
-
-
+Los archivos disponibles dependen de la corrida. Los pesos oficiales se guardan como `tdv3-3-25-f32-gray.pth` y `tdv3-3-25-f32-color.pth`.
