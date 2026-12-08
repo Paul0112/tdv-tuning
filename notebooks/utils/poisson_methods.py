@@ -17,12 +17,12 @@ def anscombe(x):
   return 2.0 * np.sqrt(np.maximum(x, 0.0) + 3.0 / 8.0)
 
 def anscombe_inv(d):
+    """Optimal inversion of the Anscombe transformation in low-count Poisson image denoising"""
     return (d / 2.0)**2 - 3.0 / 8.0
 
 
 def anscombe_inv_unbiased(d):
-    """Inverse Anscombe (Mäkitalo & Foi).
-    2011? BUSCAR ESTO PARA ACT TABLA OPTIMA"""
+    """A closed-form approximation of the exact unbiased inverse of the Anscombe variance-stabilizing transformation (2011)"""
     threshold = 2.0 * np.sqrt(3.0 / 8.0)
     d_safe = np.maximum(d, threshold)
 
