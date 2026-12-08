@@ -1,0 +1,18 @@
+{
+  "field": "stars_bg",
+  "roi": null,
+  "shape": [
+    400,
+    400
+  ],
+  "aperture": [
+    6,
+    8,
+    10
+  ],
+  "fwhm": 2.5,
+  "threshold": 3,
+  "referencia": "stars_bg.fits",
+  "referencia_tipo": "origen_sin_verificar",
+  "deteccion": "stars_bg.fits"
+}

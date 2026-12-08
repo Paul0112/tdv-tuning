@@ -1,0 +1,18 @@
+{
+  "field": "stars_gaussian",
+  "roi": null,
+  "shape": [
+    512,
+    512
+  ],
+  "aperture": [
+    8,
+    10,
+    12
+  ],
+  "fwhm": 4.7,
+  "threshold": 30,
+  "referencia": "stars_gaussian.fits",
+  "referencia_tipo": "origen_sin_verificar",
+  "deteccion": "stars_gaussian.fits"
+}

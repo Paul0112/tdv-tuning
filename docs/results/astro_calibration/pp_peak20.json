@@ -1,0 +1,4224 @@
+{
+  "noise_type": "poisson",
+  "noise_source": "provided_pairs",
+  "sigma": null,
+  "poisson_peak": 20.0,
+  "anscombe": "none",
+  "gray_as_rgb": false,
+  "seed": 1234,
+  "num_images": 600,
+  "psnr_noisy": 24.496663192384595,
+  "psnr_denoised": 22.007787267981918,
+  "ssim_noisy": 0.5516606314852833,
+  "ssim_denoised": 0.45174199029803275,
+  "per_image": [
+    {
+      "name": "img_0001",
+      "psnr_noisy": 30.446915166979444,
+      "psnr_denoised": 19.52781520152205,
+      "ssim_noisy": 0.9542647004127502,
+      "ssim_denoised": 0.6799042820930481
+    },
+    {
+      "name": "img_0002",
+      "psnr_noisy": 20.05423352261651,
+      "psnr_denoised": 19.20047272209726,
+      "ssim_noisy": 0.33249855041503906,
+      "ssim_denoised": 0.1535034030675888
+    },
+    {
+      "name": "img_0003",
+      "psnr_noisy": 19.81594570583882,
+      "psnr_denoised": 19.63895000387771,
+      "ssim_noisy": 0.12823055684566498,
+      "ssim_denoised": 0.0977931022644043
+    },
+    {
+      "name": "img_0004",
+      "psnr_noisy": 20.72495448387702,
+      "psnr_denoised": 18.353162056020263,
+      "ssim_noisy": 0.6079152226448059,
+      "ssim_denoised": 0.38825199007987976
+    },
+    {
+      "name": "img_0005",
+      "psnr_noisy": 19.72819596426632,
+      "psnr_denoised": 19.273806537231803,
+      "ssim_noisy": 0.2032829374074936,
+      "ssim_denoised": 0.0971003994345665
+    },
+    {
+      "name": "img_0006",
+      "psnr_noisy": 32.692953837776585,
+      "psnr_denoised": 33.06790580098267,
+      "ssim_noisy": 0.8125008940696716,
+      "ssim_denoised": 0.8380436897277832
+    },
+    {
+      "name": "img_0007",
+      "psnr_noisy": 39.88273912557279,
+      "psnr_denoised": 33.54941783336223,
+      "ssim_noisy": 0.9549862742424011,
+      "ssim_denoised": 0.8072187304496765
+    },
+    {
+      "name": "img_0008",
+      "psnr_noisy": 21.860045376227895,
+      "psnr_denoised": 21.032700857238726,
+      "ssim_noisy": 0.5964449048042297,
+      "ssim_denoised": 0.4811117351055145
+    },
+    {
+      "name": "img_0009",
+      "psnr_noisy": 16.371659281293255,
+      "psnr_denoised": 16.3233787600417,
+      "ssim_noisy": 0.18331320583820343,
+      "ssim_denoised": 0.15795834362506866
+    },
+    {
+      "name": "img_0010",
+      "psnr_noisy": 33.62306175323695,
+      "psnr_denoised": 28.462438866421724,
+      "ssim_noisy": 0.9707290530204773,
+      "ssim_denoised": 0.8750811219215393
+    },
+    {
+      "name": "img_0011",
+      "psnr_noisy": 19.71353680257812,
+      "psnr_denoised": 19.149233407109016,
+      "ssim_noisy": 0.24337778985500336,
+      "ssim_denoised": 0.11446138471364975
+    },
+    {
+      "name": "img_0012",
+      "psnr_noisy": 19.87482296564678,
+      "psnr_denoised": 19.739363166033353,
+      "ssim_noisy": 0.12044602632522583,
+      "ssim_denoised": 0.10144899040460587
+    },
+    {
+      "name": "img_0013",
+      "psnr_noisy": 40.530300362985415,
+      "psnr_denoised": 21.77959079417008,
+      "ssim_noisy": 0.9963057637214661,
+      "ssim_denoised": 0.6947095990180969
+    },
+    {
+      "name": "img_0014",
+      "psnr_noisy": 19.650625303094014,
+      "psnr_denoised": 19.31276125804647,
+      "ssim_noisy": 0.16127029061317444,
+      "ssim_denoised": 0.08423557132482529
+    },
+    {
+      "name": "img_0015",
+      "psnr_noisy": 18.419824334014418,
+      "psnr_denoised": 18.06329750134485,
+      "ssim_noisy": 0.5392510294914246,
+      "ssim_denoised": 0.4925518035888672
+    },
+    {
+      "name": "img_0016",
+      "psnr_noisy": 20.115631634319413,
+      "psnr_denoised": 18.258225908979057,
+      "ssim_noisy": 0.5504506230354309,
+      "ssim_denoised": 0.37288451194763184
+    },
+    {
+      "name": "img_0017",
+      "psnr_noisy": 20.495345875082165,
+      "psnr_denoised": 19.598048322380265,
+      "ssim_noisy": 0.34213879704475403,
+      "ssim_denoised": 0.15528638660907745
+    },
+    {
+      "name": "img_0018",
+      "psnr_noisy": 19.738254863487956,
+      "psnr_denoised": 19.70080934936498,
+      "ssim_noisy": 0.11055394262075424,
+      "ssim_denoised": 0.09900323301553726
+    },
+    {
+      "name": "img_0019",
+      "psnr_noisy": 21.105370169449706,
+      "psnr_denoised": 18.477736092139498,
+      "ssim_noisy": 0.6545813679695129,
+      "ssim_denoised": 0.4183429777622223
+    },
+    {
+      "name": "img_0020",
+      "psnr_noisy": 19.23453002967549,
+      "psnr_denoised": 18.885223251600117,
+      "ssim_noisy": 0.17067532241344452,
+      "ssim_denoised": 0.08981895446777344
+    },
+    {
+      "name": "img_0021",
+      "psnr_noisy": 19.437138505924324,
+      "psnr_denoised": 19.43755494044662,
+      "ssim_noisy": 0.0937972292304039,
+      "ssim_denoised": 0.09197846800088882
+    },
+    {
+      "name": "img_0022",
+      "psnr_noisy": 29.885913455784934,
+      "psnr_denoised": 25.76988602909998,
+      "ssim_noisy": 0.9344008564949036,
+      "ssim_denoised": 0.7959447503089905
+    },
+    {
+      "name": "img_0023",
+      "psnr_noisy": 19.789480936391634,
+      "psnr_denoised": 19.300144396917556,
+      "ssim_noisy": 0.2171175330877304,
+      "ssim_denoised": 0.10406731814146042
+    },
+    {
+      "name": "img_0024",
+      "psnr_noisy": 19.847753211618667,
+      "psnr_denoised": 19.833384627249394,
+      "ssim_noisy": 0.10951158404350281,
+      "ssim_denoised": 0.10425592213869095
+    },
+    {
+      "name": "img_0025",
+      "psnr_noisy": 42.798276392838744,
+      "psnr_denoised": 32.74514399461847,
+      "ssim_noisy": 0.9858724474906921,
+      "ssim_denoised": 0.7775270938873291
+    },
+    {
+      "name": "img_0026",
+      "psnr_noisy": 19.83919098032214,
+      "psnr_denoised": 19.28042402208855,
+      "ssim_noisy": 0.23495547473430634,
+      "ssim_denoised": 0.10691803693771362
+    },
+    {
+      "name": "img_0027",
+      "psnr_noisy": 19.91359050425877,
+      "psnr_denoised": 19.686858946338205,
+      "ssim_noisy": 0.14142049849033356,
+      "ssim_denoised": 0.10117357969284058
+    },
+    {
+      "name": "img_0028",
+      "psnr_noisy": 26.115881141010906,
+      "psnr_denoised": 20.29840658942032,
+      "ssim_noisy": 0.8847933411598206,
+      "ssim_denoised": 0.594817578792572
+    },
+    {
+      "name": "img_0029",
+      "psnr_noisy": 19.6841396752247,
+      "psnr_denoised": 19.310048617700406,
+      "ssim_noisy": 0.17246443033218384,
+      "ssim_denoised": 0.08554315567016602
+    },
+    {
+      "name": "img_0030",
+      "psnr_noisy": 19.90116453312939,
+      "psnr_denoised": 19.769618365434695,
+      "ssim_noisy": 0.1391308307647705,
+      "ssim_denoised": 0.10958278924226761
+    },
+    {
+      "name": "img_0031",
+      "psnr_noisy": 26.15271065116051,
+      "psnr_denoised": 20.1810881781015,
+      "ssim_noisy": 0.8893027901649475,
+      "ssim_denoised": 0.6019882559776306
+    },
+    {
+      "name": "img_0032",
+      "psnr_noisy": 32.67375060070903,
+      "psnr_denoised": 31.00726151625696,
+      "ssim_noisy": 0.8769760727882385,
+      "ssim_denoised": 0.8133024573326111
+    },
+    {
+      "name": "img_0033",
+      "psnr_noisy": 19.779072561183245,
+      "psnr_denoised": 19.763343069501037,
+      "ssim_noisy": 0.10539520531892776,
+      "ssim_denoised": 0.10253387689590454
+    },
+    {
+      "name": "img_0034",
+      "psnr_noisy": 33.69794641971301,
+      "psnr_denoised": 21.359518812596548,
+      "ssim_noisy": 0.9825279116630554,
+      "ssim_denoised": 0.6746687889099121
+    },
+    {
+      "name": "img_0035",
+      "psnr_noisy": 19.675987558085925,
+      "psnr_denoised": 19.337450185952697,
+      "ssim_noisy": 0.16003721952438354,
+      "ssim_denoised": 0.08297780901193619
+    },
+    {
+      "name": "img_0036",
+      "psnr_noisy": 19.911431700407608,
+      "psnr_denoised": 19.923331537173233,
+      "ssim_noisy": 0.10120772570371628,
+      "ssim_denoised": 0.0990787222981453
+    },
+    {
+      "name": "img_0037",
+      "psnr_noisy": 41.86463712164588,
+      "psnr_denoised": 21.79598827869566,
+      "ssim_noisy": 0.9972813725471497,
+      "ssim_denoised": 0.6929900646209717
+    },
+    {
+      "name": "img_0038",
+      "psnr_noisy": 19.943257039003303,
+      "psnr_denoised": 19.427256713344534,
+      "ssim_noisy": 0.2217310070991516,
+      "ssim_denoised": 0.1028817817568779
+    },
+    {
+      "name": "img_0039",
+      "psnr_noisy": 21.19884562559754,
+      "psnr_denoised": 21.13473848257174,
+      "ssim_noisy": 0.35313042998313904,
+      "ssim_denoised": 0.34255412220954895
+    },
+    {
+      "name": "img_0040",
+      "psnr_noisy": 26.278050123576175,
+      "psnr_denoised": 20.135501955114595,
+      "ssim_noisy": 0.8953671455383301,
+      "ssim_denoised": 0.6051886677742004
+    },
+    {
+      "name": "img_0041",
+      "psnr_noisy": 19.5345579715303,
+      "psnr_denoised": 19.228988480189088,
+      "ssim_noisy": 0.15042103826999664,
+      "ssim_denoised": 0.0809209942817688
+    },
+    {
+      "name": "img_0042",
+      "psnr_noisy": 20.986868109015138,
+      "psnr_denoised": 20.651771869690773,
+      "ssim_noisy": 0.33132699131965637,
+      "ssim_denoised": 0.28814128041267395
+    },
+    {
+      "name": "img_0043",
+      "psnr_noisy": 31.631263991841493,
+      "psnr_denoised": 26.85166402376828,
+      "ssim_noisy": 0.9540767073631287,
+      "ssim_denoised": 0.8347222805023193
+    },
+    {
+      "name": "img_0044",
+      "psnr_noisy": 19.643633348503077,
+      "psnr_denoised": 19.117106479811024,
+      "ssim_noisy": 0.22904573380947113,
+      "ssim_denoised": 0.1077360212802887
+    },
+    {
+      "name": "img_0045",
+      "psnr_noisy": 19.69782552685014,
+      "psnr_denoised": 19.482478592499685,
+      "ssim_noisy": 0.13246457278728485,
+      "ssim_denoised": 0.09372007101774216
+    },
+    {
+      "name": "img_0046",
+      "psnr_noisy": 36.720674507987354,
+      "psnr_denoised": 30.473821417959964,
+      "ssim_noisy": 0.9905865788459778,
+      "ssim_denoised": 0.9441180229187012
+    },
+    {
+      "name": "img_0047",
+      "psnr_noisy": 15.495197671234642,
+      "psnr_denoised": 15.241656554509595,
+      "ssim_noisy": 0.256352037191391,
+      "ssim_denoised": 0.2143005132675171
+    },
+    {
+      "name": "img_0048",
+      "psnr_noisy": 19.272054886678486,
+      "psnr_denoised": 19.259572956000543,
+      "ssim_noisy": 0.10243082791566849,
+      "ssim_denoised": 0.09548858553171158
+    },
+    {
+      "name": "img_0049",
+      "psnr_noisy": 20.923093525070282,
+      "psnr_denoised": 18.324710949531244,
+      "ssim_noisy": 0.6316773295402527,
+      "ssim_denoised": 0.4011228382587433
+    },
+    {
+      "name": "img_0050",
+      "psnr_noisy": 21.427863398359758,
+      "psnr_denoised": 20.593022706506634,
+      "ssim_noisy": 0.6011056900024414,
+      "ssim_denoised": 0.48983922600746155
+    },
+    {
+      "name": "img_0051",
+      "psnr_noisy": 19.774105400020087,
+      "psnr_denoised": 19.721967674338828,
+      "ssim_noisy": 0.10613628476858139,
+      "ssim_denoised": 0.09740687161684036
+    },
+    {
+      "name": "img_0052",
+      "psnr_noisy": 28.697008261238835,
+      "psnr_denoised": 16.60790471313479,
+      "ssim_noisy": 0.9383987784385681,
+      "ssim_denoised": 0.5744245052337646
+    },
+    {
+      "name": "img_0053",
+      "psnr_noisy": 19.75389167716761,
+      "psnr_denoised": 19.31832472488521,
+      "ssim_noisy": 0.19420237839221954,
+      "ssim_denoised": 0.09299417585134506
+    },
+    {
+      "name": "img_0054",
+      "psnr_noisy": 17.577989184451262,
+      "psnr_denoised": 17.636153335048483,
+      "ssim_noisy": 0.44870391488075256,
+      "ssim_denoised": 0.46408042311668396
+    },
+    {
+      "name": "img_0055",
+      "psnr_noisy": 28.06665536043209,
+      "psnr_denoised": 20.46178989888583,
+      "ssim_noisy": 0.9363155961036682,
+      "ssim_denoised": 0.6392433047294617
+    },
+    {
+      "name": "img_0056",
+      "psnr_noisy": 19.97419217540058,
+      "psnr_denoised": 19.49413041318429,
+      "ssim_noisy": 0.21258270740509033,
+      "ssim_denoised": 0.10181989520788193
+    },
+    {
+      "name": "img_0057",
+      "psnr_noisy": 20.066480370954103,
+      "psnr_denoised": 19.77358054754079,
+      "ssim_noisy": 0.15864236652851105,
+      "ssim_denoised": 0.10347885638475418
+    },
+    {
+      "name": "img_0058",
+      "psnr_noisy": 27.212006253602482,
+      "psnr_denoised": 20.34513425719171,
+      "ssim_noisy": 0.9157384037971497,
+      "ssim_denoised": 0.6214215159416199
+    },
+    {
+      "name": "img_0059",
+      "psnr_noisy": 19.607143682843663,
+      "psnr_denoised": 19.21214669068069,
+      "ssim_noisy": 0.17906580865383148,
+      "ssim_denoised": 0.08732903003692627
+    },
+    {
+      "name": "img_0060",
+      "psnr_noisy": 20.08005202221303,
+      "psnr_denoised": 19.99517060099567,
+      "ssim_noisy": 0.12087535113096237,
+      "ssim_denoised": 0.10594099760055542
+    },
+    {
+      "name": "img_0061",
+      "psnr_noisy": 31.514236831768034,
+      "psnr_denoised": 21.120174110903385,
+      "ssim_noisy": 0.9711477160453796,
+      "ssim_denoised": 0.6658321022987366
+    },
+    {
+      "name": "img_0062",
+      "psnr_noisy": 21.456311452350473,
+      "psnr_denoised": 20.7661624921506,
+      "ssim_noisy": 0.5470379590988159,
+      "ssim_denoised": 0.441843718290329
+    },
+    {
+      "name": "img_0063",
+      "psnr_noisy": 19.91044660231109,
+      "psnr_denoised": 19.835688010653996,
+      "ssim_noisy": 0.12800760567188263,
+      "ssim_denoised": 0.10829946398735046
+    },
+    {
+      "name": "img_0064",
+      "psnr_noisy": 19.901091390769917,
+      "psnr_denoised": 18.153496235192275,
+      "ssim_noisy": 0.5416589975357056,
+      "ssim_denoised": 0.37353596091270447
+    },
+    {
+      "name": "img_0065",
+      "psnr_noisy": 20.306343800090218,
+      "psnr_denoised": 19.592134495792536,
+      "ssim_noisy": 0.28885507583618164,
+      "ssim_denoised": 0.1311395913362503
+    },
+    {
+      "name": "img_0066",
+      "psnr_noisy": 19.450369854716982,
+      "psnr_denoised": 19.423780508997808,
+      "ssim_noisy": 0.1017942801117897,
+      "ssim_denoised": 0.10103598982095718
+    },
+    {
+      "name": "img_0067",
+      "psnr_noisy": 43.71993700557401,
+      "psnr_denoised": 33.3244858713513,
+      "ssim_noisy": 0.9806893467903137,
+      "ssim_denoised": 0.7650096416473389
+    },
+    {
+      "name": "img_0068",
+      "psnr_noisy": 20.59354341241231,
+      "psnr_denoised": 19.45625957212335,
+      "ssim_noisy": 0.4064461290836334,
+      "ssim_denoised": 0.18568676710128784
+    },
+    {
+      "name": "img_0069",
+      "psnr_noisy": 19.754625534317956,
+      "psnr_denoised": 19.622227909301817,
+      "ssim_noisy": 0.11575519293546677,
+      "ssim_denoised": 0.0975278988480568
+    },
+    {
+      "name": "img_0070",
+      "psnr_noisy": 19.559356553784408,
+      "psnr_denoised": 18.19260115047508,
+      "ssim_noisy": 0.4970810115337372,
+      "ssim_denoised": 0.3641318380832672
+    },
+    {
+      "name": "img_0071",
+      "psnr_noisy": 19.45214466644829,
+      "psnr_denoised": 19.12903311662234,
+      "ssim_noisy": 0.15468242764472961,
+      "ssim_denoised": 0.08041369169950485
+    },
+    {
+      "name": "img_0072",
+      "psnr_noisy": 19.34386844481036,
+      "psnr_denoised": 19.321135943311457,
+      "ssim_noisy": 0.09565076977014542,
+      "ssim_denoised": 0.09110093861818314
+    },
+    {
+      "name": "img_0073",
+      "psnr_noisy": 27.699369463512937,
+      "psnr_denoised": 20.39036690877071,
+      "ssim_noisy": 0.9267044067382812,
+      "ssim_denoised": 0.6298388838768005
+    },
+    {
+      "name": "img_0074",
+      "psnr_noisy": 19.04176478238388,
+      "psnr_denoised": 18.393511920984313,
+      "ssim_noisy": 0.6653910279273987,
+      "ssim_denoised": 0.5912019610404968
+    },
+    {
+      "name": "img_0075",
+      "psnr_noisy": 20.147385417497755,
+      "psnr_denoised": 19.818631642636213,
+      "ssim_noisy": 0.16782088577747345,
+      "ssim_denoised": 0.10546741634607315
+    },
+    {
+      "name": "img_0076",
+      "psnr_noisy": 20.830015642693244,
+      "psnr_denoised": 18.38088494107068,
+      "ssim_noisy": 0.6163919568061829,
+      "ssim_denoised": 0.38925889134407043
+    },
+    {
+      "name": "img_0077",
+      "psnr_noisy": 20.046551822795102,
+      "psnr_denoised": 19.419967327100963,
+      "ssim_noisy": 0.26291996240615845,
+      "ssim_denoised": 0.12167483568191528
+    },
+    {
+      "name": "img_0078",
+      "psnr_noisy": 19.882593166123648,
+      "psnr_denoised": 19.712544852503314,
+      "ssim_noisy": 0.1281227171421051,
+      "ssim_denoised": 0.10099039226770401
+    },
+    {
+      "name": "img_0079",
+      "psnr_noisy": 26.632154632075945,
+      "psnr_denoised": 20.067872070428603,
+      "ssim_noisy": 0.9080454707145691,
+      "ssim_denoised": 0.6143061518669128
+    },
+    {
+      "name": "img_0080",
+      "psnr_noisy": 19.68444545182182,
+      "psnr_denoised": 19.26848466571573,
+      "ssim_noisy": 0.18654412031173706,
+      "ssim_denoised": 0.0899791345000267
+    },
+    {
+      "name": "img_0081",
+      "psnr_noisy": 18.699499799833916,
+      "psnr_denoised": 18.364241861289205,
+      "ssim_noisy": 0.5682392716407776,
+      "ssim_denoised": 0.5272766947746277
+    },
+    {
+      "name": "img_0082",
+      "psnr_noisy": 31.824390573696803,
+      "psnr_denoised": 21.093940152766343,
+      "ssim_noisy": 0.9730556011199951,
+      "ssim_denoised": 0.6689394116401672
+    },
+    {
+      "name": "img_0083",
+      "psnr_noisy": 20.09108146761578,
+      "psnr_denoised": 19.64111937034923,
+      "ssim_noisy": 0.20044811069965363,
+      "ssim_denoised": 0.09682651609182358
+    },
+    {
+      "name": "img_0084",
+      "psnr_noisy": 16.517107478062293,
+      "psnr_denoised": 16.47526201379263,
+      "ssim_noisy": 0.21925824880599976,
+      "ssim_denoised": 0.19164621829986572
+    },
+    {
+      "name": "img_0085",
+      "psnr_noisy": 18.943054566855743,
+      "psnr_denoised": 17.99332166525434,
+      "ssim_noisy": 0.42783379554748535,
+      "ssim_denoised": 0.3165231943130493
+    },
+    {
+      "name": "img_0086",
+      "psnr_noisy": 20.117635068037274,
+      "psnr_denoised": 19.421160135570105,
+      "ssim_noisy": 0.2816687524318695,
+      "ssim_denoised": 0.128074049949646
+    },
+    {
+      "name": "img_0087",
+      "psnr_noisy": 19.395704568689812,
+      "psnr_denoised": 19.378154192361755,
+      "ssim_noisy": 0.09850741177797318,
+      "ssim_denoised": 0.09813302010297775
+    },
+    {
+      "name": "img_0088",
+      "psnr_noisy": 24.64842035680973,
+      "psnr_denoised": 19.59453258583234,
+      "ssim_noisy": 0.8455892205238342,
+      "ssim_denoised": 0.5672922730445862
+    },
+    {
+      "name": "img_0089",
+      "psnr_noisy": 19.348854959281596,
+      "psnr_denoised": 18.997559172086568,
+      "ssim_noisy": 0.17050866782665253,
+      "ssim_denoised": 0.0891183540225029
+    },
+    {
+      "name": "img_0090",
+      "psnr_noisy": 19.887720729250276,
+      "psnr_denoised": 19.70735103745315,
+      "ssim_noisy": 0.13049115240573883,
+      "ssim_denoised": 0.10053374618291855
+    },
+    {
+      "name": "img_0091",
+      "psnr_noisy": 19.354268975724764,
+      "psnr_denoised": 18.172484717238085,
+      "ssim_noisy": 0.47621843218803406,
+      "ssim_denoised": 0.34649571776390076
+    },
+    {
+      "name": "img_0092",
+      "psnr_noisy": 17.118045587499804,
+      "psnr_denoised": 16.603119186236587,
+      "ssim_noisy": 0.4109174311161041,
+      "ssim_denoised": 0.3317716121673584
+    },
+    {
+      "name": "img_0093",
+      "psnr_noisy": 19.77603219461157,
+      "psnr_denoised": 19.75386721739811,
+      "ssim_noisy": 0.10718826204538345,
+      "ssim_denoised": 0.10446716099977493
+    },
+    {
+      "name": "img_0094",
+      "psnr_noisy": 28.346664991659512,
+      "psnr_denoised": 24.980433609498206,
+      "ssim_noisy": 0.8979334831237793,
+      "ssim_denoised": 0.7392117381095886
+    },
+    {
+      "name": "img_0095",
+      "psnr_noisy": 20.616659147395488,
+      "psnr_denoised": 19.58953496108079,
+      "ssim_noisy": 0.37477123737335205,
+      "ssim_denoised": 0.16757874190807343
+    },
+    {
+      "name": "img_0096",
+      "psnr_noisy": 36.41298905655534,
+      "psnr_denoised": 34.643675518926926,
+      "ssim_noisy": 0.8807632923126221,
+      "ssim_denoised": 0.8309027552604675
+    },
+    {
+      "name": "img_0097",
+      "psnr_noisy": 41.68605353219398,
+      "psnr_denoised": 32.98619272625254,
+      "ssim_noisy": 0.9713799953460693,
+      "ssim_denoised": 0.7998433113098145
+    },
+    {
+      "name": "img_0098",
+      "psnr_noisy": 19.93034955914952,
+      "psnr_denoised": 19.38385265799203,
+      "ssim_noisy": 0.23277337849140167,
+      "ssim_denoised": 0.10776814073324203
+    },
+    {
+      "name": "img_0099",
+      "psnr_noisy": 20.966971931141817,
+      "psnr_denoised": 20.62820956419045,
+      "ssim_noisy": 0.42176494002342224,
+      "ssim_denoised": 0.37835511565208435
+    },
+    {
+      "name": "img_0100",
+      "psnr_noisy": 19.60854463285704,
+      "psnr_denoised": 18.28442859154536,
+      "ssim_noisy": 0.49626806378364563,
+      "ssim_denoised": 0.36444711685180664
+    },
+    {
+      "name": "img_0101",
+      "psnr_noisy": 19.268316860285818,
+      "psnr_denoised": 18.90857261522749,
+      "ssim_noisy": 0.17355366051197052,
+      "ssim_denoised": 0.09006262570619583
+    },
+    {
+      "name": "img_0102",
+      "psnr_noisy": 19.82733375115772,
+      "psnr_denoised": 19.793502557752273,
+      "ssim_noisy": 0.1033179759979248,
+      "ssim_denoised": 0.09932658821344376
+    },
+    {
+      "name": "img_0103",
+      "psnr_noisy": 25.66974944300556,
+      "psnr_denoised": 19.91155574508992,
+      "ssim_noisy": 0.8785119652748108,
+      "ssim_denoised": 0.593550443649292
+    },
+    {
+      "name": "img_0104",
+      "psnr_noisy": 20.271058605002867,
+      "psnr_denoised": 19.618330617440307,
+      "ssim_noisy": 0.27147436141967773,
+      "ssim_denoised": 0.12461360543966293
+    },
+    {
+      "name": "img_0105",
+      "psnr_noisy": 19.677033521770845,
+      "psnr_denoised": 19.639011789954395,
+      "ssim_noisy": 0.0996384397149086,
+      "ssim_denoised": 0.08707890659570694
+    },
+    {
+      "name": "img_0106",
+      "psnr_noisy": 27.599307473160223,
+      "psnr_denoised": 20.564934245989875,
+      "ssim_noisy": 0.9218800067901611,
+      "ssim_denoised": 0.6235018372535706
+    },
+    {
+      "name": "img_0107",
+      "psnr_noisy": 19.814751800121833,
+      "psnr_denoised": 19.413649138930992,
+      "ssim_noisy": 0.1862359493970871,
+      "ssim_denoised": 0.09292211383581161
+    },
+    {
+      "name": "img_0108",
+      "psnr_noisy": 22.068563774473233,
+      "psnr_denoised": 21.5525299351161,
+      "ssim_noisy": 0.5137249827384949,
+      "ssim_denoised": 0.45194289088249207
+    },
+    {
+      "name": "img_0109",
+      "psnr_noisy": 19.899058921325135,
+      "psnr_denoised": 18.235459593684002,
+      "ssim_noisy": 0.5418652892112732,
+      "ssim_denoised": 0.3751140534877777
+    },
+    {
+      "name": "img_0110",
+      "psnr_noisy": 19.53644168841161,
+      "psnr_denoised": 19.17691665066231,
+      "ssim_noisy": 0.16504378616809845,
+      "ssim_denoised": 0.0820864737033844
+    },
+    {
+      "name": "img_0111",
+      "psnr_noisy": 19.820277531708083,
+      "psnr_denoised": 19.724088580039393,
+      "ssim_noisy": 0.12093529105186462,
+      "ssim_denoised": 0.09834649413824081
+    },
+    {
+      "name": "img_0112",
+      "psnr_noisy": 29.961196071896907,
+      "psnr_denoised": 20.862984739391308,
+      "ssim_noisy": 0.9575943946838379,
+      "ssim_denoised": 0.6559904217720032
+    },
+    {
+      "name": "img_0113",
+      "psnr_noisy": 19.575045568726633,
+      "psnr_denoised": 19.254252476595003,
+      "ssim_noisy": 0.15641139447689056,
+      "ssim_denoised": 0.0832812488079071
+    },
+    {
+      "name": "img_0114",
+      "psnr_noisy": 20.009610777414224,
+      "psnr_denoised": 19.992426161041067,
+      "ssim_noisy": 0.12167374044656754,
+      "ssim_denoised": 0.11332792788743973
+    },
+    {
+      "name": "img_0115",
+      "psnr_noisy": 25.18857686426412,
+      "psnr_denoised": 19.75758821422726,
+      "ssim_noisy": 0.8644272685050964,
+      "ssim_denoised": 0.5827320218086243
+    },
+    {
+      "name": "img_0116",
+      "psnr_noisy": 15.380434998509934,
+      "psnr_denoised": 15.092152593041204,
+      "ssim_noisy": 0.24470889568328857,
+      "ssim_denoised": 0.192216157913208
+    },
+    {
+      "name": "img_0117",
+      "psnr_noisy": 19.81603991431865,
+      "psnr_denoised": 19.673023736020085,
+      "ssim_noisy": 0.12194252014160156,
+      "ssim_denoised": 0.09924084693193436
+    },
+    {
+      "name": "img_0118",
+      "psnr_noisy": 23.01505799243519,
+      "psnr_denoised": 19.051480596059974,
+      "ssim_noisy": 0.7726499438285828,
+      "ssim_denoised": 0.5093833804130554
+    },
+    {
+      "name": "img_0119",
+      "psnr_noisy": 19.510039653814125,
+      "psnr_denoised": 19.18062201153997,
+      "ssim_noisy": 0.15545715391635895,
+      "ssim_denoised": 0.08059670776128769
+    },
+    {
+      "name": "img_0120",
+      "psnr_noisy": 19.89809677485507,
+      "psnr_denoised": 19.70978372991732,
+      "ssim_noisy": 0.13218028843402863,
+      "ssim_denoised": 0.10048800706863403
+    },
+    {
+      "name": "img_0121",
+      "psnr_noisy": 20.42390275598742,
+      "psnr_denoised": 18.281608841782898,
+      "ssim_noisy": 0.5823058485984802,
+      "ssim_denoised": 0.3821554183959961
+    },
+    {
+      "name": "img_0122",
+      "psnr_noisy": 19.920262779211225,
+      "psnr_denoised": 19.45003914049834,
+      "ssim_noisy": 0.20807714760303497,
+      "ssim_denoised": 0.09916654229164124
+    },
+    {
+      "name": "img_0123",
+      "psnr_noisy": 19.84348169039854,
+      "psnr_denoised": 19.711989535112668,
+      "ssim_noisy": 0.12003805488348007,
+      "ssim_denoised": 0.09995261579751968
+    },
+    {
+      "name": "img_0124",
+      "psnr_noisy": 23.963351450820834,
+      "psnr_denoised": 19.47921012475394,
+      "ssim_noisy": 0.8135890364646912,
+      "ssim_denoised": 0.5415583848953247
+    },
+    {
+      "name": "img_0125",
+      "psnr_noisy": 19.784877145634738,
+      "psnr_denoised": 19.330482509235235,
+      "ssim_noisy": 0.1976338028907776,
+      "ssim_denoised": 0.09197583794593811
+    },
+    {
+      "name": "img_0126",
+      "psnr_noisy": 19.84243153116092,
+      "psnr_denoised": 19.73804884941321,
+      "ssim_noisy": 0.12137633562088013,
+      "ssim_denoised": 0.09894207119941711
+    },
+    {
+      "name": "img_0127",
+      "psnr_noisy": 19.06747527005436,
+      "psnr_denoised": 18.098606435505012,
+      "ssim_noisy": 0.4388144016265869,
+      "ssim_denoised": 0.32046666741371155
+    },
+    {
+      "name": "img_0128",
+      "psnr_noisy": 20.8304328447688,
+      "psnr_denoised": 19.666361211475007,
+      "ssim_noisy": 0.4122810363769531,
+      "ssim_denoised": 0.18639488518238068
+    },
+    {
+      "name": "img_0129",
+      "psnr_noisy": 16.982283271243354,
+      "psnr_denoised": 16.900305133902048,
+      "ssim_noisy": 0.40029796957969666,
+      "ssim_denoised": 0.40181270241737366
+    },
+    {
+      "name": "img_0130",
+      "psnr_noisy": 22.128991351680728,
+      "psnr_denoised": 18.689841335958594,
+      "ssim_noisy": 0.7278289794921875,
+      "ssim_denoised": 0.4671544134616852
+    },
+    {
+      "name": "img_0131",
+      "psnr_noisy": 19.88590882650523,
+      "psnr_denoised": 19.364866394214914,
+      "ssim_noisy": 0.22448547184467316,
+      "ssim_denoised": 0.10448902100324631
+    },
+    {
+      "name": "img_0132",
+      "psnr_noisy": 19.52888341284384,
+      "psnr_denoised": 19.558247209383897,
+      "ssim_noisy": 0.09882134199142456,
+      "ssim_denoised": 0.0924781933426857
+    },
+    {
+      "name": "img_0133",
+      "psnr_noisy": 21.183199204427808,
+      "psnr_denoised": 18.53498411838584,
+      "ssim_noisy": 0.6406269073486328,
+      "ssim_denoised": 0.39776942133903503
+    },
+    {
+      "name": "img_0134",
+      "psnr_noisy": 29.71674846969515,
+      "psnr_denoised": 28.467551993925998,
+      "ssim_noisy": 0.9562986493110657,
+      "ssim_denoised": 0.8995888233184814
+    },
+    {
+      "name": "img_0135",
+      "psnr_noisy": 19.928655064012187,
+      "psnr_denoised": 19.898436564046072,
+      "ssim_noisy": 0.10837546736001968,
+      "ssim_denoised": 0.10309965163469315
+    },
+    {
+      "name": "img_0136",
+      "psnr_noisy": 19.892541043138607,
+      "psnr_denoised": 18.257624422988904,
+      "ssim_noisy": 0.537163257598877,
+      "ssim_denoised": 0.37057530879974365
+    },
+    {
+      "name": "img_0137",
+      "psnr_noisy": 19.2209057351471,
+      "psnr_denoised": 18.55179801699066,
+      "ssim_noisy": 0.653348982334137,
+      "ssim_denoised": 0.5711359977722168
+    },
+    {
+      "name": "img_0138",
+      "psnr_noisy": 19.528582226126133,
+      "psnr_denoised": 19.471801929319103,
+      "ssim_noisy": 0.1076071634888649,
+      "ssim_denoised": 0.0971369817852974
+    },
+    {
+      "name": "img_0139",
+      "psnr_noisy": 21.082330741808207,
+      "psnr_denoised": 18.445206427266708,
+      "ssim_noisy": 0.6440480947494507,
+      "ssim_denoised": 0.4099152982234955
+    },
+    {
+      "name": "img_0140",
+      "psnr_noisy": 20.408796590249594,
+      "psnr_denoised": 19.503048019491963,
+      "ssim_noisy": 0.34202876687049866,
+      "ssim_denoised": 0.15216019749641418
+    },
+    {
+      "name": "img_0141",
+      "psnr_noisy": 19.937567519138174,
+      "psnr_denoised": 19.88885128553325,
+      "ssim_noisy": 0.11883383989334106,
+      "ssim_denoised": 0.1046919897198677
+    },
+    {
+      "name": "img_0142",
+      "psnr_noisy": 19.963244301315967,
+      "psnr_denoised": 18.188029972447435,
+      "ssim_noisy": 0.5376403331756592,
+      "ssim_denoised": 0.37305429577827454
+    },
+    {
+      "name": "img_0143",
+      "psnr_noisy": 19.9932123597356,
+      "psnr_denoised": 19.334438578146155,
+      "ssim_noisy": 0.2675374150276184,
+      "ssim_denoised": 0.11982613801956177
+    },
+    {
+      "name": "img_0144",
+      "psnr_noisy": 19.88625790773709,
+      "psnr_denoised": 19.814582044078534,
+      "ssim_noisy": 0.12401094287633896,
+      "ssim_denoised": 0.10102174431085587
+    },
+    {
+      "name": "img_0145",
+      "psnr_noisy": 34.49539998294609,
+      "psnr_denoised": 21.329508603640733,
+      "ssim_noisy": 0.9858150482177734,
+      "ssim_denoised": 0.68143230676651
+    },
+    {
+      "name": "img_0146",
+      "psnr_noisy": 19.926021909931514,
+      "psnr_denoised": 19.4305317091794,
+      "ssim_noisy": 0.21810688078403473,
+      "ssim_denoised": 0.10357192903757095
+    },
+    {
+      "name": "img_0147",
+      "psnr_noisy": 19.919395180736245,
+      "psnr_denoised": 19.80007500213084,
+      "ssim_noisy": 0.13451753556728363,
+      "ssim_denoised": 0.10470753908157349
+    },
+    {
+      "name": "img_0148",
+      "psnr_noisy": 19.55835206611195,
+      "psnr_denoised": 18.307152167630644,
+      "ssim_noisy": 0.48924198746681213,
+      "ssim_denoised": 0.36084112524986267
+    },
+    {
+      "name": "img_0149",
+      "psnr_noisy": 19.185421112873968,
+      "psnr_denoised": 18.890540814046307,
+      "ssim_noisy": 0.1514606475830078,
+      "ssim_denoised": 0.08414693921804428
+    },
+    {
+      "name": "img_0150",
+      "psnr_noisy": 19.40168196904725,
+      "psnr_denoised": 18.979086135503586,
+      "ssim_noisy": 0.628318727016449,
+      "ssim_denoised": 0.5855266451835632
+    },
+    {
+      "name": "img_0151",
+      "psnr_noisy": 19.885547166968102,
+      "psnr_denoised": 18.163194589873488,
+      "ssim_noisy": 0.5334098935127258,
+      "ssim_denoised": 0.3752572536468506
+    },
+    {
+      "name": "img_0152",
+      "psnr_noisy": 20.837469616547693,
+      "psnr_denoised": 19.370481659929823,
+      "ssim_noisy": 0.7716773152351379,
+      "ssim_denoised": 0.6500521302223206
+    },
+    {
+      "name": "img_0153",
+      "psnr_noisy": 20.751641719096984,
+      "psnr_denoised": 20.74298657789339,
+      "ssim_noisy": 0.3401733934879303,
+      "ssim_denoised": 0.3236277103424072
+    },
+    {
+      "name": "img_0154",
+      "psnr_noisy": 26.64437174231566,
+      "psnr_denoised": 24.057577225390784,
+      "ssim_noisy": 0.8375838398933411,
+      "ssim_denoised": 0.6628366112709045
+    },
+    {
+      "name": "img_0155",
+      "psnr_noisy": 19.67958866950677,
+      "psnr_denoised": 19.347412453519034,
+      "ssim_noisy": 0.15820251405239105,
+      "ssim_denoised": 0.08312792330980301
+    },
+    {
+      "name": "img_0156",
+      "psnr_noisy": 19.59608131159916,
+      "psnr_denoised": 19.528159874153886,
+      "ssim_noisy": 0.10308708995580673,
+      "ssim_denoised": 0.09370007365942001
+    },
+    {
+      "name": "img_0157",
+      "psnr_noisy": 26.284244889170058,
+      "psnr_denoised": 20.193010522152495,
+      "ssim_noisy": 0.8933196067810059,
+      "ssim_denoised": 0.6027834415435791
+    },
+    {
+      "name": "img_0158",
+      "psnr_noisy": 32.778426197800044,
+      "psnr_denoised": 29.882294766656305,
+      "ssim_noisy": 0.8930139541625977,
+      "ssim_denoised": 0.7787207961082458
+    },
+    {
+      "name": "img_0159",
+      "psnr_noisy": 19.928938362402093,
+      "psnr_denoised": 19.86229409692539,
+      "ssim_noisy": 0.11297381669282913,
+      "ssim_denoised": 0.1016717478632927
+    },
+    {
+      "name": "img_0160",
+      "psnr_noisy": 37.4128622008855,
+      "psnr_denoised": 21.550939669867883,
+      "ssim_noisy": 0.9927905201911926,
+      "ssim_denoised": 0.6894327998161316
+    },
+    {
+      "name": "img_0161",
+      "psnr_noisy": 19.64546322070096,
+      "psnr_denoised": 19.27502147544949,
+      "ssim_noisy": 0.17042408883571625,
+      "ssim_denoised": 0.08526759594678879
+    },
+    {
+      "name": "img_0162",
+      "psnr_noisy": 20.74116176567251,
+      "psnr_denoised": 20.723174973259802,
+      "ssim_noisy": 0.3548307418823242,
+      "ssim_denoised": 0.35094961524009705
+    },
+    {
+      "name": "img_0163",
+      "psnr_noisy": 20.035253062210657,
+      "psnr_denoised": 18.227648582349353,
+      "ssim_noisy": 0.5451059937477112,
+      "ssim_denoised": 0.3767218589782715
+    },
+    {
+      "name": "img_0164",
+      "psnr_noisy": 20.185756263684716,
+      "psnr_denoised": 19.59595453337148,
+      "ssim_noisy": 0.24942712485790253,
+      "ssim_denoised": 0.11598658561706543
+    },
+    {
+      "name": "img_0165",
+      "psnr_noisy": 19.664676396118885,
+      "psnr_denoised": 19.638612801382823,
+      "ssim_noisy": 0.10089897364377975,
+      "ssim_denoised": 0.09823968261480331
+    },
+    {
+      "name": "img_0166",
+      "psnr_noisy": 25.035976499066006,
+      "psnr_denoised": 23.328512425612537,
+      "ssim_noisy": 0.7880428433418274,
+      "ssim_denoised": 0.6431446671485901
+    },
+    {
+      "name": "img_0167",
+      "psnr_noisy": 19.777886442048995,
+      "psnr_denoised": 19.280267063720824,
+      "ssim_noisy": 0.21952342987060547,
+      "ssim_denoised": 0.10398026555776596
+    },
+    {
+      "name": "img_0168",
+      "psnr_noisy": 19.86021468375442,
+      "psnr_denoised": 19.851562205444594,
+      "ssim_noisy": 0.10949263721704483,
+      "ssim_denoised": 0.10567450523376465
+    },
+    {
+      "name": "img_0169",
+      "psnr_noisy": 21.43350559993759,
+      "psnr_denoised": 18.625413592927547,
+      "ssim_noisy": 0.6570121049880981,
+      "ssim_denoised": 0.40038779377937317
+    },
+    {
+      "name": "img_0170",
+      "psnr_noisy": 19.73925689383913,
+      "psnr_denoised": 19.313459107548145,
+      "ssim_noisy": 0.18787388503551483,
+      "ssim_denoised": 0.08919820934534073
+    },
+    {
+      "name": "img_0171",
+      "psnr_noisy": 20.072454520173437,
+      "psnr_denoised": 19.743899870527258,
+      "ssim_noisy": 0.16619734466075897,
+      "ssim_denoised": 0.10117431730031967
+    },
+    {
+      "name": "img_0172",
+      "psnr_noisy": 19.27085650790685,
+      "psnr_denoised": 18.219011683501567,
+      "ssim_noisy": 0.4597208499908447,
+      "ssim_denoised": 0.33722105622291565
+    },
+    {
+      "name": "img_0173",
+      "psnr_noisy": 20.32876187094823,
+      "psnr_denoised": 19.499275280001214,
+      "ssim_noisy": 0.3224674165248871,
+      "ssim_denoised": 0.1462300568819046
+    },
+    {
+      "name": "img_0174",
+      "psnr_noisy": 19.850266249063665,
+      "psnr_denoised": 19.623195361872938,
+      "ssim_noisy": 0.1388033628463745,
+      "ssim_denoised": 0.09912586957216263
+    },
+    {
+      "name": "img_0175",
+      "psnr_noisy": 19.086996265293873,
+      "psnr_denoised": 18.111635243391497,
+      "ssim_noisy": 0.44021913409233093,
+      "ssim_denoised": 0.322747141122818
+    },
+    {
+      "name": "img_0176",
+      "psnr_noisy": 20.76185056741756,
+      "psnr_denoised": 19.67607840352022,
+      "ssim_noisy": 0.3900928795337677,
+      "ssim_denoised": 0.17488622665405273
+    },
+    {
+      "name": "img_0177",
+      "psnr_noisy": 17.853241846260016,
+      "psnr_denoised": 17.561428767365857,
+      "ssim_noisy": 0.5087248086929321,
+      "ssim_denoised": 0.4707691967487335
+    },
+    {
+      "name": "img_0178",
+      "psnr_noisy": 21.534627224770656,
+      "psnr_denoised": 18.53793664477435,
+      "ssim_noisy": 0.6856206059455872,
+      "ssim_denoised": 0.43642115592956543
+    },
+    {
+      "name": "img_0179",
+      "psnr_noisy": 32.55444392215203,
+      "psnr_denoised": 31.05955788686422,
+      "ssim_noisy": 0.9101149439811707,
+      "ssim_denoised": 0.8683388829231262
+    },
+    {
+      "name": "img_0180",
+      "psnr_noisy": 21.86497878982227,
+      "psnr_denoised": 21.69668674954403,
+      "ssim_noisy": 0.40326595306396484,
+      "ssim_denoised": 0.36020493507385254
+    },
+    {
+      "name": "img_0181",
+      "psnr_noisy": 25.565055524627432,
+      "psnr_denoised": 23.808234004385298,
+      "ssim_noisy": 0.7700140476226807,
+      "ssim_denoised": 0.6045100092887878
+    },
+    {
+      "name": "img_0182",
+      "psnr_noisy": 20.19689401343756,
+      "psnr_denoised": 19.48349333346713,
+      "ssim_noisy": 0.2874457836151123,
+      "ssim_denoised": 0.13001768290996552
+    },
+    {
+      "name": "img_0183",
+      "psnr_noisy": 20.02484185947518,
+      "psnr_denoised": 19.8935181409489,
+      "ssim_noisy": 0.1270647943019867,
+      "ssim_denoised": 0.10873036831617355
+    },
+    {
+      "name": "img_0184",
+      "psnr_noisy": 19.114630732918634,
+      "psnr_denoised": 18.144579285700466,
+      "ssim_noisy": 0.4461432993412018,
+      "ssim_denoised": 0.32633939385414124
+    },
+    {
+      "name": "img_0185",
+      "psnr_noisy": 16.715125299418574,
+      "psnr_denoised": 16.250812173594,
+      "ssim_noisy": 0.3836852014064789,
+      "ssim_denoised": 0.3116980493068695
+    },
+    {
+      "name": "img_0186",
+      "psnr_noisy": 20.072200361075474,
+      "psnr_denoised": 19.739021885353303,
+      "ssim_noisy": 0.169400155544281,
+      "ssim_denoised": 0.10358966141939163
+    },
+    {
+      "name": "img_0187",
+      "psnr_noisy": 33.2476395399657,
+      "psnr_denoised": 21.19129592288752,
+      "ssim_noisy": 0.9820426106452942,
+      "ssim_denoised": 0.6830354332923889
+    },
+    {
+      "name": "img_0188",
+      "psnr_noisy": 19.475572375216018,
+      "psnr_denoised": 19.12977521326298,
+      "ssim_noisy": 0.16217805445194244,
+      "ssim_denoised": 0.08271950483322144
+    },
+    {
+      "name": "img_0189",
+      "psnr_noisy": 19.430959218939844,
+      "psnr_denoised": 19.399131243910887,
+      "ssim_noisy": 0.09999919682741165,
+      "ssim_denoised": 0.09076496213674545
+    },
+    {
+      "name": "img_0190",
+      "psnr_noisy": 29.037779350862042,
+      "psnr_denoised": 20.681976711663644,
+      "ssim_noisy": 0.9475706219673157,
+      "ssim_denoised": 0.6473896503448486
+    },
+    {
+      "name": "img_0191",
+      "psnr_noisy": 19.92510664633814,
+      "psnr_denoised": 19.48619436033276,
+      "ssim_noisy": 0.196934774518013,
+      "ssim_denoised": 0.09523352235555649
+    },
+    {
+      "name": "img_0192",
+      "psnr_noisy": 19.687257875833556,
+      "psnr_denoised": 19.535377431526026,
+      "ssim_noisy": 0.11719482392072678,
+      "ssim_denoised": 0.095442034304142
+    },
+    {
+      "name": "img_0193",
+      "psnr_noisy": 19.73123951307506,
+      "psnr_denoised": 17.59937170161624,
+      "ssim_noisy": 0.7588654160499573,
+      "ssim_denoised": 0.6176207661628723
+    },
+    {
+      "name": "img_0194",
+      "psnr_noisy": 19.68759247797795,
+      "psnr_denoised": 19.239320530128616,
+      "ssim_noisy": 0.20151270925998688,
+      "ssim_denoised": 0.0970064103603363
+    },
+    {
+      "name": "img_0195",
+      "psnr_noisy": 19.649847614371268,
+      "psnr_denoised": 19.509955467766932,
+      "ssim_noisy": 0.113413505256176,
+      "ssim_denoised": 0.09566403180360794
+    },
+    {
+      "name": "img_0196",
+      "psnr_noisy": 19.584513307736152,
+      "psnr_denoised": 18.313068430888812,
+      "ssim_noisy": 0.49146947264671326,
+      "ssim_denoised": 0.36427056789398193
+    },
+    {
+      "name": "img_0197",
+      "psnr_noisy": 19.660955940581342,
+      "psnr_denoised": 19.275391842521273,
+      "ssim_noisy": 0.17699883878231049,
+      "ssim_denoised": 0.08724069595336914
+    },
+    {
+      "name": "img_0198",
+      "psnr_noisy": 20.142881679127136,
+      "psnr_denoised": 19.73896094519675,
+      "ssim_noisy": 0.18598675727844238,
+      "ssim_denoised": 0.10156623274087906
+    },
+    {
+      "name": "img_0199",
+      "psnr_noisy": 41.046888185357005,
+      "psnr_denoised": 32.99843169324882,
+      "ssim_noisy": 0.9730940461158752,
+      "ssim_denoised": 0.7784848213195801
+    },
+    {
+      "name": "img_0200",
+      "psnr_noisy": 19.644038388183894,
+      "psnr_denoised": 19.318276670910947,
+      "ssim_noisy": 0.15683993697166443,
+      "ssim_denoised": 0.08277066797018051
+    },
+    {
+      "name": "img_0201",
+      "psnr_noisy": 20.015736096204716,
+      "psnr_denoised": 19.6509388062613,
+      "ssim_noisy": 0.1735348105430603,
+      "ssim_denoised": 0.09880825877189636
+    },
+    {
+      "name": "img_0202",
+      "psnr_noisy": 23.959443834824405,
+      "psnr_denoised": 18.953779597477496,
+      "ssim_noisy": 0.865203857421875,
+      "ssim_denoised": 0.6859006881713867
+    },
+    {
+      "name": "img_0203",
+      "psnr_noisy": 20.333592815616363,
+      "psnr_denoised": 19.796154963822843,
+      "ssim_noisy": 0.4807640612125397,
+      "ssim_denoised": 0.3937157094478607
+    },
+    {
+      "name": "img_0204",
+      "psnr_noisy": 20.182288473575056,
+      "psnr_denoised": 19.829902282124667,
+      "ssim_noisy": 0.17607749998569489,
+      "ssim_denoised": 0.10699252039194107
+    },
+    {
+      "name": "img_0205",
+      "psnr_noisy": 28.253505291788468,
+      "psnr_denoised": 20.509952376556694,
+      "ssim_noisy": 0.9365496635437012,
+      "ssim_denoised": 0.6402105689048767
+    },
+    {
+      "name": "img_0206",
+      "psnr_noisy": 20.416756680930742,
+      "psnr_denoised": 19.77139850175918,
+      "ssim_noisy": 0.26901841163635254,
+      "ssim_denoised": 0.1245192363858223
+    },
+    {
+      "name": "img_0207",
+      "psnr_noisy": 20.00073426902381,
+      "psnr_denoised": 19.828841402787923,
+      "ssim_noisy": 0.13138462603092194,
+      "ssim_denoised": 0.10556065291166306
+    },
+    {
+      "name": "img_0208",
+      "psnr_noisy": 40.41867276535279,
+      "psnr_denoised": 31.753363860713183,
+      "ssim_noisy": 0.9885790944099426,
+      "ssim_denoised": 0.7412100434303284
+    },
+    {
+      "name": "img_0209",
+      "psnr_noisy": 19.642041129948026,
+      "psnr_denoised": 19.22614420212145,
+      "ssim_noisy": 0.18429897725582123,
+      "ssim_denoised": 0.08812087029218674
+    },
+    {
+      "name": "img_0210",
+      "psnr_noisy": 19.968354800469765,
+      "psnr_denoised": 19.92518655523934,
+      "ssim_noisy": 0.11175317317247391,
+      "ssim_denoised": 0.10532858222723007
+    },
+    {
+      "name": "img_0211",
+      "psnr_noisy": 20.61595294745198,
+      "psnr_denoised": 18.286954355409975,
+      "ssim_noisy": 0.6003381609916687,
+      "ssim_denoised": 0.38769277930259705
+    },
+    {
+      "name": "img_0212",
+      "psnr_noisy": 19.31660893977512,
+      "psnr_denoised": 19.027997987142466,
+      "ssim_noisy": 0.14849960803985596,
+      "ssim_denoised": 0.08284801244735718
+    },
+    {
+      "name": "img_0213",
+      "psnr_noisy": 19.73512381875268,
+      "psnr_denoised": 19.681023711853406,
+      "ssim_noisy": 0.10172104090452194,
+      "ssim_denoised": 0.09444430470466614
+    },
+    {
+      "name": "img_0214",
+      "psnr_noisy": 26.977492967051255,
+      "psnr_denoised": 24.296163579772525,
+      "ssim_noisy": 0.8731212615966797,
+      "ssim_denoised": 0.7294344305992126
+    },
+    {
+      "name": "img_0215",
+      "psnr_noisy": 19.801261015586892,
+      "psnr_denoised": 19.301948400836267,
+      "ssim_noisy": 0.21408963203430176,
+      "ssim_denoised": 0.0985378548502922
+    },
+    {
+      "name": "img_0216",
+      "psnr_noisy": 19.976444361586648,
+      "psnr_denoised": 19.95232635601749,
+      "ssim_noisy": 0.1146937683224678,
+      "ssim_denoised": 0.10654466599225998
+    },
+    {
+      "name": "img_0217",
+      "psnr_noisy": 24.38299271390541,
+      "psnr_denoised": 19.56134026797588,
+      "ssim_noisy": 0.8349211812019348,
+      "ssim_denoised": 0.5599736571311951
+    },
+    {
+      "name": "img_0218",
+      "psnr_noisy": 21.792463095946083,
+      "psnr_denoised": 20.971216819684614,
+      "ssim_noisy": 0.5893292427062988,
+      "ssim_denoised": 0.48162147402763367
+    },
+    {
+      "name": "img_0219",
+      "psnr_noisy": 33.437334551015745,
+      "psnr_denoised": 33.95332847331013,
+      "ssim_noisy": 0.8401196599006653,
+      "ssim_denoised": 0.85960453748703
+    },
+    {
+      "name": "img_0220",
+      "psnr_noisy": 19.668796904247966,
+      "psnr_denoised": 18.23328699264026,
+      "ssim_noisy": 0.5044909119606018,
+      "ssim_denoised": 0.36746272444725037
+    },
+    {
+      "name": "img_0221",
+      "psnr_noisy": 19.493404722203653,
+      "psnr_denoised": 19.17382702730012,
+      "ssim_noisy": 0.1547890454530716,
+      "ssim_denoised": 0.08143650740385056
+    },
+    {
+      "name": "img_0222",
+      "psnr_noisy": 17.29523966203748,
+      "psnr_denoised": 17.075263493203465,
+      "ssim_noisy": 0.2074485421180725,
+      "ssim_denoised": 0.16335980594158173
+    },
+    {
+      "name": "img_0223",
+      "psnr_noisy": 19.808701266298506,
+      "psnr_denoised": 18.22204326737045,
+      "ssim_noisy": 0.5187470316886902,
+      "ssim_denoised": 0.3685230314731598
+    },
+    {
+      "name": "img_0224",
+      "psnr_noisy": 20.14393683037372,
+      "psnr_denoised": 19.583175572189802,
+      "ssim_noisy": 0.24080920219421387,
+      "ssim_denoised": 0.11270009726285934
+    },
+    {
+      "name": "img_0225",
+      "psnr_noisy": 19.71325055250614,
+      "psnr_denoised": 19.678480866117447,
+      "ssim_noisy": 0.10130887478590012,
+      "ssim_denoised": 0.09876901656389236
+    },
+    {
+      "name": "img_0226",
+      "psnr_noisy": 37.20911929510165,
+      "psnr_denoised": 21.670873957679333,
+      "ssim_noisy": 0.9934951663017273,
+      "ssim_denoised": 0.6907479166984558
+    },
+    {
+      "name": "img_0227",
+      "psnr_noisy": 20.02305764504307,
+      "psnr_denoised": 19.049041643387255,
+      "ssim_noisy": 0.7158253788948059,
+      "ssim_denoised": 0.6135548949241638
+    },
+    {
+      "name": "img_0228",
+      "psnr_noisy": 19.814503756997436,
+      "psnr_denoised": 19.704480609777875,
+      "ssim_noisy": 0.11396514624357224,
+      "ssim_denoised": 0.09971040487289429
+    },
+    {
+      "name": "img_0229",
+      "psnr_noisy": 35.765779542280015,
+      "psnr_denoised": 21.539773636739433,
+      "ssim_noisy": 0.9909586906433105,
+      "ssim_denoised": 0.6851511001586914
+    },
+    {
+      "name": "img_0230",
+      "psnr_noisy": 22.480882915345866,
+      "psnr_denoised": 21.622142959711436,
+      "ssim_noisy": 0.6424553990364075,
+      "ssim_denoised": 0.5449838638305664
+    },
+    {
+      "name": "img_0231",
+      "psnr_noisy": 34.3124481455618,
+      "psnr_denoised": 34.42519603026072,
+      "ssim_noisy": 0.8577138781547546,
+      "ssim_denoised": 0.8695704340934753
+    },
+    {
+      "name": "img_0232",
+      "psnr_noisy": 36.64865003244461,
+      "psnr_denoised": 21.60619832319916,
+      "ssim_noisy": 0.9916952252388,
+      "ssim_denoised": 0.6887244582176208
+    },
+    {
+      "name": "img_0233",
+      "psnr_noisy": 20.357155226825718,
+      "psnr_denoised": 19.519589999953265,
+      "ssim_noisy": 0.3250746726989746,
+      "ssim_denoised": 0.14783217012882233
+    },
+    {
+      "name": "img_0234",
+      "psnr_noisy": 19.842718622283396,
+      "psnr_denoised": 19.705485081468957,
+      "ssim_noisy": 0.12234362214803696,
+      "ssim_denoised": 0.09420683979988098
+    },
+    {
+      "name": "img_0235",
+      "psnr_noisy": 40.0536760189602,
+      "psnr_denoised": 31.461976953494528,
+      "ssim_noisy": 0.9825761914253235,
+      "ssim_denoised": 0.718906581401825
+    },
+    {
+      "name": "img_0236",
+      "psnr_noisy": 35.02352693939771,
+      "psnr_denoised": 32.52898386474712,
+      "ssim_noisy": 0.9571475982666016,
+      "ssim_denoised": 0.8876285552978516
+    },
+    {
+      "name": "img_0237",
+      "psnr_noisy": 16.31954678229726,
+      "psnr_denoised": 16.25113085627687,
+      "ssim_noisy": 0.1637914627790451,
+      "ssim_denoised": 0.1379231959581375
+    },
+    {
+      "name": "img_0238",
+      "psnr_noisy": 28.765113159227354,
+      "psnr_denoised": 20.730976011201797,
+      "ssim_noisy": 0.9431946873664856,
+      "ssim_denoised": 0.641505241394043
+    },
+    {
+      "name": "img_0239",
+      "psnr_noisy": 19.818682073160065,
+      "psnr_denoised": 19.349718464154407,
+      "ssim_noisy": 0.20554347336292267,
+      "ssim_denoised": 0.09641405940055847
+    },
+    {
+      "name": "img_0240",
+      "psnr_noisy": 19.425705011477994,
+      "psnr_denoised": 19.404415796653087,
+      "ssim_noisy": 0.10143030434846878,
+      "ssim_denoised": 0.0998094379901886
+    },
+    {
+      "name": "img_0241",
+      "psnr_noisy": 35.60131488945766,
+      "psnr_denoised": 21.490971278042274,
+      "ssim_noisy": 0.9894303679466248,
+      "ssim_denoised": 0.6835606694221497
+    },
+    {
+      "name": "img_0242",
+      "psnr_noisy": 19.919357065967706,
+      "psnr_denoised": 19.470266454725053,
+      "ssim_noisy": 0.20044326782226562,
+      "ssim_denoised": 0.09609977155923843
+    },
+    {
+      "name": "img_0243",
+      "psnr_noisy": 19.58309914260293,
+      "psnr_denoised": 19.534952964651197,
+      "ssim_noisy": 0.10039007663726807,
+      "ssim_denoised": 0.09413892030715942
+    },
+    {
+      "name": "img_0244",
+      "psnr_noisy": 20.07551546757821,
+      "psnr_denoised": 18.14787828769162,
+      "ssim_noisy": 0.5520793795585632,
+      "ssim_denoised": 0.3722641170024872
+    },
+    {
+      "name": "img_0245",
+      "psnr_noisy": 17.57349903741258,
+      "psnr_denoised": 16.64003127119713,
+      "ssim_noisy": 0.4833216667175293,
+      "ssim_denoised": 0.35017895698547363
+    },
+    {
+      "name": "img_0246",
+      "psnr_noisy": 19.971976118824028,
+      "psnr_denoised": 19.829826051947446,
+      "ssim_noisy": 0.1254737228155136,
+      "ssim_denoised": 0.10507742315530777
+    },
+    {
+      "name": "img_0247",
+      "psnr_noisy": 21.287335230387775,
+      "psnr_denoised": 18.485354125007184,
+      "ssim_noisy": 0.6658849120140076,
+      "ssim_denoised": 0.42346858978271484
+    },
+    {
+      "name": "img_0248",
+      "psnr_noisy": 20.198191822737975,
+      "psnr_denoised": 19.447378306589766,
+      "ssim_noisy": 0.3016525208950043,
+      "ssim_denoised": 0.13868634402751923
+    },
+    {
+      "name": "img_0249",
+      "psnr_noisy": 19.91889336307473,
+      "psnr_denoised": 19.777787293164113,
+      "ssim_noisy": 0.12370053678750992,
+      "ssim_denoised": 0.10364290326833725
+    },
+    {
+      "name": "img_0250",
+      "psnr_noisy": 24.162203563865212,
+      "psnr_denoised": 19.682114119932507,
+      "ssim_noisy": 0.8177094459533691,
+      "ssim_denoised": 0.5416644215583801
+    },
+    {
+      "name": "img_0251",
+      "psnr_noisy": 21.434825767373166,
+      "psnr_denoised": 20.61805836838309,
+      "ssim_noisy": 0.5758199691772461,
+      "ssim_denoised": 0.46256211400032043
+    },
+    {
+      "name": "img_0252",
+      "psnr_noisy": 19.807511284858816,
+      "psnr_denoised": 19.763563693251424,
+      "ssim_noisy": 0.11403263360261917,
+      "ssim_denoised": 0.10341161489486694
+    },
+    {
+      "name": "img_0253",
+      "psnr_noisy": 23.012379113686933,
+      "psnr_denoised": 19.191362571880898,
+      "ssim_noisy": 0.763983428478241,
+      "ssim_denoised": 0.49671605229377747
+    },
+    {
+      "name": "img_0254",
+      "psnr_noisy": 35.59850820824788,
+      "psnr_denoised": 33.622471153627956,
+      "ssim_noisy": 0.9331662058830261,
+      "ssim_denoised": 0.8815040588378906
+    },
+    {
+      "name": "img_0255",
+      "psnr_noisy": 19.729943615737984,
+      "psnr_denoised": 19.648695890827536,
+      "ssim_noisy": 0.11817290633916855,
+      "ssim_denoised": 0.10343912988901138
+    },
+    {
+      "name": "img_0256",
+      "psnr_noisy": 36.78677392522247,
+      "psnr_denoised": 21.497785804519104,
+      "ssim_noisy": 0.9916320443153381,
+      "ssim_denoised": 0.6910073161125183
+    },
+    {
+      "name": "img_0257",
+      "psnr_noisy": 19.498548728893752,
+      "psnr_denoised": 19.20499000938322,
+      "ssim_noisy": 0.14638392627239227,
+      "ssim_denoised": 0.08015501499176025
+    },
+    {
+      "name": "img_0258",
+      "psnr_noisy": 22.47215350305945,
+      "psnr_denoised": 21.796903667842713,
+      "ssim_noisy": 0.486006498336792,
+      "ssim_denoised": 0.3903002440929413
+    },
+    {
+      "name": "img_0259",
+      "psnr_noisy": 26.86482836259277,
+      "psnr_denoised": 20.359687589407002,
+      "ssim_noisy": 0.9071357846260071,
+      "ssim_denoised": 0.6141392588615417
+    },
+    {
+      "name": "img_0260",
+      "psnr_noisy": 19.682184417609648,
+      "psnr_denoised": 19.325787838042523,
+      "ssim_noisy": 0.16560639441013336,
+      "ssim_denoised": 0.08395365625619888
+    },
+    {
+      "name": "img_0261",
+      "psnr_noisy": 19.83497147923504,
+      "psnr_denoised": 19.702264640383824,
+      "ssim_noisy": 0.1178363487124443,
+      "ssim_denoised": 0.10020310431718826
+    },
+    {
+      "name": "img_0262",
+      "psnr_noisy": 33.12581762203631,
+      "psnr_denoised": 21.304496323533897,
+      "ssim_noisy": 0.9796125292778015,
+      "ssim_denoised": 0.6693997979164124
+    },
+    {
+      "name": "img_0263",
+      "psnr_noisy": 19.62045042011948,
+      "psnr_denoised": 19.169689118858248,
+      "ssim_noisy": 0.20490515232086182,
+      "ssim_denoised": 0.10022804141044617
+    },
+    {
+      "name": "img_0264",
+      "psnr_noisy": 19.6164291964104,
+      "psnr_denoised": 19.442910676564917,
+      "ssim_noisy": 0.119071364402771,
+      "ssim_denoised": 0.09253743290901184
+    },
+    {
+      "name": "img_0265",
+      "psnr_noisy": 39.623773111051825,
+      "psnr_denoised": 32.633184089721546,
+      "ssim_noisy": 0.9946505427360535,
+      "ssim_denoised": 0.9626510143280029
+    },
+    {
+      "name": "img_0266",
+      "psnr_noisy": 19.684675268576527,
+      "psnr_denoised": 19.26117320358331,
+      "ssim_noisy": 0.18957538902759552,
+      "ssim_denoised": 0.09071952104568481
+    },
+    {
+      "name": "img_0267",
+      "psnr_noisy": 19.841749375801182,
+      "psnr_denoised": 19.675725543469497,
+      "ssim_noisy": 0.12503673136234283,
+      "ssim_denoised": 0.09966874122619629
+    },
+    {
+      "name": "img_0268",
+      "psnr_noisy": 19.75916444313419,
+      "psnr_denoised": 18.31494352709363,
+      "ssim_noisy": 0.5098166465759277,
+      "ssim_denoised": 0.37090837955474854
+    },
+    {
+      "name": "img_0269",
+      "psnr_noisy": 20.00441873310882,
+      "psnr_denoised": 19.431702937854784,
+      "ssim_noisy": 0.2381068915128708,
+      "ssim_denoised": 0.10697265714406967
+    },
+    {
+      "name": "img_0270",
+      "psnr_noisy": 19.930300601330693,
+      "psnr_denoised": 19.91799111056245,
+      "ssim_noisy": 0.11428564041852951,
+      "ssim_denoised": 0.10900416970252991
+    },
+    {
+      "name": "img_0271",
+      "psnr_noisy": 38.26105261719996,
+      "psnr_denoised": 33.44416323123368,
+      "ssim_noisy": 0.9964246153831482,
+      "ssim_denoised": 0.9734401106834412
+    },
+    {
+      "name": "img_0272",
+      "psnr_noisy": 20.820616700817848,
+      "psnr_denoised": 19.882069996427468,
+      "ssim_noisy": 0.3544982373714447,
+      "ssim_denoised": 0.1606108546257019
+    },
+    {
+      "name": "img_0273",
+      "psnr_noisy": 20.04930328259644,
+      "psnr_denoised": 19.7562175132357,
+      "ssim_noisy": 0.15736831724643707,
+      "ssim_denoised": 0.10280121117830276
+    },
+    {
+      "name": "img_0274",
+      "psnr_noisy": 30.766502730932718,
+      "psnr_denoised": 20.995630489872028,
+      "ssim_noisy": 0.9649859070777893,
+      "ssim_denoised": 0.6604803800582886
+    },
+    {
+      "name": "img_0275",
+      "psnr_noisy": 20.053942341749227,
+      "psnr_denoised": 19.38093181710683,
+      "ssim_noisy": 0.27476736903190613,
+      "ssim_denoised": 0.12491730600595474
+    },
+    {
+      "name": "img_0276",
+      "psnr_noisy": 19.73245441158301,
+      "psnr_denoised": 19.62674032649298,
+      "ssim_noisy": 0.11876901984214783,
+      "ssim_denoised": 0.1006864383816719
+    },
+    {
+      "name": "img_0277",
+      "psnr_noisy": 24.64078841767037,
+      "psnr_denoised": 19.70060019608323,
+      "ssim_noisy": 0.8418002724647522,
+      "ssim_denoised": 0.5653937458992004
+    },
+    {
+      "name": "img_0278",
+      "psnr_noisy": 20.439944204032976,
+      "psnr_denoised": 19.587843265102393,
+      "ssim_noisy": 0.32824471592903137,
+      "ssim_denoised": 0.14745821058750153
+    },
+    {
+      "name": "img_0279",
+      "psnr_noisy": 17.314900750642217,
+      "psnr_denoised": 17.086155186089155,
+      "ssim_noisy": 0.2215789556503296,
+      "ssim_denoised": 0.17705075442790985
+    },
+    {
+      "name": "img_0280",
+      "psnr_noisy": 22.386217772929697,
+      "psnr_denoised": 18.922022539324296,
+      "ssim_noisy": 0.7291675209999084,
+      "ssim_denoised": 0.46932193636894226
+    },
+    {
+      "name": "img_0281",
+      "psnr_noisy": 19.7166276873542,
+      "psnr_denoised": 19.221499045328265,
+      "ssim_noisy": 0.21665291488170624,
+      "ssim_denoised": 0.10234706848859787
+    },
+    {
+      "name": "img_0282",
+      "psnr_noisy": 20.60422306524778,
+      "psnr_denoised": 20.285817668912056,
+      "ssim_noisy": 0.3642381727695465,
+      "ssim_denoised": 0.3244743049144745
+    },
+    {
+      "name": "img_0283",
+      "psnr_noisy": 19.634742802802432,
+      "psnr_denoised": 18.263469757861774,
+      "ssim_noisy": 0.4989100992679596,
+      "ssim_denoised": 0.36624106764793396
+    },
+    {
+      "name": "img_0284",
+      "psnr_noisy": 19.955649263500078,
+      "psnr_denoised": 19.4170443850222,
+      "ssim_noisy": 0.23003463447093964,
+      "ssim_denoised": 0.10654746741056442
+    },
+    {
+      "name": "img_0285",
+      "psnr_noisy": 19.6236541335683,
+      "psnr_denoised": 19.54238858724199,
+      "ssim_noisy": 0.11197888851165771,
+      "ssim_denoised": 0.09585956484079361
+    },
+    {
+      "name": "img_0286",
+      "psnr_noisy": 15.547090302746359,
+      "psnr_denoised": 14.428475736301978,
+      "ssim_noisy": 0.4633481800556183,
+      "ssim_denoised": 0.3484673798084259
+    },
+    {
+      "name": "img_0287",
+      "psnr_noisy": 20.878366474167336,
+      "psnr_denoised": 20.20823140323026,
+      "ssim_noisy": 0.5176212787628174,
+      "ssim_denoised": 0.41457340121269226
+    },
+    {
+      "name": "img_0288",
+      "psnr_noisy": 19.784210897646,
+      "psnr_denoised": 19.65109444659704,
+      "ssim_noisy": 0.12213756889104843,
+      "ssim_denoised": 0.09302914142608643
+    },
+    {
+      "name": "img_0289",
+      "psnr_noisy": 23.2623399864708,
+      "psnr_denoised": 19.11245246438118,
+      "ssim_noisy": 0.7898723483085632,
+      "ssim_denoised": 0.514559268951416
+    },
+    {
+      "name": "img_0290",
+      "psnr_noisy": 20.223317179114364,
+      "psnr_denoised": 19.49393385990331,
+      "ssim_noisy": 0.29075533151626587,
+      "ssim_denoised": 0.13066206872463226
+    },
+    {
+      "name": "img_0291",
+      "psnr_noisy": 19.77886921444893,
+      "psnr_denoised": 19.648806684770765,
+      "ssim_noisy": 0.12718556821346283,
+      "ssim_denoised": 0.0982259213924408
+    },
+    {
+      "name": "img_0292",
+      "psnr_noisy": 21.70475641989693,
+      "psnr_denoised": 18.737540494529604,
+      "ssim_noisy": 0.6791365742683411,
+      "ssim_denoised": 0.41844460368156433
+    },
+    {
+      "name": "img_0293",
+      "psnr_noisy": 19.449720923112743,
+      "psnr_denoised": 19.00972050818425,
+      "ssim_noisy": 0.20470549166202545,
+      "ssim_denoised": 0.10238673537969589
+    },
+    {
+      "name": "img_0294",
+      "psnr_noisy": 19.33623779391921,
+      "psnr_denoised": 19.344032587479635,
+      "ssim_noisy": 0.10074514150619507,
+      "ssim_denoised": 0.09333840757608414
+    },
+    {
+      "name": "img_0295",
+      "psnr_noisy": 19.603610979764234,
+      "psnr_denoised": 18.15137137751509,
+      "ssim_noisy": 0.5063658356666565,
+      "ssim_denoised": 0.3662897050380707
+    },
+    {
+      "name": "img_0296",
+      "psnr_noisy": 20.338886525039218,
+      "psnr_denoised": 19.623806573694136,
+      "ssim_noisy": 0.28968968987464905,
+      "ssim_denoised": 0.13259504735469818
+    },
+    {
+      "name": "img_0297",
+      "psnr_noisy": 19.80642375287619,
+      "psnr_denoised": 19.690898482892557,
+      "ssim_noisy": 0.11523199081420898,
+      "ssim_denoised": 0.10020529478788376
+    },
+    {
+      "name": "img_0298",
+      "psnr_noisy": 39.743334906084,
+      "psnr_denoised": 31.5936633787815,
+      "ssim_noisy": 0.9923099875450134,
+      "ssim_denoised": 0.7202015519142151
+    },
+    {
+      "name": "img_0299",
+      "psnr_noisy": 20.060265478480378,
+      "psnr_denoised": 19.389533307547026,
+      "ssim_noisy": 0.27497509121894836,
+      "ssim_denoised": 0.1264413595199585
+    },
+    {
+      "name": "img_0300",
+      "psnr_noisy": 22.729792084764185,
+      "psnr_denoised": 22.1084771250335,
+      "ssim_noisy": 0.5668877959251404,
+      "ssim_denoised": 0.49696478247642517
+    },
+    {
+      "name": "img_0301",
+      "psnr_noisy": 19.585204387498052,
+      "psnr_denoised": 18.154932073990818,
+      "ssim_noisy": 0.5018557906150818,
+      "ssim_denoised": 0.36357012391090393
+    },
+    {
+      "name": "img_0302",
+      "psnr_noisy": 19.082736543595722,
+      "psnr_denoised": 18.438492028357675,
+      "ssim_noisy": 0.6444810032844543,
+      "ssim_denoised": 0.5596049427986145
+    },
+    {
+      "name": "img_0303",
+      "psnr_noisy": 19.87471764918353,
+      "psnr_denoised": 19.720552795358273,
+      "ssim_noisy": 0.12504543364048004,
+      "ssim_denoised": 0.10172461718320847
+    },
+    {
+      "name": "img_0304",
+      "psnr_noisy": 26.044465590162215,
+      "psnr_denoised": 23.756180070995654,
+      "ssim_noisy": 0.8136565685272217,
+      "ssim_denoised": 0.6407806277275085
+    },
+    {
+      "name": "img_0305",
+      "psnr_noisy": 19.836297934335448,
+      "psnr_denoised": 19.36993166631304,
+      "ssim_noisy": 0.20419244468212128,
+      "ssim_denoised": 0.09629064798355103
+    },
+    {
+      "name": "img_0306",
+      "psnr_noisy": 20.022995839033687,
+      "psnr_denoised": 19.91284276911531,
+      "ssim_noisy": 0.13973413407802582,
+      "ssim_denoised": 0.1064855083823204
+    },
+    {
+      "name": "img_0307",
+      "psnr_noisy": 21.362040487391933,
+      "psnr_denoised": 18.47952321106152,
+      "ssim_noisy": 0.6620425581932068,
+      "ssim_denoised": 0.4156813323497772
+    },
+    {
+      "name": "img_0308",
+      "psnr_noisy": 19.527250360367926,
+      "psnr_denoised": 19.175949652612093,
+      "ssim_noisy": 0.1607334464788437,
+      "ssim_denoised": 0.07999961823225021
+    },
+    {
+      "name": "img_0309",
+      "psnr_noisy": 19.796678692038007,
+      "psnr_denoised": 19.683867766520205,
+      "ssim_noisy": 0.1138354167342186,
+      "ssim_denoised": 0.09972890466451645
+    },
+    {
+      "name": "img_0310",
+      "psnr_noisy": 19.75251564708928,
+      "psnr_denoised": 18.196696470983134,
+      "ssim_noisy": 0.51882404088974,
+      "ssim_denoised": 0.3732309341430664
+    },
+    {
+      "name": "img_0311",
+      "psnr_noisy": 22.582399926951894,
+      "psnr_denoised": 21.365681585129607,
+      "ssim_noisy": 0.6800290942192078,
+      "ssim_denoised": 0.5493333339691162
+    },
+    {
+      "name": "img_0312",
+      "psnr_noisy": 19.894185977224733,
+      "psnr_denoised": 19.61872330125606,
+      "ssim_noisy": 0.15185028314590454,
+      "ssim_denoised": 0.09872138500213623
+    },
+    {
+      "name": "img_0313",
+      "psnr_noisy": 20.385526799251927,
+      "psnr_denoised": 18.26537916940347,
+      "ssim_noisy": 0.5764767527580261,
+      "ssim_denoised": 0.37809452414512634
+    },
+    {
+      "name": "img_0314",
+      "psnr_noisy": 21.94366729081281,
+      "psnr_denoised": 20.904829554219347,
+      "ssim_noisy": 0.6281049251556396,
+      "ssim_denoised": 0.5001916289329529
+    },
+    {
+      "name": "img_0315",
+      "psnr_noisy": 16.79744658974634,
+      "psnr_denoised": 16.587843494916694,
+      "ssim_noisy": 0.19421696662902832,
+      "ssim_denoised": 0.15161310136318207
+    },
+    {
+      "name": "img_0316",
+      "psnr_noisy": 39.79834124559376,
+      "psnr_denoised": 21.714676973603456,
+      "ssim_noisy": 0.9957778453826904,
+      "ssim_denoised": 0.6903101801872253
+    },
+    {
+      "name": "img_0317",
+      "psnr_noisy": 32.181237970842574,
+      "psnr_denoised": 29.649688567312403,
+      "ssim_noisy": 0.8796548843383789,
+      "ssim_denoised": 0.7732585072517395
+    },
+    {
+      "name": "img_0318",
+      "psnr_noisy": 20.009626992017274,
+      "psnr_denoised": 19.60912458324788,
+      "ssim_noisy": 0.18622525036334991,
+      "ssim_denoised": 0.10270732641220093
+    },
+    {
+      "name": "img_0319",
+      "psnr_noisy": 19.266434876157945,
+      "psnr_denoised": 18.148098767980674,
+      "ssim_noisy": 0.4655098617076874,
+      "ssim_denoised": 0.3431124687194824
+    },
+    {
+      "name": "img_0320",
+      "psnr_noisy": 20.282705917686926,
+      "psnr_denoised": 19.49958777760507,
+      "ssim_noisy": 0.31187355518341064,
+      "ssim_denoised": 0.14270514249801636
+    },
+    {
+      "name": "img_0321",
+      "psnr_noisy": 20.053760926691638,
+      "psnr_denoised": 19.863173485203454,
+      "ssim_noisy": 0.13702845573425293,
+      "ssim_denoised": 0.10710018873214722
+    },
+    {
+      "name": "img_0322",
+      "psnr_noisy": 20.93937939677187,
+      "psnr_denoised": 18.338850710165953,
+      "ssim_noisy": 0.6340864300727844,
+      "ssim_denoised": 0.4026087820529938
+    },
+    {
+      "name": "img_0323",
+      "psnr_noisy": 19.839747211494256,
+      "psnr_denoised": 19.361111900294073,
+      "ssim_noisy": 0.20877952873706818,
+      "ssim_denoised": 0.09774713963270187
+    },
+    {
+      "name": "img_0324",
+      "psnr_noisy": 20.939399984445135,
+      "psnr_denoised": 20.6025959530511,
+      "ssim_noisy": 0.39338839054107666,
+      "ssim_denoised": 0.3453458547592163
+    },
+    {
+      "name": "img_0325",
+      "psnr_noisy": 20.31331295127023,
+      "psnr_denoised": 18.238470331799945,
+      "ssim_noisy": 0.5719048976898193,
+      "ssim_denoised": 0.3781718313694
+    },
+    {
+      "name": "img_0326",
+      "psnr_noisy": 20.884586815161747,
+      "psnr_denoised": 20.35555398965535,
+      "ssim_noisy": 0.4624592363834381,
+      "ssim_denoised": 0.3688558340072632
+    },
+    {
+      "name": "img_0327",
+      "psnr_noisy": 19.7057904748217,
+      "psnr_denoised": 19.62243146804213,
+      "ssim_noisy": 0.12125884741544724,
+      "ssim_denoised": 0.09932086616754532
+    },
+    {
+      "name": "img_0328",
+      "psnr_noisy": 29.281286966051283,
+      "psnr_denoised": 19.44438917360669,
+      "ssim_noisy": 0.9437080025672913,
+      "ssim_denoised": 0.6853876113891602
+    },
+    {
+      "name": "img_0329",
+      "psnr_noisy": 19.93351826377425,
+      "psnr_denoised": 19.39722551964477,
+      "ssim_noisy": 0.2292535901069641,
+      "ssim_denoised": 0.105296790599823
+    },
+    {
+      "name": "img_0330",
+      "psnr_noisy": 21.62281143224248,
+      "psnr_denoised": 21.726694033739275,
+      "ssim_noisy": 0.4374202787876129,
+      "ssim_denoised": 0.4319019317626953
+    },
+    {
+      "name": "img_0331",
+      "psnr_noisy": 20.643542199244816,
+      "psnr_denoised": 18.312085529068337,
+      "ssim_noisy": 0.6017046570777893,
+      "ssim_denoised": 0.3879114091396332
+    },
+    {
+      "name": "img_0332",
+      "psnr_noisy": 20.02687627821964,
+      "psnr_denoised": 19.38799432061893,
+      "ssim_noisy": 0.2648913860321045,
+      "ssim_denoised": 0.12214473634958267
+    },
+    {
+      "name": "img_0333",
+      "psnr_noisy": 20.965215732692318,
+      "psnr_denoised": 20.62986126589776,
+      "ssim_noisy": 0.4054206311702728,
+      "ssim_denoised": 0.364722341299057
+    },
+    {
+      "name": "img_0334",
+      "psnr_noisy": 19.92708054826142,
+      "psnr_denoised": 18.193806605618597,
+      "ssim_noisy": 0.5411421060562134,
+      "ssim_denoised": 0.37858402729034424
+    },
+    {
+      "name": "img_0335",
+      "psnr_noisy": 19.62010983319936,
+      "psnr_denoised": 19.274916395535072,
+      "ssim_noisy": 0.16399426758289337,
+      "ssim_denoised": 0.08409398049116135
+    },
+    {
+      "name": "img_0336",
+      "psnr_noisy": 21.876979047683264,
+      "psnr_denoised": 21.64764383185571,
+      "ssim_noisy": 0.4078538417816162,
+      "ssim_denoised": 0.3626725375652313
+    },
+    {
+      "name": "img_0337",
+      "psnr_noisy": 41.35692521480071,
+      "psnr_denoised": 35.301416441792306,
+      "ssim_noisy": 0.9660479426383972,
+      "ssim_denoised": 0.8558881282806396
+    },
+    {
+      "name": "img_0338",
+      "psnr_noisy": 19.43485025000417,
+      "psnr_denoised": 19.084382341288354,
+      "ssim_noisy": 0.16259212791919708,
+      "ssim_denoised": 0.08154956251382828
+    },
+    {
+      "name": "img_0339",
+      "psnr_noisy": 20.05840516236021,
+      "psnr_denoised": 19.882089284484678,
+      "ssim_noisy": 0.1346268653869629,
+      "ssim_denoised": 0.1076982393860817
+    },
+    {
+      "name": "img_0340",
+      "psnr_noisy": 20.155563379758348,
+      "psnr_denoised": 18.233587795079586,
+      "ssim_noisy": 0.5556290149688721,
+      "ssim_denoised": 0.3761988878250122
+    },
+    {
+      "name": "img_0341",
+      "psnr_noisy": 20.065835608273275,
+      "psnr_denoised": 19.518741291334354,
+      "ssim_noisy": 0.23783881962299347,
+      "ssim_denoised": 0.11226914077997208
+    },
+    {
+      "name": "img_0342",
+      "psnr_noisy": 19.381467771425495,
+      "psnr_denoised": 19.388353017458552,
+      "ssim_noisy": 0.0929335355758667,
+      "ssim_denoised": 0.09170982986688614
+    },
+    {
+      "name": "img_0343",
+      "psnr_noisy": 30.162917670694164,
+      "psnr_denoised": 20.92889588660601,
+      "ssim_noisy": 0.9603559970855713,
+      "ssim_denoised": 0.6558520793914795
+    },
+    {
+      "name": "img_0344",
+      "psnr_noisy": 19.874433150312406,
+      "psnr_denoised": 19.408499824781202,
+      "ssim_noisy": 0.20302073657512665,
+      "ssim_denoised": 0.09503904730081558
+    },
+    {
+      "name": "img_0345",
+      "psnr_noisy": 20.083186358346474,
+      "psnr_denoised": 19.803266385423374,
+      "ssim_noisy": 0.15700335800647736,
+      "ssim_denoised": 0.10530710220336914
+    },
+    {
+      "name": "img_0346",
+      "psnr_noisy": 38.16801118205737,
+      "psnr_denoised": 20.194171821254354,
+      "ssim_noisy": 0.993124783039093,
+      "ssim_denoised": 0.7137362957000732
+    },
+    {
+      "name": "img_0347",
+      "psnr_noisy": 19.986954979437822,
+      "psnr_denoised": 19.44223297794118,
+      "ssim_noisy": 0.23219166696071625,
+      "ssim_denoised": 0.10663799196481705
+    },
+    {
+      "name": "img_0348",
+      "psnr_noisy": 19.119628553067237,
+      "psnr_denoised": 18.719501203302165,
+      "ssim_noisy": 0.6104435324668884,
+      "ssim_denoised": 0.5675339698791504
+    },
+    {
+      "name": "img_0349",
+      "psnr_noisy": 22.32037548877424,
+      "psnr_denoised": 18.84596817813648,
+      "ssim_noisy": 0.7297199368476868,
+      "ssim_denoised": 0.47014912962913513
+    },
+    {
+      "name": "img_0350",
+      "psnr_noisy": 17.03552421496701,
+      "psnr_denoised": 16.48091978578085,
+      "ssim_noisy": 0.44567838311195374,
+      "ssim_denoised": 0.36167970299720764
+    },
+    {
+      "name": "img_0351",
+      "psnr_noisy": 21.348336252967933,
+      "psnr_denoised": 20.97118343491453,
+      "ssim_noisy": 0.4029763638973236,
+      "ssim_denoised": 0.3510200083255768
+    },
+    {
+      "name": "img_0352",
+      "psnr_noisy": 20.014250217071393,
+      "psnr_denoised": 18.266723312686125,
+      "ssim_noisy": 0.5383151173591614,
+      "ssim_denoised": 0.37053170800209045
+    },
+    {
+      "name": "img_0353",
+      "psnr_noisy": 19.831061456817743,
+      "psnr_denoised": 19.32025319973122,
+      "ssim_noisy": 0.22001008689403534,
+      "ssim_denoised": 0.10247176140546799
+    },
+    {
+      "name": "img_0354",
+      "psnr_noisy": 21.47296713615225,
+      "psnr_denoised": 21.081718175821813,
+      "ssim_noisy": 0.3738800287246704,
+      "ssim_denoised": 0.31928518414497375
+    },
+    {
+      "name": "img_0355",
+      "psnr_noisy": 28.699015122113206,
+      "psnr_denoised": 20.686222809529326,
+      "ssim_noisy": 0.9436087012290955,
+      "ssim_denoised": 0.6431396007537842
+    },
+    {
+      "name": "img_0356",
+      "psnr_noisy": 19.742201100188918,
+      "psnr_denoised": 19.34719075947057,
+      "ssim_noisy": 0.18041400611400604,
+      "ssim_denoised": 0.08875399082899094
+    },
+    {
+      "name": "img_0357",
+      "psnr_noisy": 19.76509189698001,
+      "psnr_denoised": 19.690315795705008,
+      "ssim_noisy": 0.10533136129379272,
+      "ssim_denoised": 0.09311335533857346
+    },
+    {
+      "name": "img_0358",
+      "psnr_noisy": 41.1975670737306,
+      "psnr_denoised": 33.329071225577486,
+      "ssim_noisy": 0.9875104427337646,
+      "ssim_denoised": 0.8188722729682922
+    },
+    {
+      "name": "img_0359",
+      "psnr_noisy": 20.345366800590284,
+      "psnr_denoised": 19.488622730736477,
+      "ssim_noisy": 0.3267800807952881,
+      "ssim_denoised": 0.144853413105011
+    },
+    {
+      "name": "img_0360",
+      "psnr_noisy": 19.856675546779982,
+      "psnr_denoised": 19.64661818862738,
+      "ssim_noisy": 0.13615523278713226,
+      "ssim_denoised": 0.09908938407897949
+    },
+    {
+      "name": "img_0361",
+      "psnr_noisy": 26.582739330182335,
+      "psnr_denoised": 23.952338481562172,
+      "ssim_noisy": 0.8319170475006104,
+      "ssim_denoised": 0.6474424004554749
+    },
+    {
+      "name": "img_0362",
+      "psnr_noisy": 19.10289189742959,
+      "psnr_denoised": 18.39217097951411,
+      "ssim_noisy": 0.662772536277771,
+      "ssim_denoised": 0.576955258846283
+    },
+    {
+      "name": "img_0363",
+      "psnr_noisy": 19.49401809593447,
+      "psnr_denoised": 19.333858434467057,
+      "ssim_noisy": 0.11201632022857666,
+      "ssim_denoised": 0.0893167033791542
+    },
+    {
+      "name": "img_0364",
+      "psnr_noisy": 31.837087740322232,
+      "psnr_denoised": 20.940327535261474,
+      "ssim_noisy": 0.974428653717041,
+      "ssim_denoised": 0.6722264289855957
+    },
+    {
+      "name": "img_0365",
+      "psnr_noisy": 20.06557855124502,
+      "psnr_denoised": 19.082721480467455,
+      "ssim_noisy": 0.7221943736076355,
+      "ssim_denoised": 0.6289862990379333
+    },
+    {
+      "name": "img_0366",
+      "psnr_noisy": 19.898766896232367,
+      "psnr_denoised": 19.682169380577697,
+      "ssim_noisy": 0.13929630815982819,
+      "ssim_denoised": 0.10002458095550537
+    },
+    {
+      "name": "img_0367",
+      "psnr_noisy": 23.86600602012843,
+      "psnr_denoised": 19.338737247236434,
+      "ssim_noisy": 0.8151042461395264,
+      "ssim_denoised": 0.5365217924118042
+    },
+    {
+      "name": "img_0368",
+      "psnr_noisy": 20.459787198472128,
+      "psnr_denoised": 19.95082641788694,
+      "ssim_noisy": 0.4370327293872833,
+      "ssim_denoised": 0.34586694836616516
+    },
+    {
+      "name": "img_0369",
+      "psnr_noisy": 22.306241820923013,
+      "psnr_denoised": 21.730017115564245,
+      "ssim_noisy": 0.49016043543815613,
+      "ssim_denoised": 0.4125947952270508
+    },
+    {
+      "name": "img_0370",
+      "psnr_noisy": 20.13862396490937,
+      "psnr_denoised": 18.196399547853485,
+      "ssim_noisy": 0.5565009713172913,
+      "ssim_denoised": 0.375728964805603
+    },
+    {
+      "name": "img_0371",
+      "psnr_noisy": 36.42511031311201,
+      "psnr_denoised": 32.2915033713193,
+      "ssim_noisy": 0.9648113250732422,
+      "ssim_denoised": 0.8832736015319824
+    },
+    {
+      "name": "img_0372",
+      "psnr_noisy": 19.82883945859889,
+      "psnr_denoised": 19.658247227045862,
+      "ssim_noisy": 0.14255712926387787,
+      "ssim_denoised": 0.10309984534978867
+    },
+    {
+      "name": "img_0373",
+      "psnr_noisy": 16.143899367870283,
+      "psnr_denoised": 14.406819151050525,
+      "ssim_noisy": 0.517389178276062,
+      "ssim_denoised": 0.3873997628688812
+    },
+    {
+      "name": "img_0374",
+      "psnr_noisy": 21.265853803370234,
+      "psnr_denoised": 20.50970903219179,
+      "ssim_noisy": 0.5614023208618164,
+      "ssim_denoised": 0.45206737518310547
+    },
+    {
+      "name": "img_0375",
+      "psnr_noisy": 19.96931496908254,
+      "psnr_denoised": 19.673527570655477,
+      "ssim_noisy": 0.15819858014583588,
+      "ssim_denoised": 0.09982660412788391
+    },
+    {
+      "name": "img_0376",
+      "psnr_noisy": 42.181005044372206,
+      "psnr_denoised": 32.645392212245426,
+      "ssim_noisy": 0.980513870716095,
+      "ssim_denoised": 0.7579191327095032
+    },
+    {
+      "name": "img_0377",
+      "psnr_noisy": 20.267543565038515,
+      "psnr_denoised": 19.44883196226301,
+      "ssim_noisy": 0.3229120373725891,
+      "ssim_denoised": 0.1485108584165573
+    },
+    {
+      "name": "img_0378",
+      "psnr_noisy": 16.936144810276993,
+      "psnr_denoised": 16.845559335831418,
+      "ssim_noisy": 0.19963116943836212,
+      "ssim_denoised": 0.16976125538349152
+    },
+    {
+      "name": "img_0379",
+      "psnr_noisy": 19.687687706922688,
+      "psnr_denoised": 18.20163686381938,
+      "ssim_noisy": 0.5125371813774109,
+      "ssim_denoised": 0.369844526052475
+    },
+    {
+      "name": "img_0380",
+      "psnr_noisy": 20.137179354618972,
+      "psnr_denoised": 19.134528697312206,
+      "ssim_noisy": 0.37671294808387756,
+      "ssim_denoised": 0.17736156284809113
+    },
+    {
+      "name": "img_0381",
+      "psnr_noisy": 19.689185296704583,
+      "psnr_denoised": 19.648127043880645,
+      "ssim_noisy": 0.10393937677145004,
+      "ssim_denoised": 0.09842989593744278
+    },
+    {
+      "name": "img_0382",
+      "psnr_noisy": 19.95557279564444,
+      "psnr_denoised": 18.254352509592906,
+      "ssim_noisy": 0.536949634552002,
+      "ssim_denoised": 0.3777182996273041
+    },
+    {
+      "name": "img_0383",
+      "psnr_noisy": 19.627151588695796,
+      "psnr_denoised": 19.21523399629378,
+      "ssim_noisy": 0.1824316531419754,
+      "ssim_denoised": 0.08687835931777954
+    },
+    {
+      "name": "img_0384",
+      "psnr_noisy": 19.901306867738228,
+      "psnr_denoised": 19.708306251391875,
+      "ssim_noisy": 0.13456560671329498,
+      "ssim_denoised": 0.10164714604616165
+    },
+    {
+      "name": "img_0385",
+      "psnr_noisy": 29.551258300644232,
+      "psnr_denoised": 20.775053032433757,
+      "ssim_noisy": 0.9542192816734314,
+      "ssim_denoised": 0.6527829766273499
+    },
+    {
+      "name": "img_0386",
+      "psnr_noisy": 20.518141240340274,
+      "psnr_denoised": 19.6654181736,
+      "ssim_noisy": 0.33034083247184753,
+      "ssim_denoised": 0.14925815165042877
+    },
+    {
+      "name": "img_0387",
+      "psnr_noisy": 19.789283652043245,
+      "psnr_denoised": 19.636943550842183,
+      "ssim_noisy": 0.12215527892112732,
+      "ssim_denoised": 0.09716025739908218
+    },
+    {
+      "name": "img_0388",
+      "psnr_noisy": 38.224724129407505,
+      "psnr_denoised": 21.48584646311308,
+      "ssim_noisy": 0.9941573143005371,
+      "ssim_denoised": 0.6989343762397766
+    },
+    {
+      "name": "img_0389",
+      "psnr_noisy": 19.462632953651916,
+      "psnr_denoised": 18.881224967968627,
+      "ssim_noisy": 0.25862666964530945,
+      "ssim_denoised": 0.12836992740631104
+    },
+    {
+      "name": "img_0390",
+      "psnr_noisy": 19.996407882584297,
+      "psnr_denoised": 19.729943615737984,
+      "ssim_noisy": 0.15193212032318115,
+      "ssim_denoised": 0.10203126072883606
+    },
+    {
+      "name": "img_0391",
+      "psnr_noisy": 35.332500063587865,
+      "psnr_denoised": 29.013467230746862,
+      "ssim_noisy": 0.9830901026725769,
+      "ssim_denoised": 0.9099319577217102
+    },
+    {
+      "name": "img_0392",
+      "psnr_noisy": 17.488136947964264,
+      "psnr_denoised": 17.130830252524554,
+      "ssim_noisy": 0.5192294120788574,
+      "ssim_denoised": 0.4681645333766937
+    },
+    {
+      "name": "img_0393",
+      "psnr_noisy": 22.85993087500478,
+      "psnr_denoised": 22.157855165684914,
+      "ssim_noisy": 0.5198635458946228,
+      "ssim_denoised": 0.42989039421081543
+    },
+    {
+      "name": "img_0394",
+      "psnr_noisy": 21.417375282516907,
+      "psnr_denoised": 18.51510538719814,
+      "ssim_noisy": 0.6653825640678406,
+      "ssim_denoised": 0.417032390832901
+    },
+    {
+      "name": "img_0395",
+      "psnr_noisy": 33.83555538082186,
+      "psnr_denoised": 30.088636440224782,
+      "ssim_noisy": 0.9230026602745056,
+      "ssim_denoised": 0.7975746989250183
+    },
+    {
+      "name": "img_0396",
+      "psnr_noisy": 19.726903253547842,
+      "psnr_denoised": 19.667164340828897,
+      "ssim_noisy": 0.10252013802528381,
+      "ssim_denoised": 0.09485325217247009
+    },
+    {
+      "name": "img_0397",
+      "psnr_noisy": 29.310271960795014,
+      "psnr_denoised": 25.688083824021962,
+      "ssim_noisy": 0.9126722812652588,
+      "ssim_denoised": 0.7529342174530029
+    },
+    {
+      "name": "img_0398",
+      "psnr_noisy": 19.496839506671098,
+      "psnr_denoised": 19.191138294256596,
+      "ssim_noisy": 0.1492273360490799,
+      "ssim_denoised": 0.08024074882268906
+    },
+    {
+      "name": "img_0399",
+      "psnr_noisy": 19.772910656094467,
+      "psnr_denoised": 19.66366522162698,
+      "ssim_noisy": 0.11293870210647583,
+      "ssim_denoised": 0.09847849607467651
+    },
+    {
+      "name": "img_0400",
+      "psnr_noisy": 35.93100620106974,
+      "psnr_denoised": 21.522939810892375,
+      "ssim_noisy": 0.9894381165504456,
+      "ssim_denoised": 0.6829289793968201
+    },
+    {
+      "name": "img_0401",
+      "psnr_noisy": 19.613672244605674,
+      "psnr_denoised": 19.310880626871217,
+      "ssim_noisy": 0.15002533793449402,
+      "ssim_denoised": 0.08140536397695541
+    },
+    {
+      "name": "img_0402",
+      "psnr_noisy": 19.758113815339186,
+      "psnr_denoised": 19.68370944301453,
+      "ssim_noisy": 0.11323036998510361,
+      "ssim_denoised": 0.0996231660246849
+    },
+    {
+      "name": "img_0403",
+      "psnr_noisy": 30.701039689302753,
+      "psnr_denoised": 26.08827725039486,
+      "ssim_noisy": 0.94976806640625,
+      "ssim_denoised": 0.8234421610832214
+    },
+    {
+      "name": "img_0404",
+      "psnr_noisy": 19.673258576462658,
+      "psnr_denoised": 19.222727167552357,
+      "ssim_noisy": 0.2060879021883011,
+      "ssim_denoised": 0.10139033198356628
+    },
+    {
+      "name": "img_0405",
+      "psnr_noisy": 19.974027731130796,
+      "psnr_denoised": 19.91771289100251,
+      "ssim_noisy": 0.11686307191848755,
+      "ssim_denoised": 0.10608293861150742
+    },
+    {
+      "name": "img_0406",
+      "psnr_noisy": 23.532322023301813,
+      "psnr_denoised": 19.251848146082075,
+      "ssim_noisy": 0.7981371283531189,
+      "ssim_denoised": 0.5307695865631104
+    },
+    {
+      "name": "img_0407",
+      "psnr_noisy": 19.540939307940064,
+      "psnr_denoised": 19.054691935262056,
+      "ssim_noisy": 0.22002167999744415,
+      "ssim_denoised": 0.10802727192640305
+    },
+    {
+      "name": "img_0408",
+      "psnr_noisy": 19.88709329502396,
+      "psnr_denoised": 19.680537420246374,
+      "ssim_noisy": 0.13610973954200745,
+      "ssim_denoised": 0.09991835802793503
+    },
+    {
+      "name": "img_0409",
+      "psnr_noisy": 20.438017315734864,
+      "psnr_denoised": 18.328764628888624,
+      "ssim_noisy": 0.5798164010047913,
+      "ssim_denoised": 0.3782294690608978
+    },
+    {
+      "name": "img_0410",
+      "psnr_noisy": 19.845206890132328,
+      "psnr_denoised": 19.429566862574234,
+      "ssim_noisy": 0.1884862184524536,
+      "ssim_denoised": 0.09218049794435501
+    },
+    {
+      "name": "img_0411",
+      "psnr_noisy": 19.80749696836803,
+      "psnr_denoised": 19.685405421806575,
+      "ssim_noisy": 0.11597982794046402,
+      "ssim_denoised": 0.09882008284330368
+    },
+    {
+      "name": "img_0412",
+      "psnr_noisy": 19.577314241755044,
+      "psnr_denoised": 18.322846476723818,
+      "ssim_noisy": 0.48888063430786133,
+      "ssim_denoised": 0.35896968841552734
+    },
+    {
+      "name": "img_0413",
+      "psnr_noisy": 19.33738212749104,
+      "psnr_denoised": 19.036630207356843,
+      "ssim_noisy": 0.14609713852405548,
+      "ssim_denoised": 0.07774745672941208
+    },
+    {
+      "name": "img_0414",
+      "psnr_noisy": 20.146705103341176,
+      "psnr_denoised": 19.793629064842357,
+      "ssim_noisy": 0.1725962609052658,
+      "ssim_denoised": 0.10486465692520142
+    },
+    {
+      "name": "img_0415",
+      "psnr_noisy": 20.437895627387633,
+      "psnr_denoised": 18.258589928355875,
+      "ssim_noisy": 0.5862636566162109,
+      "ssim_denoised": 0.3839453160762787
+    },
+    {
+      "name": "img_0416",
+      "psnr_noisy": 21.718045837241124,
+      "psnr_denoised": 21.14026963538666,
+      "ssim_noisy": 0.6339876651763916,
+      "ssim_denoised": 0.5684232115745544
+    },
+    {
+      "name": "img_0417",
+      "psnr_noisy": 19.82007418679417,
+      "psnr_denoised": 19.70751476269013,
+      "ssim_noisy": 0.1293347030878067,
+      "ssim_denoised": 0.10405570268630981
+    },
+    {
+      "name": "img_0418",
+      "psnr_noisy": 19.284089824654796,
+      "psnr_denoised": 18.09960642136087,
+      "ssim_noisy": 0.4693033695220947,
+      "ssim_denoised": 0.33749207854270935
+    },
+    {
+      "name": "img_0419",
+      "psnr_noisy": 20.08939080912167,
+      "psnr_denoised": 19.37816646021348,
+      "ssim_noisy": 0.2854880094528198,
+      "ssim_denoised": 0.12901295721530914
+    },
+    {
+      "name": "img_0420",
+      "psnr_noisy": 19.75514351336073,
+      "psnr_denoised": 19.695592963962426,
+      "ssim_noisy": 0.11040690541267395,
+      "ssim_denoised": 0.09017499536275864
+    },
+    {
+      "name": "img_0421",
+      "psnr_noisy": 29.946649820861687,
+      "psnr_denoised": 19.48272884451942,
+      "ssim_noisy": 0.9516016840934753,
+      "ssim_denoised": 0.6847080588340759
+    },
+    {
+      "name": "img_0422",
+      "psnr_noisy": 19.59983768982282,
+      "psnr_denoised": 19.26923969948302,
+      "ssim_noisy": 0.15969958901405334,
+      "ssim_denoised": 0.08365509659051895
+    },
+    {
+      "name": "img_0423",
+      "psnr_noisy": 20.15854337090314,
+      "psnr_denoised": 19.82875935876737,
+      "ssim_noisy": 0.1686512678861618,
+      "ssim_denoised": 0.10540861636400223
+    },
+    {
+      "name": "img_0424",
+      "psnr_noisy": 19.799101322460498,
+      "psnr_denoised": 18.221921866686667,
+      "ssim_noisy": 0.517523467540741,
+      "ssim_denoised": 0.36918941140174866
+    },
+    {
+      "name": "img_0425",
+      "psnr_noisy": 20.71512754570961,
+      "psnr_denoised": 20.04202192937958,
+      "ssim_noisy": 0.5166646838188171,
+      "ssim_denoised": 0.41279342770576477
+    },
+    {
+      "name": "img_0426",
+      "psnr_noisy": 32.514069597862566,
+      "psnr_denoised": 27.35823414952817,
+      "ssim_noisy": 0.9804080128669739,
+      "ssim_denoised": 0.9043582081794739
+    },
+    {
+      "name": "img_0427",
+      "psnr_noisy": 32.89645473277443,
+      "psnr_denoised": 29.972204887485397,
+      "ssim_noisy": 0.958764374256134,
+      "ssim_denoised": 0.8953320980072021
+    },
+    {
+      "name": "img_0428",
+      "psnr_noisy": 20.88378312999492,
+      "psnr_denoised": 20.31186859657332,
+      "ssim_noisy": 0.7906736731529236,
+      "ssim_denoised": 0.7409092783927917
+    },
+    {
+      "name": "img_0429",
+      "psnr_noisy": 33.12835004669079,
+      "psnr_denoised": 30.022897337524192,
+      "ssim_noisy": 0.9644260406494141,
+      "ssim_denoised": 0.9092592597007751
+    },
+    {
+      "name": "img_0430",
+      "psnr_noisy": 28.537826809500597,
+      "psnr_denoised": 26.47529120590134,
+      "ssim_noisy": 0.9346508979797363,
+      "ssim_denoised": 0.8824039101600647
+    },
+    {
+      "name": "img_0431",
+      "psnr_noisy": 21.792671800484975,
+      "psnr_denoised": 20.82718198187918,
+      "ssim_noisy": 0.5527209639549255,
+      "ssim_denoised": 0.42233529686927795
+    },
+    {
+      "name": "img_0432",
+      "psnr_noisy": 41.80851421006264,
+      "psnr_denoised": 27.172762970028444,
+      "ssim_noisy": 0.996127188205719,
+      "ssim_denoised": 0.8683534264564514
+    },
+    {
+      "name": "img_0433",
+      "psnr_noisy": 30.041834579532022,
+      "psnr_denoised": 29.013985727031727,
+      "ssim_noisy": 0.9227625727653503,
+      "ssim_denoised": 0.8888302445411682
+    },
+    {
+      "name": "img_0434",
+      "psnr_noisy": 20.21369728982297,
+      "psnr_denoised": 19.562722129266493,
+      "ssim_noisy": 0.575838029384613,
+      "ssim_denoised": 0.4722226858139038
+    },
+    {
+      "name": "img_0435",
+      "psnr_noisy": 35.09405838444963,
+      "psnr_denoised": 30.649156855360932,
+      "ssim_noisy": 0.9828453660011292,
+      "ssim_denoised": 0.9202537536621094
+    },
+    {
+      "name": "img_0436",
+      "psnr_noisy": 24.650448228992744,
+      "psnr_denoised": 23.24435784525948,
+      "ssim_noisy": 0.881435215473175,
+      "ssim_denoised": 0.8358520865440369
+    },
+    {
+      "name": "img_0437",
+      "psnr_noisy": 24.289888399990474,
+      "psnr_denoised": 23.348833162844976,
+      "ssim_noisy": 0.7690280079841614,
+      "ssim_denoised": 0.6468192934989929
+    },
+    {
+      "name": "img_0438",
+      "psnr_noisy": 37.015044379214885,
+      "psnr_denoised": 31.336443211402845,
+      "ssim_noisy": 0.9882874488830566,
+      "ssim_denoised": 0.938755989074707
+    },
+    {
+      "name": "img_0439",
+      "psnr_noisy": 31.54317731415319,
+      "psnr_denoised": 29.409104235028572,
+      "ssim_noisy": 0.945833146572113,
+      "ssim_denoised": 0.8962250351905823
+    },
+    {
+      "name": "img_0440",
+      "psnr_noisy": 18.52704463891368,
+      "psnr_denoised": 18.162161312682922,
+      "ssim_noisy": 0.6423370242118835,
+      "ssim_denoised": 0.6114885807037354
+    },
+    {
+      "name": "img_0441",
+      "psnr_noisy": 40.84550210807126,
+      "psnr_denoised": 31.372138248022473,
+      "ssim_noisy": 0.9924238324165344,
+      "ssim_denoised": 0.9208264350891113
+    },
+    {
+      "name": "img_0442",
+      "psnr_noisy": 29.62461253678716,
+      "psnr_denoised": 28.257136132337244,
+      "ssim_noisy": 0.9403502345085144,
+      "ssim_denoised": 0.9025904536247253
+    },
+    {
+      "name": "img_0443",
+      "psnr_noisy": 22.126055704118528,
+      "psnr_denoised": 21.090124432062236,
+      "ssim_noisy": 0.5696032047271729,
+      "ssim_denoised": 0.44155821204185486
+    },
+    {
+      "name": "img_0444",
+      "psnr_noisy": 40.42185333120416,
+      "psnr_denoised": 28.349570322523082,
+      "ssim_noisy": 0.9953269362449646,
+      "ssim_denoised": 0.9015567302703857
+    },
+    {
+      "name": "img_0445",
+      "psnr_noisy": 30.39146535254178,
+      "psnr_denoised": 29.537961650773653,
+      "ssim_noisy": 0.9281045794487,
+      "ssim_denoised": 0.9049844145774841
+    },
+    {
+      "name": "img_0446",
+      "psnr_noisy": 20.151008022576583,
+      "psnr_denoised": 20.173826426172717,
+      "ssim_noisy": 0.4352823495864868,
+      "ssim_denoised": 0.43659794330596924
+    },
+    {
+      "name": "img_0447",
+      "psnr_noisy": 41.38697576942284,
+      "psnr_denoised": 32.598050616916886,
+      "ssim_noisy": 0.992795467376709,
+      "ssim_denoised": 0.9336864352226257
+    },
+    {
+      "name": "img_0448",
+      "psnr_noisy": 25.284912215003573,
+      "psnr_denoised": 24.73750025217265,
+      "ssim_noisy": 0.9028682708740234,
+      "ssim_denoised": 0.8876528143882751
+    },
+    {
+      "name": "img_0449",
+      "psnr_noisy": 22.32531262221345,
+      "psnr_denoised": 22.327386165030898,
+      "ssim_noisy": 0.5045235753059387,
+      "ssim_denoised": 0.5185899138450623
+    },
+    {
+      "name": "img_0450",
+      "psnr_noisy": 33.51676448754432,
+      "psnr_denoised": 29.14025712548582,
+      "ssim_noisy": 0.977513313293457,
+      "ssim_denoised": 0.9154555201530457
+    },
+    {
+      "name": "img_0451",
+      "psnr_noisy": 30.203369086590065,
+      "psnr_denoised": 28.77399754525681,
+      "ssim_noisy": 0.933509111404419,
+      "ssim_denoised": 0.8960049748420715
+    },
+    {
+      "name": "img_0452",
+      "psnr_noisy": 18.043900289415987,
+      "psnr_denoised": 18.03677038000659,
+      "ssim_noisy": 0.4337196350097656,
+      "ssim_denoised": 0.4686471223831177
+    },
+    {
+      "name": "img_0453",
+      "psnr_noisy": 42.00031888407071,
+      "psnr_denoised": 29.565031667272812,
+      "ssim_noisy": 0.9953770637512207,
+      "ssim_denoised": 0.9131022095680237
+    },
+    {
+      "name": "img_0454",
+      "psnr_noisy": 25.85605971142352,
+      "psnr_denoised": 25.340199126801416,
+      "ssim_noisy": 0.8811302185058594,
+      "ssim_denoised": 0.8513601422309875
+    },
+    {
+      "name": "img_0455",
+      "psnr_noisy": 21.481900421607904,
+      "psnr_denoised": 21.339362714558572,
+      "ssim_noisy": 0.432513952255249,
+      "ssim_denoised": 0.41756296157836914
+    },
+    {
+      "name": "img_0456",
+      "psnr_noisy": 27.70127108201537,
+      "psnr_denoised": 23.8745059871015,
+      "ssim_noisy": 0.9324594140052795,
+      "ssim_denoised": 0.8111236691474915
+    },
+    {
+      "name": "img_0457",
+      "psnr_noisy": 33.059276391706895,
+      "psnr_denoised": 30.908154040546734,
+      "ssim_noisy": 0.9569262862205505,
+      "ssim_denoised": 0.9148676991462708
+    },
+    {
+      "name": "img_0458",
+      "psnr_noisy": 19.761998119912647,
+      "psnr_denoised": 19.17935819118493,
+      "ssim_noisy": 0.5106475949287415,
+      "ssim_denoised": 0.4224205017089844
+    },
+    {
+      "name": "img_0459",
+      "psnr_noisy": 40.94358600062109,
+      "psnr_denoised": 31.645455822631007,
+      "ssim_noisy": 0.9935152530670166,
+      "ssim_denoised": 0.9305329918861389
+    },
+    {
+      "name": "img_0460",
+      "psnr_noisy": 28.231814721203126,
+      "psnr_denoised": 27.390681076283983,
+      "ssim_noisy": 0.9414072036743164,
+      "ssim_denoised": 0.9197825789451599
+    },
+    {
+      "name": "img_0461",
+      "psnr_noisy": 23.12893708821737,
+      "psnr_denoised": 22.182873162420904,
+      "ssim_noisy": 0.6517326831817627,
+      "ssim_denoised": 0.5360457897186279
+    },
+    {
+      "name": "img_0462",
+      "psnr_noisy": 32.74313155021555,
+      "psnr_denoised": 28.791758631818904,
+      "ssim_noisy": 0.972257673740387,
+      "ssim_denoised": 0.9060580134391785
+    },
+    {
+      "name": "img_0463",
+      "psnr_noisy": 27.465273467168238,
+      "psnr_denoised": 26.220060713202457,
+      "ssim_noisy": 0.8892728686332703,
+      "ssim_denoised": 0.8372366428375244
+    },
+    {
+      "name": "img_0464",
+      "psnr_noisy": 19.861770232310036,
+      "psnr_denoised": 19.504439239540993,
+      "ssim_noisy": 0.685856819152832,
+      "ssim_denoised": 0.6561753153800964
+    },
+    {
+      "name": "img_0465",
+      "psnr_noisy": 32.958710063958016,
+      "psnr_denoised": 26.464477514871536,
+      "ssim_noisy": 0.9781222343444824,
+      "ssim_denoised": 0.872584342956543
+    },
+    {
+      "name": "img_0466",
+      "psnr_noisy": 28.27822868608407,
+      "psnr_denoised": 26.95738353458421,
+      "ssim_noisy": 0.9229013919830322,
+      "ssim_denoised": 0.88437819480896
+    },
+    {
+      "name": "img_0467",
+      "psnr_noisy": 24.248535997966375,
+      "psnr_denoised": 22.83515371390805,
+      "ssim_noisy": 0.6977307200431824,
+      "ssim_denoised": 0.5465355515480042
+    },
+    {
+      "name": "img_0468",
+      "psnr_noisy": 32.800901094725326,
+      "psnr_denoised": 28.219957433516832,
+      "ssim_noisy": 0.96778804063797,
+      "ssim_denoised": 0.8916186690330505
+    },
+    {
+      "name": "img_0469",
+      "psnr_noisy": 29.232390025450627,
+      "psnr_denoised": 28.104677189892342,
+      "ssim_noisy": 0.9134817123413086,
+      "ssim_denoised": 0.8736994862556458
+    },
+    {
+      "name": "img_0470",
+      "psnr_noisy": 19.47382487194333,
+      "psnr_denoised": 19.464444248711853,
+      "ssim_noisy": 0.3782075345516205,
+      "ssim_denoised": 0.39041924476623535
+    },
+    {
+      "name": "img_0471",
+      "psnr_noisy": 44.413679562401015,
+      "psnr_denoised": 32.05730493467505,
+      "ssim_noisy": 0.9953403472900391,
+      "ssim_denoised": 0.9217631220817566
+    },
+    {
+      "name": "img_0472",
+      "psnr_noisy": 25.140936587362003,
+      "psnr_denoised": 24.1817785160295,
+      "ssim_noisy": 0.8938729166984558,
+      "ssim_denoised": 0.8703086972236633
+    },
+    {
+      "name": "img_0473",
+      "psnr_noisy": 24.74161604440358,
+      "psnr_denoised": 23.722044019294298,
+      "ssim_noisy": 0.7924206256866455,
+      "ssim_denoised": 0.6749365329742432
+    },
+    {
+      "name": "img_0474",
+      "psnr_noisy": 42.94757537894575,
+      "psnr_denoised": 32.97737074793188,
+      "ssim_noisy": 0.9957824349403381,
+      "ssim_denoised": 0.9476065635681152
+    },
+    {
+      "name": "img_0475",
+      "psnr_noisy": 30.115666682311577,
+      "psnr_denoised": 28.14141507162227,
+      "ssim_noisy": 0.931197464466095,
+      "ssim_denoised": 0.877545177936554
+    },
+    {
+      "name": "img_0476",
+      "psnr_noisy": 18.21163475241111,
+      "psnr_denoised": 17.815634899860168,
+      "ssim_noisy": 0.6335723400115967,
+      "ssim_denoised": 0.5985205173492432
+    },
+    {
+      "name": "img_0477",
+      "psnr_noisy": 44.23946367629503,
+      "psnr_denoised": 30.097802186561854,
+      "ssim_noisy": 0.9960219264030457,
+      "ssim_denoised": 0.8921175003051758
+    },
+    {
+      "name": "img_0478",
+      "psnr_noisy": 30.349171594712626,
+      "psnr_denoised": 28.759866781378953,
+      "ssim_noisy": 0.9457271695137024,
+      "ssim_denoised": 0.9063823819160461
+    },
+    {
+      "name": "img_0479",
+      "psnr_noisy": 23.856426540080726,
+      "psnr_denoised": 22.434771941268043,
+      "ssim_noisy": 0.6696093082427979,
+      "ssim_denoised": 0.49959471821784973
+    },
+    {
+      "name": "img_0480",
+      "psnr_noisy": 29.19117195194884,
+      "psnr_denoised": 24.20909840745383,
+      "ssim_noisy": 0.9505066871643066,
+      "ssim_denoised": 0.8191133141517639
+    },
+    {
+      "name": "img_0481",
+      "psnr_noisy": 30.20742439540992,
+      "psnr_denoised": 29.293015088818002,
+      "ssim_noisy": 0.9196352958679199,
+      "ssim_denoised": 0.8898346424102783
+    },
+    {
+      "name": "img_0482",
+      "psnr_noisy": 26.052684983095872,
+      "psnr_denoised": 24.604679987082907,
+      "ssim_noisy": 0.8526592254638672,
+      "ssim_denoised": 0.7285260558128357
+    },
+    {
+      "name": "img_0483",
+      "psnr_noisy": 40.117669236113414,
+      "psnr_denoised": 29.510789180295298,
+      "ssim_noisy": 0.9919748306274414,
+      "ssim_denoised": 0.8983134627342224
+    },
+    {
+      "name": "img_0484",
+      "psnr_noisy": 28.048588500678328,
+      "psnr_denoised": 25.6143544756171,
+      "ssim_noisy": 0.9327328205108643,
+      "ssim_denoised": 0.8769977688789368
+    },
+    {
+      "name": "img_0485",
+      "psnr_noisy": 25.27952625135651,
+      "psnr_denoised": 24.06135366602186,
+      "ssim_noisy": 0.7887659072875977,
+      "ssim_denoised": 0.6676252484321594
+    },
+    {
+      "name": "img_0486",
+      "psnr_noisy": 34.86350452110042,
+      "psnr_denoised": 30.735304745073865,
+      "ssim_noisy": 0.9825711250305176,
+      "ssim_denoised": 0.9320136904716492
+    },
+    {
+      "name": "img_0487",
+      "psnr_noisy": 28.316276819225834,
+      "psnr_denoised": 27.13130017767792,
+      "ssim_noisy": 0.903272807598114,
+      "ssim_denoised": 0.8603827357292175
+    },
+    {
+      "name": "img_0488",
+      "psnr_noisy": 18.391620196028068,
+      "psnr_denoised": 17.94680132277376,
+      "ssim_noisy": 0.6470181941986084,
+      "ssim_denoised": 0.6108541488647461
+    },
+    {
+      "name": "img_0489",
+      "psnr_noisy": 32.27672723202822,
+      "psnr_denoised": 28.962802434575305,
+      "ssim_noisy": 0.9603202939033508,
+      "ssim_denoised": 0.8910530209541321
+    },
+    {
+      "name": "img_0490",
+      "psnr_noisy": 28.574268869285433,
+      "psnr_denoised": 27.888606985920955,
+      "ssim_noisy": 0.9259036183357239,
+      "ssim_denoised": 0.9064815044403076
+    },
+    {
+      "name": "img_0491",
+      "psnr_noisy": 25.629626908633195,
+      "psnr_denoised": 23.829099476449972,
+      "ssim_noisy": 0.7599388957023621,
+      "ssim_denoised": 0.5937185287475586
+    },
+    {
+      "name": "img_0492",
+      "psnr_noisy": 36.592125116481554,
+      "psnr_denoised": 27.404490642906268,
+      "ssim_noisy": 0.985701322555542,
+      "ssim_denoised": 0.8778257369995117
+    },
+    {
+      "name": "img_0493",
+      "psnr_noisy": 30.031622211430257,
+      "psnr_denoised": 28.785018570895645,
+      "ssim_noisy": 0.9304983019828796,
+      "ssim_denoised": 0.896162748336792
+    },
+    {
+      "name": "img_0494",
+      "psnr_noisy": 22.675701278764443,
+      "psnr_denoised": 21.936083115496984,
+      "ssim_noisy": 0.7290439605712891,
+      "ssim_denoised": 0.620217502117157
+    },
+    {
+      "name": "img_0495",
+      "psnr_noisy": 38.48600262263301,
+      "psnr_denoised": 31.18710938242544,
+      "ssim_noisy": 0.9874675869941711,
+      "ssim_denoised": 0.91453617811203
+    },
+    {
+      "name": "img_0496",
+      "psnr_noisy": 28.79704868354488,
+      "psnr_denoised": 26.58479348565088,
+      "ssim_noisy": 0.9388799667358398,
+      "ssim_denoised": 0.8953035473823547
+    },
+    {
+      "name": "img_0497",
+      "psnr_noisy": 21.422732772856744,
+      "psnr_denoised": 21.384271224351966,
+      "ssim_noisy": 0.5051287412643433,
+      "ssim_denoised": 0.5183853507041931
+    },
+    {
+      "name": "img_0498",
+      "psnr_noisy": 36.105578867300444,
+      "psnr_denoised": 30.64752825908744,
+      "ssim_noisy": 0.9867623448371887,
+      "ssim_denoised": 0.9341043829917908
+    },
+    {
+      "name": "img_0499",
+      "psnr_noisy": 34.063938825943445,
+      "psnr_denoised": 31.67229007206728,
+      "ssim_noisy": 0.9651581645011902,
+      "ssim_denoised": 0.9290761351585388
+    },
+    {
+      "name": "img_0500",
+      "psnr_noisy": 18.867012481218865,
+      "psnr_denoised": 18.519995205202,
+      "ssim_noisy": 0.6695384979248047,
+      "ssim_denoised": 0.6379938721656799
+    },
+    {
+      "name": "img_0501",
+      "psnr_noisy": 45.46471146335382,
+      "psnr_denoised": 32.90603908976236,
+      "ssim_noisy": 0.9952824711799622,
+      "ssim_denoised": 0.9423702359199524
+    },
+    {
+      "name": "img_0502",
+      "psnr_noisy": 25.062444170744236,
+      "psnr_denoised": 24.54698132692686,
+      "ssim_noisy": 0.856647253036499,
+      "ssim_denoised": 0.8223568797111511
+    },
+    {
+      "name": "img_0503",
+      "psnr_noisy": 22.016117963134334,
+      "psnr_denoised": 21.92619983389943,
+      "ssim_noisy": 0.4705948829650879,
+      "ssim_denoised": 0.4581173360347748
+    },
+    {
+      "name": "img_0504",
+      "psnr_noisy": 26.568585147626393,
+      "psnr_denoised": 22.36827599516557,
+      "ssim_noisy": 0.9248254299163818,
+      "ssim_denoised": 0.7773699760437012
+    },
+    {
+      "name": "img_0505",
+      "psnr_noisy": 30.094482638306168,
+      "psnr_denoised": 28.997688577330266,
+      "ssim_noisy": 0.9197495579719543,
+      "ssim_denoised": 0.8833380341529846
+    },
+    {
+      "name": "img_0506",
+      "psnr_noisy": 21.50689451332004,
+      "psnr_denoised": 20.71758887635092,
+      "ssim_noisy": 0.6243306994438171,
+      "ssim_denoised": 0.5168670415878296
+    },
+    {
+      "name": "img_0507",
+      "psnr_noisy": 45.68559175294985,
+      "psnr_denoised": 31.888951866573613,
+      "ssim_noisy": 0.9974865913391113,
+      "ssim_denoised": 0.9323365688323975
+    },
+    {
+      "name": "img_0508",
+      "psnr_noisy": 24.79312407782478,
+      "psnr_denoised": 24.28836729967893,
+      "ssim_noisy": 0.8904916644096375,
+      "ssim_denoised": 0.8769559860229492
+    },
+    {
+      "name": "img_0509",
+      "psnr_noisy": 21.86859818062476,
+      "psnr_denoised": 21.799380742863598,
+      "ssim_noisy": 0.4880239963531494,
+      "ssim_denoised": 0.5019867420196533
+    },
+    {
+      "name": "img_0510",
+      "psnr_noisy": 37.40324293478106,
+      "psnr_denoised": 28.282361267847172,
+      "ssim_noisy": 0.9899911284446716,
+      "ssim_denoised": 0.9014485478401184
+    },
+    {
+      "name": "img_0511",
+      "psnr_noisy": 30.256234809705,
+      "psnr_denoised": 28.9503891479228,
+      "ssim_noisy": 0.9334495663642883,
+      "ssim_denoised": 0.9034164547920227
+    },
+    {
+      "name": "img_0512",
+      "psnr_noisy": 17.23412731925221,
+      "psnr_denoised": 17.143912071882607,
+      "ssim_noisy": 0.42827796936035156,
+      "ssim_denoised": 0.45863476395606995
+    },
+    {
+      "name": "img_0513",
+      "psnr_noisy": 46.465537374002686,
+      "psnr_denoised": 32.076454927594455,
+      "ssim_noisy": 0.9980757236480713,
+      "ssim_denoised": 0.9316958785057068
+    },
+    {
+      "name": "img_0514",
+      "psnr_noisy": 26.30415760560815,
+      "psnr_denoised": 25.816222722777724,
+      "ssim_noisy": 0.882403552532196,
+      "ssim_denoised": 0.8564669489860535
+    },
+    {
+      "name": "img_0515",
+      "psnr_noisy": 21.84514845749369,
+      "psnr_denoised": 21.542638469001414,
+      "ssim_noisy": 0.4407428205013275,
+      "ssim_denoised": 0.39417824149131775
+    },
+    {
+      "name": "img_0516",
+      "psnr_noisy": 30.080361336834702,
+      "psnr_denoised": 26.06574192043093,
+      "ssim_noisy": 0.9491979479789734,
+      "ssim_denoised": 0.8438765406608582
+    },
+    {
+      "name": "img_0517",
+      "psnr_noisy": 28.99867489720329,
+      "psnr_denoised": 27.997961686576936,
+      "ssim_noisy": 0.9118986129760742,
+      "ssim_denoised": 0.8715200424194336
+    },
+    {
+      "name": "img_0518",
+      "psnr_noisy": 19.70174953093067,
+      "psnr_denoised": 19.730576880704845,
+      "ssim_noisy": 0.44535353779792786,
+      "ssim_denoised": 0.45175614953041077
+    },
+    {
+      "name": "img_0519",
+      "psnr_noisy": 42.3014556231618,
+      "psnr_denoised": 30.964371168769325,
+      "ssim_noisy": 0.9970369935035706,
+      "ssim_denoised": 0.9268020987510681
+    },
+    {
+      "name": "img_0520",
+      "psnr_noisy": 25.03014364680906,
+      "psnr_denoised": 24.813153307666344,
+      "ssim_noisy": 0.9051548838615417,
+      "ssim_denoised": 0.9000825881958008
+    },
+    {
+      "name": "img_0521",
+      "psnr_noisy": 23.751014633115837,
+      "psnr_denoised": 23.762124418987923,
+      "ssim_noisy": 0.5433897376060486,
+      "ssim_denoised": 0.5633829832077026
+    },
+    {
+      "name": "img_0522",
+      "psnr_noisy": 34.884653205146634,
+      "psnr_denoised": 28.908952339150538,
+      "ssim_noisy": 0.9854963421821594,
+      "ssim_denoised": 0.9156662821769714
+    },
+    {
+      "name": "img_0523",
+      "psnr_noisy": 30.203780249226618,
+      "psnr_denoised": 28.252739724925252,
+      "ssim_noisy": 0.9318873286247253,
+      "ssim_denoised": 0.8764157295227051
+    },
+    {
+      "name": "img_0524",
+      "psnr_noisy": 18.20380946555914,
+      "psnr_denoised": 18.188197067401084,
+      "ssim_noisy": 0.4552305042743683,
+      "ssim_denoised": 0.4856482446193695
+    },
+    {
+      "name": "img_0525",
+      "psnr_noisy": 40.005960625311744,
+      "psnr_denoised": 30.457090487962127,
+      "ssim_noisy": 0.9918866753578186,
+      "ssim_denoised": 0.9159069061279297
+    },
+    {
+      "name": "img_0526",
+      "psnr_noisy": 27.52055219530316,
+      "psnr_denoised": 26.854904561329988,
+      "ssim_noisy": 0.9092206358909607,
+      "ssim_denoised": 0.8856263160705566
+    },
+    {
+      "name": "img_0527",
+      "psnr_noisy": 27.290389143606465,
+      "psnr_denoised": 25.254066970918373,
+      "ssim_noisy": 0.848118782043457,
+      "ssim_denoised": 0.7033531665802002
+    },
+    {
+      "name": "img_0528",
+      "psnr_noisy": 34.468635414076914,
+      "psnr_denoised": 26.832923851672025,
+      "ssim_noisy": 0.9806351661682129,
+      "ssim_denoised": 0.8812009692192078
+    },
+    {
+      "name": "img_0529",
+      "psnr_noisy": 29.57726883099167,
+      "psnr_denoised": 28.278590916606447,
+      "ssim_noisy": 0.9215777516365051,
+      "ssim_denoised": 0.8781417012214661
+    },
+    {
+      "name": "img_0530",
+      "psnr_noisy": 19.38855995790653,
+      "psnr_denoised": 19.363100689689183,
+      "ssim_noisy": 0.37770113348960876,
+      "ssim_denoised": 0.3745998442173004
+    },
+    {
+      "name": "img_0531",
+      "psnr_noisy": 43.39743235486193,
+      "psnr_denoised": 30.028358443627212,
+      "ssim_noisy": 0.9965372085571289,
+      "ssim_denoised": 0.9075697064399719
+    },
+    {
+      "name": "img_0532",
+      "psnr_noisy": 28.197384652359695,
+      "psnr_denoised": 27.087665636647053,
+      "ssim_noisy": 0.9386470913887024,
+      "ssim_denoised": 0.9153113961219788
+    },
+    {
+      "name": "img_0533",
+      "psnr_noisy": 20.144998929239115,
+      "psnr_denoised": 20.12186350933732,
+      "ssim_noisy": 0.4168432652950287,
+      "ssim_denoised": 0.4310275614261627
+    },
+    {
+      "name": "img_0534",
+      "psnr_noisy": 41.31011727907414,
+      "psnr_denoised": 32.561176641208085,
+      "ssim_noisy": 0.9948638081550598,
+      "ssim_denoised": 0.9436199069023132
+    },
+    {
+      "name": "img_0535",
+      "psnr_noisy": 26.537781512278087,
+      "psnr_denoised": 25.4462712598936,
+      "ssim_noisy": 0.8677341938018799,
+      "ssim_denoised": 0.8118395209312439
+    },
+    {
+      "name": "img_0536",
+      "psnr_noisy": 18.175422868867695,
+      "psnr_denoised": 18.07482436142918,
+      "ssim_noisy": 0.42964544892311096,
+      "ssim_denoised": 0.46458300948143005
+    },
+    {
+      "name": "img_0537",
+      "psnr_noisy": 36.03965550381397,
+      "psnr_denoised": 31.633991998707806,
+      "ssim_noisy": 0.9795235991477966,
+      "ssim_denoised": 0.9322008490562439
+    },
+    {
+      "name": "img_0538",
+      "psnr_noisy": 28.216379995043063,
+      "psnr_denoised": 27.4930503990978,
+      "ssim_noisy": 0.9168682098388672,
+      "ssim_denoised": 0.8906211853027344
+    },
+    {
+      "name": "img_0539",
+      "psnr_noisy": 22.377448785646763,
+      "psnr_denoised": 22.14311571374141,
+      "ssim_noisy": 0.5526286363601685,
+      "ssim_denoised": 0.5406568646430969
+    },
+    {
+      "name": "img_0540",
+      "psnr_noisy": 31.655570027496893,
+      "psnr_denoised": 26.542259373390394,
+      "ssim_noisy": 0.9672836661338806,
+      "ssim_denoised": 0.8864685893058777
+    },
+    {
+      "name": "img_0541",
+      "psnr_noisy": 33.40174234833281,
+      "psnr_denoised": 30.876454756683884,
+      "ssim_noisy": 0.9611667990684509,
+      "ssim_denoised": 0.9175427556037903
+    },
+    {
+      "name": "img_0542",
+      "psnr_noisy": 21.020564845730544,
+      "psnr_denoised": 20.274802702703493,
+      "ssim_noisy": 0.5875477194786072,
+      "ssim_denoised": 0.47750505805015564
+    },
+    {
+      "name": "img_0543",
+      "psnr_noisy": 41.833883262948135,
+      "psnr_denoised": 31.456563932985464,
+      "ssim_noisy": 0.9939217567443848,
+      "ssim_denoised": 0.923923671245575
+    },
+    {
+      "name": "img_0544",
+      "psnr_noisy": 26.83617629623169,
+      "psnr_denoised": 26.213857386374727,
+      "ssim_noisy": 0.9215073585510254,
+      "ssim_denoised": 0.9073330760002136
+    },
+    {
+      "name": "img_0545",
+      "psnr_noisy": 23.41613747462009,
+      "psnr_denoised": 22.458806665272718,
+      "ssim_noisy": 0.6397196650505066,
+      "ssim_denoised": 0.5282138586044312
+    },
+    {
+      "name": "img_0546",
+      "psnr_noisy": 35.05469109364125,
+      "psnr_denoised": 29.483002809821134,
+      "ssim_noisy": 0.9855369925498962,
+      "ssim_denoised": 0.9256713390350342
+    },
+    {
+      "name": "img_0547",
+      "psnr_noisy": 30.396383430631403,
+      "psnr_denoised": 27.960398858952487,
+      "ssim_noisy": 0.9383323788642883,
+      "ssim_denoised": 0.8698236346244812
+    },
+    {
+      "name": "img_0548",
+      "psnr_noisy": 17.538153343107965,
+      "psnr_denoised": 17.458717773944535,
+      "ssim_noisy": 0.44797012209892273,
+      "ssim_denoised": 0.4778648316860199
+    },
+    {
+      "name": "img_0549",
+      "psnr_noisy": 36.131449760005694,
+      "psnr_denoised": 31.49793084992934,
+      "ssim_noisy": 0.9813000559806824,
+      "ssim_denoised": 0.9287877082824707
+    },
+    {
+      "name": "img_0550",
+      "psnr_noisy": 28.97193582864793,
+      "psnr_denoised": 27.225539657116293,
+      "ssim_noisy": 0.9343316555023193,
+      "ssim_denoised": 0.8864836096763611
+    },
+    {
+      "name": "img_0551",
+      "psnr_noisy": 21.765997503562147,
+      "psnr_denoised": 21.97083242772159,
+      "ssim_noisy": 0.40909138321876526,
+      "ssim_denoised": 0.43951550126075745
+    },
+    {
+      "name": "img_0552",
+      "psnr_noisy": 31.737828777258727,
+      "psnr_denoised": 26.63861164924349,
+      "ssim_noisy": 0.9634981155395508,
+      "ssim_denoised": 0.867550790309906
+    },
+    {
+      "name": "img_0553",
+      "psnr_noisy": 28.28964615431925,
+      "psnr_denoised": 27.51947824590177,
+      "ssim_noisy": 0.8873093724250793,
+      "ssim_denoised": 0.8504962921142578
+    },
+    {
+      "name": "img_0554",
+      "psnr_noisy": 19.871225575877396,
+      "psnr_denoised": 19.674393942737723,
+      "ssim_noisy": 0.4303222596645355,
+      "ssim_denoised": 0.4103008210659027
+    },
+    {
+      "name": "img_0555",
+      "psnr_noisy": 35.1366408372114,
+      "psnr_denoised": 30.251336749003404,
+      "ssim_noisy": 0.9838686585426331,
+      "ssim_denoised": 0.9267944693565369
+    },
+    {
+      "name": "img_0556",
+      "psnr_noisy": 28.14842389781151,
+      "psnr_denoised": 25.146420506153465,
+      "ssim_noisy": 0.9295136332511902,
+      "ssim_denoised": 0.8367415070533752
+    },
+    {
+      "name": "img_0557",
+      "psnr_noisy": 21.84425098359853,
+      "psnr_denoised": 21.88503493002019,
+      "ssim_noisy": 0.5505701899528503,
+      "ssim_denoised": 0.5713451504707336
+    },
+    {
+      "name": "img_0558",
+      "psnr_noisy": 44.745584464994536,
+      "psnr_denoised": 30.918436122675086,
+      "ssim_noisy": 0.9972817897796631,
+      "ssim_denoised": 0.9391047954559326
+    },
+    {
+      "name": "img_0559",
+      "psnr_noisy": 25.46615978728412,
+      "psnr_denoised": 24.54330114393043,
+      "ssim_noisy": 0.8449659943580627,
+      "ssim_denoised": 0.7971205711364746
+    },
+    {
+      "name": "img_0560",
+      "psnr_noisy": 18.866955460337195,
+      "psnr_denoised": 18.593380406855,
+      "ssim_noisy": 0.6566526889801025,
+      "ssim_denoised": 0.6318914890289307
+    },
+    {
+      "name": "img_0561",
+      "psnr_noisy": 36.920905620143394,
+      "psnr_denoised": 29.32167953211838,
+      "ssim_noisy": 0.9848227500915527,
+      "ssim_denoised": 0.903048038482666
+    },
+    {
+      "name": "img_0562",
+      "psnr_noisy": 27.100002742432782,
+      "psnr_denoised": 25.826287192974647,
+      "ssim_noisy": 0.9056065082550049,
+      "ssim_denoised": 0.85621577501297
+    },
+    {
+      "name": "img_0563",
+      "psnr_noisy": 21.85288053345115,
+      "psnr_denoised": 20.785968527337335,
+      "ssim_noisy": 0.5760464072227478,
+      "ssim_denoised": 0.4299427568912506
+    },
+    {
+      "name": "img_0564",
+      "psnr_noisy": 30.300177642470587,
+      "psnr_denoised": 26.93022290051043,
+      "ssim_noisy": 0.958397626876831,
+      "ssim_denoised": 0.8744860291481018
+    },
+    {
+      "name": "img_0565",
+      "psnr_noisy": 33.685366229143185,
+      "psnr_denoised": 31.73218683050614,
+      "ssim_noisy": 0.9595344066619873,
+      "ssim_denoised": 0.9276442527770996
+    },
+    {
+      "name": "img_0566",
+      "psnr_noisy": 20.133181625944573,
+      "psnr_denoised": 19.993715569291716,
+      "ssim_noisy": 0.4926621913909912,
+      "ssim_denoised": 0.47750160098075867
+    },
+    {
+      "name": "img_0567",
+      "psnr_noisy": 44.82005549804734,
+      "psnr_denoised": 31.72214837386469,
+      "ssim_noisy": 0.9977436661720276,
+      "ssim_denoised": 0.9305149912834167
+    },
+    {
+      "name": "img_0568",
+      "psnr_noisy": 26.106250817393107,
+      "psnr_denoised": 24.539616311699874,
+      "ssim_noisy": 0.9096683859825134,
+      "ssim_denoised": 0.8720424175262451
+    },
+    {
+      "name": "img_0569",
+      "psnr_noisy": 22.081626100276637,
+      "psnr_denoised": 22.260395415136472,
+      "ssim_noisy": 0.49842071533203125,
+      "ssim_denoised": 0.5261642336845398
+    },
+    {
+      "name": "img_0570",
+      "psnr_noisy": 39.6133718613897,
+      "psnr_denoised": 32.35854586524306,
+      "ssim_noisy": 0.9935073256492615,
+      "ssim_denoised": 0.9455263018608093
+    },
+    {
+      "name": "img_0571",
+      "psnr_noisy": 33.38021596461241,
+      "psnr_denoised": 31.22326426159222,
+      "ssim_noisy": 0.9642205238342285,
+      "ssim_denoised": 0.9286360740661621
+    },
+    {
+      "name": "img_0572",
+      "psnr_noisy": 19.24231579224763,
+      "psnr_denoised": 19.21220539246385,
+      "ssim_noisy": 0.43747735023498535,
+      "ssim_denoised": 0.4626089632511139
+    },
+    {
+      "name": "img_0573",
+      "psnr_noisy": 37.7241497761243,
+      "psnr_denoised": 30.445092339203867,
+      "ssim_noisy": 0.9865486025810242,
+      "ssim_denoised": 0.9125866889953613
+    },
+    {
+      "name": "img_0574",
+      "psnr_noisy": 31.49071835701597,
+      "psnr_denoised": 29.481958477062964,
+      "ssim_noisy": 0.9597282409667969,
+      "ssim_denoised": 0.9211623668670654
+    },
+    {
+      "name": "img_0575",
+      "psnr_noisy": 20.778094781741892,
+      "psnr_denoised": 20.480869662564988,
+      "ssim_noisy": 0.43555787205696106,
+      "ssim_denoised": 0.39123082160949707
+    },
+    {
+      "name": "img_0576",
+      "psnr_noisy": 43.10200877475238,
+      "psnr_denoised": 29.416501370368373,
+      "ssim_noisy": 0.9957863688468933,
+      "ssim_denoised": 0.9071704745292664
+    },
+    {
+      "name": "img_0577",
+      "psnr_noisy": 31.899905326430336,
+      "psnr_denoised": 30.29930386086843,
+      "ssim_noisy": 0.9437220096588135,
+      "ssim_denoised": 0.9106338620185852
+    },
+    {
+      "name": "img_0578",
+      "psnr_noisy": 22.994532204351444,
+      "psnr_denoised": 22.02380304100383,
+      "ssim_noisy": 0.6866208910942078,
+      "ssim_denoised": 0.5630793571472168
+    },
+    {
+      "name": "img_0579",
+      "psnr_noisy": 37.997341561602575,
+      "psnr_denoised": 30.78810274170207,
+      "ssim_noisy": 0.9904729723930359,
+      "ssim_denoised": 0.920992374420166
+    },
+    {
+      "name": "img_0580",
+      "psnr_noisy": 26.635391959111473,
+      "psnr_denoised": 23.69691974796303,
+      "ssim_noisy": 0.905768096446991,
+      "ssim_denoised": 0.8113881945610046
+    },
+    {
+      "name": "img_0581",
+      "psnr_noisy": 22.591161190617793,
+      "psnr_denoised": 21.6617089533689,
+      "ssim_noisy": 0.6839985847473145,
+      "ssim_denoised": 0.5664128661155701
+    },
+    {
+      "name": "img_0582",
+      "psnr_noisy": 35.933303338777634,
+      "psnr_denoised": 30.072627360969353,
+      "ssim_noisy": 0.9857349395751953,
+      "ssim_denoised": 0.9247937202453613
+    },
+    {
+      "name": "img_0583",
+      "psnr_noisy": 31.20089602493246,
+      "psnr_denoised": 29.750189596465255,
+      "ssim_noisy": 0.9466666579246521,
+      "ssim_denoised": 0.9140326380729675
+    },
+    {
+      "name": "img_0584",
+      "psnr_noisy": 21.72159918599077,
+      "psnr_denoised": 21.16505589668206,
+      "ssim_noisy": 0.8020235896110535,
+      "ssim_denoised": 0.7576701045036316
+    },
+    {
+      "name": "img_0585",
+      "psnr_noisy": 35.0667560890217,
+      "psnr_denoised": 31.240384439483776,
+      "ssim_noisy": 0.976845920085907,
+      "ssim_denoised": 0.928656280040741
+    },
+    {
+      "name": "img_0586",
+      "psnr_noisy": 25.299804744148414,
+      "psnr_denoised": 24.805885806546936,
+      "ssim_noisy": 0.8625686764717102,
+      "ssim_denoised": 0.8367701172828674
+    },
+    {
+      "name": "img_0587",
+      "psnr_noisy": 22.170826853909404,
+      "psnr_denoised": 21.982473125247314,
+      "ssim_noisy": 0.46526241302490234,
+      "ssim_denoised": 0.45540449023246765
+    },
+    {
+      "name": "img_0588",
+      "psnr_noisy": 32.98793573448051,
+      "psnr_denoised": 26.2803845779121,
+      "ssim_noisy": 0.969465970993042,
+      "ssim_denoised": 0.8627287745475769
+    },
+    {
+      "name": "img_0589",
+      "psnr_noisy": 27.47237218870793,
+      "psnr_denoised": 26.739278707877357,
+      "ssim_noisy": 0.8804234862327576,
+      "ssim_denoised": 0.8436293005943298
+    },
+    {
+      "name": "img_0590",
+      "psnr_noisy": 21.15589330188326,
+      "psnr_denoised": 20.475746265774934,
+      "ssim_noisy": 0.6202859282493591,
+      "ssim_denoised": 0.5172553658485413
+    },
+    {
+      "name": "img_0591",
+      "psnr_noisy": 42.179159200615075,
+      "psnr_denoised": 29.655827530699508,
+      "ssim_noisy": 0.9975295662879944,
+      "ssim_denoised": 0.8963449597358704
+    },
+    {
+      "name": "img_0592",
+      "psnr_noisy": 27.005536305539415,
+      "psnr_denoised": 26.14061437627829,
+      "ssim_noisy": 0.9259950518608093,
+      "ssim_denoised": 0.9042446613311768
+    },
+    {
+      "name": "img_0593",
+      "psnr_noisy": 20.10165743103166,
+      "psnr_denoised": 20.284004152860298,
+      "ssim_noisy": 0.4382217824459076,
+      "ssim_denoised": 0.4749395549297333
+    },
+    {
+      "name": "img_0594",
+      "psnr_noisy": 41.09912940851599,
+      "psnr_denoised": 30.16015462746909,
+      "ssim_noisy": 0.9947558045387268,
+      "ssim_denoised": 0.9213113784790039
+    },
+    {
+      "name": "img_0595",
+      "psnr_noisy": 27.66909912716887,
+      "psnr_denoised": 26.622444560964553,
+      "ssim_noisy": 0.8940010666847229,
+      "ssim_denoised": 0.8574599623680115
+    },
+    {
+      "name": "img_0596",
+      "psnr_noisy": 19.388616174332412,
+      "psnr_denoised": 18.962740319618085,
+      "ssim_noisy": 0.6775699257850647,
+      "ssim_denoised": 0.6438144445419312
+    },
+    {
+      "name": "img_0597",
+      "psnr_noisy": 32.23959655744643,
+      "psnr_denoised": 27.52623083097049,
+      "ssim_noisy": 0.9671885371208191,
+      "ssim_denoised": 0.8831396102905273
+    },
+    {
+      "name": "img_0598",
+      "psnr_noisy": 25.14793416567536,
+      "psnr_denoised": 24.500990734823347,
+      "ssim_noisy": 0.8627974390983582,
+      "ssim_denoised": 0.8250526785850525
+    },
+    {
+      "name": "img_0599",
+      "psnr_noisy": 21.958341173180646,
+      "psnr_denoised": 21.8437324383261,
+      "ssim_noisy": 0.4429683983325958,
+      "ssim_denoised": 0.4201319217681885
+    },
+    {
+      "name": "img_0600",
+      "psnr_noisy": 38.55976940231385,
+      "psnr_denoised": 26.293484294072833,
+      "ssim_noisy": 0.993780791759491,
+      "ssim_denoised": 0.8561515808105469
+    }
+  ],
+  "S_checkpoint": 10,
+  "S_eval": 10,
+  "T": 0.11340684443712234,
+  "lambda_eval": 0.08584168553352356,
+  "image_dir": "/home/paul/Documents/Github/Training-TDV/datasets/astroset_denoising/clean",
+  "protocol": "provided_clean_noisy_pairs",
+  "noisy_dir": "/home/paul/Documents/Github/Training-TDV/datasets/astroset_denoising/noisy",
+  "checkpoint": "runs/pp_uniform_p5_100_s0_50k_resumable/best.pth"
+}

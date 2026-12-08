@@ -1,0 +1,56 @@
+{
+  "selection": {
+    "field": "stars_moffat_hard_clean",
+    "roi": null,
+    "shape": [
+      512,
+      512
+    ],
+    "aperture": [
+      6,
+      7,
+      8
+    ],
+    "fwhm": 4,
+    "threshold": 10,
+    "referencia": "stars_moffat_hard_clean.fits",
+    "referencia_tipo": "sintetica_limpia",
+    "deteccion": "stars_moffat_hard_clean.fits"
+  },
+  "peak": 10,
+  "sources": 189,
+  "ratios": {
+    "z": {
+      "p25": 0.9108998567805621,
+      "median": 0.9914379848404669,
+      "p75": 1.0693100337631134,
+      "median_abs_pct": 7.777608822211423
+    },
+    "x_pp": {
+      "p25": 0.8121361254278938,
+      "median": 0.9043197285502299,
+      "p75": 0.9784533458116962,
+      "median_abs_pct": 10.456057558348153
+    },
+    "x_pl2": {
+      "p25": 0.8360000571922198,
+      "median": 0.9213580245292238,
+      "p75": 1.004610367784795,
+      "median_abs_pct": 8.872152943529388
+    },
+    "x_anscombe": {
+      "p25": 0.8962986525238891,
+      "median": 0.9844176902049757,
+      "p75": 1.0597855881607503,
+      "median_abs_pct": 7.757829011964934
+    }
+  },
+  "input": "FITS en unidades de entrada; Poisson sint\u00e9tico aplicado al archivo de referencia",
+  "seed": 1234,
+  "scale": 8014.046875,
+  "checkpoints": {
+    "x_pp": "/home/paul/Documents/Github/Training-TDV/runs/pp_gray_uniform_p5_100_s0_100k/best.pth",
+    "x_pl2": "/home/paul/Documents/Github/Training-TDV/runs/pl2_gray_uniform_p5_100_s0_100k/best.pth",
+    "x_anscombe": "/home/paul/Documents/Github/Training-TDV/tdv3-3-25-f32-gray.pth"
+  }
+}

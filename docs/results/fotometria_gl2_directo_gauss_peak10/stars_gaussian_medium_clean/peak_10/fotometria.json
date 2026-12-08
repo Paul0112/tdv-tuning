@@ -1,0 +1,40 @@
+{
+  "selection": {
+    "field": "stars_gaussian_medium_clean",
+    "roi": null,
+    "shape": [
+      512,
+      512
+    ],
+    "aperture": [
+      6,
+      7.8,
+      8.5
+    ],
+    "fwhm": 4,
+    "threshold": 50,
+    "referencia": "stars_gaussian_medium_clean.fits",
+    "referencia_tipo": "sintetica_limpia",
+    "deteccion": "stars_gaussian_medium_clean.fits"
+  },
+  "peak": 10,
+  "sources": 190,
+  "ratios": {
+    "z": {
+      "p25": 0.9296979510078207,
+      "median": 0.9983572888538763,
+      "p75": 1.0610644425047688,
+      "median_abs_pct": 6.849159602930788
+    },
+    "x_gl2": {
+      "p25": 0.8268567692961727,
+      "median": 0.9067098337493802,
+      "p75": 0.976987706351929,
+      "median_abs_pct": 9.786198980760686
+    }
+  },
+  "input": "TDV oficial gris aplicado directamente a la observaci\u00f3n Poisson",
+  "seed": 1234,
+  "scale": 7979.52734375,
+  "checkpoint": "/home/paul/Documents/Github/Training-TDV/tdv3-3-25-f32-gray.pth"
+}

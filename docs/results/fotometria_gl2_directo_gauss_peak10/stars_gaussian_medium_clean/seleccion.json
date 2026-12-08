@@ -1,0 +1,18 @@
+{
+  "field": "stars_gaussian_medium_clean",
+  "roi": null,
+  "shape": [
+    512,
+    512
+  ],
+  "aperture": [
+    6,
+    7.8,
+    8.5
+  ],
+  "fwhm": 4,
+  "threshold": 50,
+  "referencia": "stars_gaussian_medium_clean.fits",
+  "referencia_tipo": "sintetica_limpia",
+  "deteccion": "stars_gaussian_medium_clean.fits"
+}
