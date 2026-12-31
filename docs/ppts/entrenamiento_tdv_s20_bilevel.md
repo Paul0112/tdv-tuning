@@ -76,8 +76,24 @@ Se comparan los modelos P-P de la iteración 100.000 en las 68 imágenes RGB de 
   <em>Figura 3. PSNR (izquierda) y SSIM (derecha) en CBSD68. El ruido aumenta de izquierda a derecha.</em>
 </div>
 
+<div align="center">
+
+| Peak Poisson | PSNR S=10 (dB) | PSNR S=20 (dB) | SSIM S=10 | SSIM S=20 |
+|---:|---:|---:|---:|---:|
+| 5 | 26,6371 | 26,6368 | 0,7532 | 0,7529 |
+| 50 | 32,0313 | 32,0428 | 0,9078 | 0,9087 |
+| 1.000 | 39,2635 | 38,6134 | 0,9749 | 0,9668 |
+
+*Tabla 3. PSNR y SSIM medios en CBSD68 para los modelos P-P a las 100.000 iteraciones.*
+
+</div>
 
 
 
 
 
+
+
+## 2. Análisis cualitativo
+
+Para la segunda parte de esta comparativa se comparará visualmente las reconstrucciones de TDV y sus respectivas variantes. Se variará *peak* para observar la aparición de artefactos a bajos conteos, así que como los gráficos de residuos $x - z$ y las imágenes de eigenfunctions obtenidas.

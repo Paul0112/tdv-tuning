@@ -21,3 +21,22 @@
 | [`test_peaks_performance.py`](test_peaks_performance.py) | Verifica en CPU aspectos del barrido de *peak* con una imagen sintética y un modelo de prueba. |
 
 Ejecuta los scripts desde la raíz de `tdv-tuning`. Los barridos sobre CBSD68 requieren los archivos descritos en el [README de BSDS500](../../data/bsds500/README.md), además de los [checkpoints](../../checkpoints/README.md) correspondientes.
+
+## Autofunciones de TDV
+
+`python notebooks/utils/eigenfunctions.py` usa `face.jpg` con el TDV gaussiano RGB de los autores. Reproduce la [ecuación (12)](https://arxiv.org/abs/2006.08789) con el descenso de Nesterov proyectado del [script original](https://github.com/VLOGroup/tdv/blob/master/eigenfunctions.py). Los pasos van del 0 al 1000 inclusive, con `--tau 0.05` y `--pad 50`. El checkpoint determina si la imagen se procesa en gris o RGB. Solo interviene el regularizador aprendido, por lo que no hace falta indicar un peak.
+
+Para probar P-P con S=20 en la GPU 0 desde Bash, ejecuta
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python notebooks/utils/eigenfunctions.py \
+  --image data/examples/face.jpg \
+  --checkpoint checkpoints/inferencia/pp_uniform_p5_100_s0_S20_100k_resumable_gpu1/best.pth \
+  --device cuda
+```
+
+Para una prueba corta en CPU puedes usar `--device cpu --crop 64 --iters 25`. El tamaño de imagen y el margen afectan la escala del gradiente porque se promedia sobre todos los píxeles y canales. Si la pérdida aumenta, prueba bajar `--tau`.
+
+En `docs/results/eigenfunctions/<carpeta del checkpoint>/<checkpoint>/<imagen>_<recorte>/`, `comparison.png` muestra la entrada a la izquierda y la aproximación a la derecha. `eigenfunction.png` y `eigenfunction.npy` contienen solo el resultado sin margen, en 8 bits y float32 respectivamente. Usa `--output` para separar corridas con otros parámetros.
+
+`metrics.json` registra el autovalor de Rayleigh, el error cuadrático medio del residuo y su norma relativa a la de ∇R sobre la imagen con margen. Un residuo relativo cercano a cero indica mejor alineación. El número de pasos por sí solo no garantiza convergencia.
